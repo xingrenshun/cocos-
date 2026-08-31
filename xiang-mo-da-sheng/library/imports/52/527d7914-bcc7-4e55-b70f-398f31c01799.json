@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "shibai_1",
+    "texture": "1cfd030b-0f70-4254-ac64-a180526d64fd",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      750,
+      576
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      750,
+      576
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

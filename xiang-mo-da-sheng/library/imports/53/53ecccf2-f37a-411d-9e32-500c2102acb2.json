@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "tilibg",
+    "texture": "d91aa043-302d-43d1-9941-dcd144e04626",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      352,
+      352
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      352,
+      352
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

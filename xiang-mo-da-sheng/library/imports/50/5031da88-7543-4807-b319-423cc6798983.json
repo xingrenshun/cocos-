@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "weijiesuo_1",
+    "texture": "9c4631a9-4ef6-48ba-963d-41bbf5f9fcc2",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      169,
+      148
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      169,
+      148
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

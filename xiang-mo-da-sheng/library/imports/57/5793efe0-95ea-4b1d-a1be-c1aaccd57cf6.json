@@ -1,0 +1,7 @@
+{
+  "__type__": "cc.TextAsset",
+  "_name": "goldMinerHookLevel",
+  "_objFlags": 0,
+  "_native": "",
+  "text": "等级id,开始等级,等级每级加成\nlevelId,start_level,level_addition\n0,0,0\n1,1,0.1\n2,2,0.05\n3,3,0.04\n4,4,0.025\n5,8,0.02\n6,11,0.005\n7,21,0.0025\n8,41,0.0015\n9,101,0.001\n"
+}

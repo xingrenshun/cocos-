@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "putongzidan_1",
+    "texture": "ed722107-4eef-4e22-b51c-ed17c08c6aef",
+    "atlas": "",
+    "rect": [
+      116,
+      136,
+      112,
+      166
+    ],
+    "offset": [
+      -9,
+      -20.5
+    ],
+    "originalSize": [
+      362,
+      397
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

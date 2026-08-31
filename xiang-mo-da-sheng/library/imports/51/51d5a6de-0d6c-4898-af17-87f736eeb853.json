@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "xue",
+    "texture": "7bd285e1-7aa1-4602-ab30-12fb949e0c13",
+    "atlas": "",
+    "rect": [
+      1,
+      1,
+      212,
+      288
+    ],
+    "offset": [
+      -0.5,
+      -0.5
+    ],
+    "originalSize": [
+      215,
+      289
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

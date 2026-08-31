@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "bg_SmallBG",
+    "texture": "c4ffa4d8-5929-4b4c-b6c4-0f1f725ed352",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      125,
+      125
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      125,
+      125
+    ],
+    "capInsets": [
+      30,
+      34,
+      31,
+      25
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "yun_xg",
+    "texture": "db1f3c03-07fc-4fc5-8165-33dc17c1da71",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      127,
+      54
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      127,
+      54
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "gong",
+    "texture": "47b61bb1-2036-46aa-9a27-cbd55268578b",
+    "atlas": "",
+    "rect": [
+      2,
+      1,
+      209,
+      288
+    ],
+    "offset": [
+      -3.5,
+      -0.5
+    ],
+    "originalSize": [
+      220,
+      289
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

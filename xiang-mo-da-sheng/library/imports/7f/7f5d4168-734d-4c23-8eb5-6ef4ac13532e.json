@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "mozidan_7",
+    "texture": "9b587b37-f1b9-4d85-a3d6-61d32003d7ca",
+    "atlas": "",
+    "rect": [
+      4,
+      5,
+      69,
+      69
+    ],
+    "offset": [
+      0,
+      -0.5
+    ],
+    "originalSize": [
+      77,
+      78
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "__type__": "cc.Material",
+  "_name": "OutLine",
+  "_objFlags": 0,
+  "_native": "",
+  "_effectAsset": {
+    "__uuid__": "460bcd08-b08e-4cf8-8ea4-e6e9e9f4d367"
+  },
+  "_techniqueIndex": 0,
+  "_techniqueData": {
+    "0": {
+      "props": {
+        "glowColor": {
+          "__type__": "cc.Color",
+          "r": 0,
+          "g": 0,
+          "b": 0,
+          "a": 255
+        },
+        "spriteHeight": 110,
+        "glowRange": 5,
+        "glowThreshold": 0.2
+      },
+      "defines": {
+        "USE_TEXTURE": true,
+        "USE_ALPHA_TEST": false,
+        "SHOW_INNER_GLOW": true
+      }
+    }
+  }
+}

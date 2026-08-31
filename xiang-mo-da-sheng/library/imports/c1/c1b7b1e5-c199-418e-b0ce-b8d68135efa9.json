@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "zuomian_zhidi",
+    "texture": "c2094122-f4ff-4eb2-8fc3-3aedafd66c26",
+    "atlas": "",
+    "rect": [
+      0,
+      4,
+      750,
+      959
+    ],
+    "offset": [
+      0,
+      -1
+    ],
+    "originalSize": [
+      750,
+      965
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

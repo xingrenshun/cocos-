@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "ProgressBar_Part_1",
+    "texture": "2d586d08-af67-425c-92c4-db6f085986ef",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      589,
+      20
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      589,
+      20
+    ],
+    "capInsets": [
+      11,
+      0,
+      11,
+      0
+    ]
+  }
+}

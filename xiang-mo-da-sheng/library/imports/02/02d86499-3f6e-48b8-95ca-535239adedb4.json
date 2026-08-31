@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "xg_touying",
+    "texture": "4f31b20d-6178-4e6f-a4fb-b64d08fafdea",
+    "atlas": "",
+    "rect": [
+      5,
+      3,
+      137,
+      63
+    ],
+    "offset": [
+      0.5,
+      -1.5
+    ],
+    "originalSize": [
+      146,
+      66
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

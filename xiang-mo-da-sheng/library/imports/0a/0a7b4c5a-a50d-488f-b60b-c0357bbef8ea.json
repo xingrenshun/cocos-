@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "SettingButton_SheZhiAnNiu",
+    "texture": "26966c9d-5416-42e9-90d9-b209c4ee284a",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      65,
+      72
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      65,
+      72
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

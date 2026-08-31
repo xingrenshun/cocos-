@@ -1,0 +1,36 @@
+{
+  "__type__": "cc.Material",
+  "_name": "MosaicMat",
+  "_objFlags": 0,
+  "_native": "",
+  "_effectAsset": {
+    "__uuid__": "261ac693-801c-44b1-ab12-b825155c2fa8"
+  },
+  "_techniqueIndex": 0,
+  "_techniqueData": {
+    "0": {
+      "props": {
+        "colorHeight": 8,
+        "downPos": {
+          "__type__": "cc.Vec2",
+          "x": 0,
+          "y": 0
+        },
+        "upPos": {
+          "__type__": "cc.Vec2",
+          "x": 100,
+          "y": 100
+        },
+        "alphaThreshold": 0.1,
+        "powerX": 93,
+        "powerY": 95
+      },
+      "defines": {
+        "USE_TEXTURE": true,
+        "USE_BLUR": true,
+        "USE_NOWHITE": false,
+        "USE_ALPHA_TEST": true
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "momen_2",
+    "texture": "c778745c-e7f9-4231-b238-b4faf08a25b0",
+    "atlas": "",
+    "rect": [
+      2,
+      1,
+      247,
+      202
+    ],
+    "offset": [
+      0,
+      0.5
+    ],
+    "originalSize": [
+      251,
+      205
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

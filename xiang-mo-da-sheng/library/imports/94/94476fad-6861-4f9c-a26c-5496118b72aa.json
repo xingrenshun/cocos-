@@ -1,0 +1,29 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "tool",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 2,
+  "sample": 60,
+  "speed": 1.5,
+  "wrapMode": 2,
+  "curveData": {
+    "props": {
+      "x": [
+        {
+          "frame": 0,
+          "value": -352.59
+        },
+        {
+          "frame": 1,
+          "value": 424.498
+        },
+        {
+          "frame": 2,
+          "value": 424.498
+        }
+      ]
+    }
+  },
+  "events": []
+}

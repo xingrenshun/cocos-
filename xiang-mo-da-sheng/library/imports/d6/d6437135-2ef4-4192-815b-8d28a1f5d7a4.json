@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "zym_gztb-fs8",
+    "texture": "4760553f-164e-440b-9aba-78fc2d7b0318",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      67,
+      98
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      67,
+      98
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

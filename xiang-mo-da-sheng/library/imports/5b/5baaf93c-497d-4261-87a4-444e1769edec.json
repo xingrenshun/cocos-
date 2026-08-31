@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "xg_dizuo",
+    "texture": "03094501-035d-4855-b2af-7bf1242edba6",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      356,
+      184
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      356,
+      184
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "liumopwang",
+    "texture": "d475b932-3780-43fd-96d3-37e1e7f64704",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      309,
+      497
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      309,
+      497
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

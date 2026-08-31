@@ -1,0 +1,24 @@
+{
+  "__type__": "cc.Material",
+  "_name": "rongjie",
+  "_objFlags": 0,
+  "_native": "",
+  "_effectAsset": {
+    "__uuid__": "c6090114-82ee-433a-b94e-fda6e3ce3763"
+  },
+  "_techniqueIndex": 0,
+  "_techniqueData": {
+    "0": {
+      "defines": {
+        "USE_TEXTURE": true,
+        "USE_ALPHA_TEST": true
+      },
+      "props": {
+        "u_normalMap": {
+          "__uuid__": "4265c820-fbaf-44cc-8938-0afed88ca5a9"
+        },
+        "time": -0.1
+      }
+    }
+  }
+}

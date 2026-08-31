@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "winTop",
+    "texture": "05a03f14-e0f7-465c-afa3-704f96cf3418",
+    "atlas": "",
+    "rect": [
+      0,
+      69,
+      658,
+      425
+    ],
+    "offset": [
+      0,
+      -34.5
+    ],
+    "originalSize": [
+      658,
+      494
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

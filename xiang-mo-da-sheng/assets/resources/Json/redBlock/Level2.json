@@ -1,0 +1,90 @@
+[
+	{
+		"X": 2,
+		"Y": 1,
+		"length": 2,
+		"direction": 0,
+		"type": 3,
+		"sprite":"weixuanzhong_3",
+		"word":["菠","菜"],
+		"selectImg":"xuanzhong_3"
+	},
+	{
+		"X": 2,
+		"Y": 3,
+		"length": 2,
+		"direction": 0,
+		"type": 3,
+		"sprite":"weixuanzhong_3",
+		"word":["come","on"],
+		"frontSize":28,
+		"selectImg":"xuanzhong_3"
+	},
+	{
+		"X": 3,
+		"Y": 2,
+		"length": 3,
+		"direction": 0,
+		"type": 4,
+		"sprite":"weixuanzhong_2",
+		"word":["退","退","退"]
+	},
+	{
+		"X": 3,
+		"Y": 3,
+		"length": 2,
+		"direction": 1,
+		"type": 5,
+		"sprite":"hongmu",
+		"word":["飞","棍"]
+	},
+	{
+		"X": 3,
+		"Y": 4,
+		"length": 2,
+		"direction": 1,
+		"type": 1,
+		"sprite":"weixuanzhong_1",
+		"word":["栓","q"]
+	},
+	{
+		"X": 4,
+		"Y": 0,
+		"length": 2,
+		"direction": 1,
+		"type": 1,
+		"sprite":"weixuanzhong_1",
+		"word":["的","喂"],
+		"selectImg":"xuanzhong_1"
+	},
+	{
+		"X": 4,
+		"Y": 1,
+		"length": 2,
+		"direction": 1,
+		"type": 1,
+		"sprite":"weixuanzhong_1",
+		"word":["哎","哟"],
+		"selectImg":"xuanzhong_1"
+	},
+	{
+		"X": 4,
+		"Y": 2,
+		"length": 2,
+		"direction": 1,
+		"type": 1,
+		"sprite":"weixuanzhong_1",
+		"word":["贱","卖"],
+		"selectImg":"xuanzhong_1"
+	},
+	{
+		"X": 5,
+		"Y": 5,
+		"length": 3,
+		"direction": 0,
+		"type": 4,
+		"sprite":"weixuanzhong_2",
+		"word":["你","干","嘛"],
+		"selectImg":"xuanzhong_2"
+	}
+]

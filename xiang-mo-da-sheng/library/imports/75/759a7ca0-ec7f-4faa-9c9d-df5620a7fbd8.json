@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "modaji-1",
+    "texture": "53f0d920-44f1-44b8-914a-8f5cdc46daf3",
+    "atlas": "",
+    "rect": [
+      59,
+      92,
+      242,
+      243
+    ],
+    "offset": [
+      -1,
+      -15
+    ],
+    "originalSize": [
+      362,
+      397
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "OffButton_GuanBiAnNiu1",
+    "texture": "c293a972-1acd-407e-8be3-6e01b29a0232",
+    "atlas": "",
+    "rect": [
+      2,
+      1,
+      217,
+      70
+    ],
+    "offset": [
+      0.5,
+      0.5
+    ],
+    "originalSize": [
+      220,
+      73
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

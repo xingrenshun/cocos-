@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "pai_xuanguan_pai_xuanguan_1",
+    "texture": "7880a08f-3a43-479b-94a9-7e0903d2e80b",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      145,
+      114
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      145,
+      114
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "ver": "1.1.3",
+  "uuid": "5698a6fc-fe19-4947-aba0-bd979ef394c5",
+  "importer": "folder",
+  "isBundle": true,
+  "bundleName": "",
+  "priority": "6",
+  "compressionType": {
+    "bytedance": "subpackage",
+    "qgame": "subpackage",
+    "wechatgame": "subpackage"
+  },
+  "optimizeHotUpdate": {
+    "bytedance": false,
+    "qgame": false,
+    "wechatgame": false
+  },
+  "inlineSpriteFrames": {
+    "bytedance": false,
+    "qgame": false,
+    "wechatgame": false
+  },
+  "isRemoteBundle": {
+    "bytedance": false,
+    "qgame": false,
+    "wechatgame": false
+  },
+  "subMetas": {}
+}

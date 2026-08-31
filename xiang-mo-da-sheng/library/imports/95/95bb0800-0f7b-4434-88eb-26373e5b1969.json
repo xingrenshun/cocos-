@@ -1,0 +1,37 @@
+{
+  "__type__": "cc.Material",
+  "_name": "BreathMat",
+  "_objFlags": 0,
+  "_native": "",
+  "_effectAsset": {
+    "__uuid__": "1f3c9848-3627-4099-9910-2f591cd54877"
+  },
+  "_techniqueIndex": 0,
+  "_techniqueData": {
+    "0": {
+      "props": {
+        "speed": 5,
+        "minColor": {
+          "__type__": "cc.Color",
+          "r": 91,
+          "g": 90,
+          "b": 90,
+          "a": 255
+        },
+        "maxColor": {
+          "__type__": "cc.Color",
+          "r": 191,
+          "g": 191,
+          "b": 191,
+          "a": 255
+        },
+        "phase": 0
+      },
+      "defines": {
+        "USE_TEXTURE": true,
+        "USE_BREATH": false,
+        "ADDCOLOR": false
+      }
+    }
+  }
+}

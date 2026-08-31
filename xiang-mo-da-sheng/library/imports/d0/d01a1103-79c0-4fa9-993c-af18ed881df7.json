@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "zhujiemianbeijing",
+    "texture": "f584094e-b8ec-46f8-98ee-f9957013208b",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      750,
+      1750
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      750,
+      1750
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

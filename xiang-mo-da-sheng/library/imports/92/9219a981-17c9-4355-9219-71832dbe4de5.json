@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "bglight",
+    "texture": "e564b3c0-9c8a-4d2a-8423-031d35a84a26",
+    "atlas": "",
+    "rect": [
+      28,
+      25,
+      462,
+      463
+    ],
+    "offset": [
+      3,
+      -0.5
+    ],
+    "originalSize": [
+      512,
+      512
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

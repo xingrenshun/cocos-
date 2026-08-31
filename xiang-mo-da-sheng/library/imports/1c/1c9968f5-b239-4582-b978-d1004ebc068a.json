@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "dialogBG",
+    "texture": "247e29e4-e2ab-4d3a-978f-9dd84a9596a1",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      314,
+      495
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      314,
+      495
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

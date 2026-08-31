@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "Cartoon1_MianGuangGaoBi",
+    "texture": "1d7fb6bc-74bc-49f2-a5af-36b882c9114f",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      497,
+      476
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      497,
+      476
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

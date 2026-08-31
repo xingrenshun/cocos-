@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "maskLabel",
+    "texture": "30efa6c2-7eae-4c6e-a2da-47f16273e95a",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      363,
+      48
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      363,
+      48
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

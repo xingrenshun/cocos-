@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "An_Zy",
+    "texture": "b85425cc-e94a-4ad9-82c4-a8f7ebd084bd",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      78,
+      75
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      78,
+      75
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

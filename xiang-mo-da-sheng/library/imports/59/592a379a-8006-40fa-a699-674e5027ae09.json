@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "ldtn-fs8-fs8",
+    "texture": "4169e4b7-b651-4633-b86d-6802d0761ae5",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      563,
+      45
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      563,
+      45
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

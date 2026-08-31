@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "backGame",
+    "texture": "9f9b954d-35d3-431b-9137-952139c9fe91",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      374,
+      108
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      374,
+      108
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "7d27ea96-c6be-41ef-a201-f5ce589b5982",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "point",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 170,
+  "height": 171,
+  "platformSettings": {},
+  "subMetas": {
+    "confetti_outlined_08": {
+      "ver": "1.0.6",
+      "uuid": "c8cc3a29-c398-4f63-a9c6-57d3d0d8b410",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "7d27ea96-c6be-41ef-a201-f5ce589b5982",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 7,
+      "offsetY": 8.5,
+      "trimX": 19,
+      "trimY": 31,
+      "width": 146,
+      "height": 92,
+      "rawWidth": 170,
+      "rawHeight": 171,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

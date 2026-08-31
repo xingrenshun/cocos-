@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "kuanggongxuangguan_1",
+    "texture": "8a4a1b5a-583e-486f-8b6c-b12764a71493",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      511,
+      125
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      511,
+      125
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

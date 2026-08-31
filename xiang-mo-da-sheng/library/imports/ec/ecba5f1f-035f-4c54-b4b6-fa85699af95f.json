@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "ninespace",
+    "texture": "597d129c-dc61-4f13-8145-26d134e85999",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      599,
+      598
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      599,
+      598
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "xiandaji_1",
+    "texture": "dbf1fabc-8796-419b-b4a5-69db3a34fd95",
+    "atlas": "",
+    "rect": [
+      60,
+      92,
+      241,
+      243
+    ],
+    "offset": [
+      -0.5,
+      -15
+    ],
+    "originalSize": [
+      362,
+      397
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

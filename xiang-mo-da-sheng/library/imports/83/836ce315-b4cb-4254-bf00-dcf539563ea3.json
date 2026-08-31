@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "jiazai",
+    "texture": "0e3212b2-76be-41c7-9863-5af38ab09e08",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      194,
+      206
+    ],
+    "offset": [
+      0,
+      0.5
+    ],
+    "originalSize": [
+      194,
+      207
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

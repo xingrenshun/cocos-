@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "xianguajian_4",
+    "texture": "11569a4a-2fed-4665-9117-d610c4e3f783",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      442,
+      222
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      442,
+      222
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

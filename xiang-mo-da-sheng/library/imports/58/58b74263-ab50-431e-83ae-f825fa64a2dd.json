@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "wukong",
+    "texture": "cc885c42-a330-4dca-a9f0-7d5993ec4da0",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      139,
+      180
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      139,
+      180
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "winLinghun",
+    "texture": "f20a5a68-418e-4e51-ac15-c79ce6b86211",
+    "atlas": "",
+    "rect": [
+      1,
+      0,
+      325,
+      327
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      327,
+      327
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

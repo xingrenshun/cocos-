@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "guoguan",
+    "texture": "ea11cbbd-be38-46cc-8808-8ea441353b46",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      159,
+      159
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      159,
+      159
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

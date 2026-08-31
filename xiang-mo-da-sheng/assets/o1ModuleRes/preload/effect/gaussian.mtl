@@ -1,0 +1,22 @@
+{
+  "__type__": "cc.Material",
+  "_name": "gaussian",
+  "_objFlags": 0,
+  "_native": "",
+  "_effectAsset": {
+    "__uuid__": "2bfe2c94-33e8-4e89-b78e-78c9003a2331"
+  },
+  "_techniqueIndex": 0,
+  "_techniqueData": {
+    "0": {
+      "props": {
+        "size": {
+          "__type__": "cc.Vec2",
+          "x": 750,
+          "y": 1750
+        }
+      },
+      "defines": {}
+    }
+  }
+}

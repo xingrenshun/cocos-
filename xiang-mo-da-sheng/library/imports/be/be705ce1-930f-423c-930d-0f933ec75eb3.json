@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "YellowButton_AnNiuHuangDi",
+    "texture": "ec1bb233-fd77-40fc-ac56-8185762eaaed",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      220,
+      73
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      220,
+      73
+    ],
+    "capInsets": [
+      103,
+      25,
+      102,
+      27
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "zidan_5",
+    "texture": "baae209a-5cb7-48b1-ad69-b97ad7a0beae",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      77,
+      64
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      77,
+      64
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

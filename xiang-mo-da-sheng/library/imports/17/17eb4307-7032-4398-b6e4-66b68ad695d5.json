@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "openGameBtn",
+    "texture": "11f48f4c-adc6-478b-809b-989f876329a5",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      352,
+      161
+    ],
+    "offset": [
+      0,
+      0.5
+    ],
+    "originalSize": [
+      352,
+      162
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "Xz_Right",
+    "texture": "9a77652b-cbf1-4a1d-9ac5-6d48628acd3f",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      106,
+      90
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      106,
+      90
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

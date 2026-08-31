@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "xianjuese_1",
+    "texture": "2fb7f352-13df-4af2-a069-91f8d473db84",
+    "atlas": "",
+    "rect": [
+      52,
+      58,
+      182,
+      237
+    ],
+    "offset": [
+      10,
+      -7.5
+    ],
+    "originalSize": [
+      266,
+      338
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

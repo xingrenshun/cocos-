@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "BlueButton_AnNiuHuangDi",
+    "texture": "28ca7d84-0e93-454c-bef1-a76c52f5dc1b",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      220,
+      73
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      220,
+      73
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

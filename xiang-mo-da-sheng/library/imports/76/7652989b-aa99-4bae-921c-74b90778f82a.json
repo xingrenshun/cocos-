@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "sy-on",
+    "texture": "c821827b-88ab-4cd3-86f5-a4d4a8b0c6c0",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      70,
+      69
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      70,
+      69
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

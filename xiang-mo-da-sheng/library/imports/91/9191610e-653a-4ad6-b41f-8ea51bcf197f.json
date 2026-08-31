@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "cartoon6",
+    "texture": "f5e31385-679b-4403-afe2-a0a5945a47a9",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      454,
+      485
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      454,
+      485
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

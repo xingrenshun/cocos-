@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "wonTop",
+    "texture": "2b59cbfb-489b-4a74-9bda-a5e90fa27c4a",
+    "atlas": "",
+    "rect": [
+      0,
+      69,
+      658,
+      419
+    ],
+    "offset": [
+      0,
+      -34.5
+    ],
+    "originalSize": [
+      658,
+      488
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

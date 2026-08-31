@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "linghun",
+    "texture": "56f86fd6-acbe-4a1c-a80f-bb946619b66d",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      40,
+      47
+    ],
+    "offset": [
+      -0.5,
+      0
+    ],
+    "originalSize": [
+      41,
+      47
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

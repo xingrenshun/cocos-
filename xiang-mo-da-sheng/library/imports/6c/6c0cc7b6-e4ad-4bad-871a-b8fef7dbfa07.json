@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "mojuese_1",
+    "texture": "e54d3ac1-4613-469b-9d58-a7b0b9eceb9d",
+    "atlas": "",
+    "rect": [
+      52,
+      52,
+      185,
+      243
+    ],
+    "offset": [
+      11.5,
+      -4.5
+    ],
+    "originalSize": [
+      266,
+      338
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "diban",
+    "texture": "8a6091e6-63c5-4eb8-903a-2f30503540f1",
+    "atlas": "",
+    "rect": [
+      6,
+      0,
+      477,
+      64
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      489,
+      64
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

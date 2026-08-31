@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "winLingT",
+    "texture": "a54403af-23f4-4119-9f2d-0a47d6b8de3a",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      478,
+      173
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      478,
+      173
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

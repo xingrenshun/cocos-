@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "Ztl_Zs_Xiao",
+    "texture": "66e40ea2-8482-42ed-9f45-23065233bcde",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      64,
+      58
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      64,
+      58
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

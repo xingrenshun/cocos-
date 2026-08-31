@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "wk_dapao",
+    "texture": "a284c233-5e70-4ccb-917e-69e68e176158",
+    "atlas": "",
+    "rect": [
+      54,
+      56,
+      181,
+      238
+    ],
+    "offset": [
+      11.5,
+      -6
+    ],
+    "originalSize": [
+      266,
+      338
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

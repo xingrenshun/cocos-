@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "confetti_outlined_02",
+    "texture": "fc68db6c-46e9-4542-90d7-59d56314029c",
+    "atlas": "",
+    "rect": [
+      29,
+      40,
+      122,
+      99
+    ],
+    "offset": [
+      5,
+      -4
+    ],
+    "originalSize": [
+      170,
+      171
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

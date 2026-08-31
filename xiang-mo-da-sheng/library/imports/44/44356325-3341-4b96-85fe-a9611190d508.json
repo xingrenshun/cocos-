@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "Jdt_D",
+    "texture": "b9d38a63-47b4-4503-a7d4-e1febd0e155e",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      563,
+      45
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      563,
+      45
+    ],
+    "capInsets": [
+      25,
+      0,
+      0,
+      0
+    ]
+  }
+}

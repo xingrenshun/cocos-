@@ -1,0 +1,8 @@
+天赋id,天赋名字,天赋文件名,天赋描述
+talent_id,talent_name,talent_file,talent_desc
+1,暴击天赋,peopleArcheryTalentFile1,增加暴击几率
+2,攻击天赋,peopleArcheryTalentFile2,增加攻击力
+3,BOSS血量降低天赋,peopleArcheryTalentFile3,BOSS血量降低
+4,修为提升天赋,peopleArcheryTalentFile4,关卡获得的修为提升
+5,击败BOSS后回血天赋,peopleArcheryTalentFile5,击败BOSS后回血
+6,回血天赋,peopleArcheryTalentFile6,增加回血

@@ -1,0 +1,37 @@
+{
+  "__type__": "cc.Material",
+  "_name": "LightLoopMat",
+  "_objFlags": 0,
+  "_native": "",
+  "_effectAsset": {
+    "__uuid__": "576869b8-045b-4bb9-8b4c-f56fd8ead756"
+  },
+  "_techniqueIndex": 0,
+  "_techniqueData": {
+    "0": {
+      "props": {
+        "alphaThreshold": 0.2,
+        "lightSpace": 19.6,
+        "speed": 6,
+        "tilt": 60,
+        "width": 0.5,
+        "lightColor": {
+          "__type__": "cc.Color",
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 0
+        },
+        "lightRatio": 8
+      },
+      "defines": {
+        "USE_TEXTURE": true,
+        "USE_LIGHTLOOP": true,
+        "USE_ALPHA_TEST": true,
+        "USE_CUT": true,
+        "INVERSE": false,
+        "ISCIRLE": false
+      }
+    }
+  }
+}

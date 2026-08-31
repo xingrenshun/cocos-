@@ -1,0 +1,124 @@
+// Copyright (c) 2017-2018 Xiamen Yaji Software Co., Ltd.
+
+CCEffect %{
+  techniques:
+  - passes:
+    - vert: vs
+      frag: fs
+      blendState:
+        targets:
+        - blend: true
+      rasterizerState:
+        cullMode: none
+      properties:
+        texture: { value: white }
+        alphaThreshold: { value: 0.5 }
+        color:        { value: [1, 1, 1, 1], inspector: { type: color } }
+        tilingOffset: { value: [1, 1, 0, 0] }
+        # mainTexture:  { value: grey         }
+        bluramount: { value: 0.012, inspector : { displayName : "总数量" } }
+        # repeats: { value: 5.0, inspector : { displayName : "重复次数" } }
+}%
+
+
+CCProgram vs %{
+  precision highp float;
+
+  #include <cc-global>
+  #include <cc-local>
+
+  in vec3 a_position;
+  in vec4 a_color;
+  out vec4 v_color;
+
+  #if USE_TEXTURE
+  in vec2 a_uv0;
+  out vec2 v_uv0;
+  uniform TexCoords {
+    vec4 tilingOffset;
+  };
+  #endif
+
+
+
+  void main () {
+    vec4 pos = vec4(a_position, 1);
+
+    #if CC_USE_MODEL
+    pos = cc_matViewProj * cc_matWorld * pos;
+    #else
+    pos = cc_matViewProj * pos;
+    #endif
+
+    #if USE_TEXTURE
+    v_uv0 = a_uv0;
+    #if FLIP_UV
+    v_uv.y = 1.0 - v_uv.y;
+    #endif
+    v_uv0 = v_uv0 * tilingOffset.xy + tilingOffset.zw;
+    #endif
+
+    v_color = a_color;
+
+    gl_Position = pos;
+  }
+}%
+
+
+CCProgram fs %{
+  precision highp float;
+
+  #include <alpha-test>
+  #include <texture>
+
+  in vec4 v_color;
+
+  #if USE_TEXTURE
+    in vec2 v_uv0;
+    uniform sampler2D texture;
+    uniform Tex {
+      float bluramount;
+    };
+  #endif
+
+  #if USE_COLOR
+    uniform Constant {
+      vec4 color;
+    };
+  #endif
+  const float repeats = 8.;
+  float rand(vec2 co) {
+    return fract(sin(dot(co.xy ,vec2(12.9898,78.233))) * 43758.5453);
+  }
+
+  void main () {
+    vec4 o = vec4(0.0);
+
+    #if USE_TEXTURE
+      // CCTexture(texture, v_uv0, o);
+      vec2 uv = v_uv0;
+      for (float i = 0.; i < repeats; i++) {  
+        vec2 q = vec2(cos(degrees((i/repeats)*360.)),sin(degrees((i/repeats)*360.))) * (rand(vec2(i,uv.x+uv.y))+bluramount); 
+        vec2 uv2 = uv+(q*bluramount);
+        o += texture(texture, uv2) / 2.;
+        q = vec2(cos(degrees((i/repeats)*360.)),sin(degrees((i/repeats)*360.))) * (rand(vec2(i+2.,uv.x+uv.y+24.))+bluramount); 
+        uv2 = uv+(q*bluramount);
+        o += texture(texture, uv2) / 2.;
+      }
+      o /= repeats;
+    #endif
+
+    // o *= v_color;
+    #if USE_COLOR
+      o *= color;
+    #endif
+
+    ALPHA_TEST(o);
+
+    #if USE_BGRA
+      gl_FragColor = o.bgra;
+    #else 
+      gl_FragColor = o.rgba;
+    #endif
+  }
+}%

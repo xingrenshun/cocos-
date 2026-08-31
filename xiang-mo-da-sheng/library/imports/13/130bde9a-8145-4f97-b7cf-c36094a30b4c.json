@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "An_Yanse",
+    "texture": "b9d1612f-fb5a-47fc-b673-3e27bfcb4e7d",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      101,
+      102
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      101,
+      102
+    ],
+    "capInsets": [
+      18,
+      16,
+      14,
+      19
+    ]
+  }
+}

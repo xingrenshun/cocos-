@@ -1,0 +1,21 @@
+{
+  "__type__": "cc.Material",
+  "_name": "FlagMat",
+  "_objFlags": 0,
+  "_native": "",
+  "_effectAsset": {
+    "__uuid__": "ca20d1c5-3919-4197-bbc2-e55bf20257e3"
+  },
+  "_techniqueIndex": 0,
+  "_techniqueData": {
+    "0": {
+      "props": {
+        "amp": 0.2
+      },
+      "defines": {
+        "USE_TEXTURE": true,
+        "USE_FLAG": true
+      }
+    }
+  }
+}

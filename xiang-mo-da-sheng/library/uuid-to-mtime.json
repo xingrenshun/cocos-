@@ -1,0 +1,5522 @@
+{
+  "9836134e-b892-4283-b6b2-78b5acf3ed45": {
+    "asset": 1785305933148,
+    "meta": 1787973467257,
+    "relativePath": "effects"
+  },
+  "f8e6b000-5643-4b86-9080-aa680ce1f599": {
+    "asset": 1785305933172,
+    "meta": 1787973467259,
+    "relativePath": "image"
+  },
+  "5c3eedba-6c41-4c0c-9ba7-d91f813cbd1c": {
+    "asset": 1785305933174,
+    "meta": 1787973467260,
+    "relativePath": "materials"
+  },
+  "fc09f9bd-2cce-4605-b630-8145ef809ed6": {
+    "asset": 1785305933185,
+    "meta": 1787973467261,
+    "relativePath": "misc"
+  },
+  "db019bf7-f71c-4111-98cf-918ea180cb48": {
+    "asset": 1785305933203,
+    "meta": 1787973467262,
+    "relativePath": "model"
+  },
+  "f6e6dd15-71d1-4ffe-ace7-24fd39942c05": {
+    "asset": 1785305933206,
+    "meta": 1787973467263,
+    "relativePath": "obsolete"
+  },
+  "f743d2b6-b7ea-4c14-a55b-547ed4d0a045": {
+    "asset": 1785305933209,
+    "meta": 1787973467264,
+    "relativePath": "particle"
+  },
+  "ae6c6c98-11e4-452f-8758-75f5c6a56e83": {
+    "asset": 1785305933258,
+    "meta": 1787973467264,
+    "relativePath": "prefab"
+  },
+  "d8afc78c-4eac-4a9f-83dd-67bc70344d33": {
+    "asset": 1785305933270,
+    "meta": 1787973467265,
+    "relativePath": "resources"
+  },
+  "abc2cb62-7852-4525-a90d-d474487b88f2": {
+    "asset": 1785305933143,
+    "meta": 1787973467421,
+    "relativePath": "effects\\builtin-phong.effect"
+  },
+  "e2f00085-c597-422d-9759-52c360279106": {
+    "asset": 1785305933144,
+    "meta": 1787973467494,
+    "relativePath": "effects\\builtin-toon.effect"
+  },
+  "430eccbf-bf2c-4e6e-8c0c-884bbb487f32": {
+    "asset": 1785305933146,
+    "meta": 1787973467509,
+    "relativePath": "effects\\__builtin-editor-gizmo-line.effect"
+  },
+  "6c5cf6e1-b044-4eac-9431-835644d57381": {
+    "asset": 1785305933146,
+    "meta": 1787973467520,
+    "relativePath": "effects\\__builtin-editor-gizmo-unlit.effect"
+  },
+  "115286d1-2e10-49ee-aab4-341583f607e8": {
+    "asset": 1785305933148,
+    "meta": 1787973467554,
+    "relativePath": "effects\\__builtin-editor-gizmo.effect"
+  },
+  "71561142-4c83-4933-afca-cb7a17f67053": {
+    "asset": 1785305933152,
+    "meta": 1787973467618,
+    "relativePath": "image\\default_btn_disabled.png"
+  },
+  "b43ff3c2-02bb-4874-81f7-f2dea6970f18": {
+    "asset": 1785305933154,
+    "meta": 1787973467620,
+    "relativePath": "image\\default_btn_pressed.png"
+  },
+  "e851e89b-faa2-4484-bea6-5c01dd9f06e2": {
+    "asset": 1785305933154,
+    "meta": 1787973467628,
+    "relativePath": "image\\default_btn_normal.png"
+  },
+  "d81ec8ad-247c-4e62-aa3c-d35c4193c7af": {
+    "asset": 1785305933157,
+    "meta": 1787973467631,
+    "relativePath": "image\\default_panel.png"
+  },
+  "cfef78f1-c8df-49b7-8ed0-4c953ace2621": {
+    "asset": 1785305933158,
+    "meta": 1787973467635,
+    "relativePath": "image\\default_progressbar.png"
+  },
+  "edd215b9-2796-4a05-aaf5-81f96c9281ce": {
+    "asset": 1785305933155,
+    "meta": 1787973467636,
+    "relativePath": "image\\default_editbox_bg.png"
+  },
+  "e39e96e6-6f6e-413f-bcf1-ac7679bb648a": {
+    "asset": 1785305933197,
+    "meta": 1787973467647,
+    "relativePath": "model\\prefab"
+  },
+  "99170b0b-d210-46f1-b213-7d9e3f23098a": {
+    "asset": 1785305933158,
+    "meta": 1787973467638,
+    "relativePath": "image\\default_progressbar_bg.png"
+  },
+  "567dcd80-8bf4-4535-8a5a-313f1caf078a": {
+    "asset": 1785305933160,
+    "meta": 1787973467641,
+    "relativePath": "image\\default_radio_button_off.png"
+  },
+  "c4480a0a-6ac5-443f-8b40-361a14257fc8": {
+    "asset": 1785305933174,
+    "meta": 1787973468597,
+    "relativePath": "materials\\builtin-phong.mtl"
+  },
+  "4bab67cb-18e6-4099-b840-355f0473f890": {
+    "asset": 1785305933163,
+    "meta": 1787973467643,
+    "relativePath": "image\\default_scrollbar_bg.png"
+  },
+  "9d60001f-b5f4-4726-a629-2659e3ded0b8": {
+    "asset": 1785305933160,
+    "meta": 1787973467644,
+    "relativePath": "image\\default_radio_button_on.png"
+  },
+  "600301aa-3357-4a10-b086-84f011fa32ba": {
+    "asset": 1785305933151,
+    "meta": 1787973467646,
+    "relativePath": "image\\default-particle.png"
+  },
+  "0291c134-b3da-4098-b7b5-e397edbe947f": {
+    "asset": 1785305933162,
+    "meta": 1787973467792,
+    "relativePath": "image\\default_scrollbar.png"
+  },
+  "0275e94c-56a7-410f-bd1a-fc7483f7d14a": {
+    "asset": 1785305933168,
+    "meta": 1787973467971,
+    "relativePath": "image\\default_sprite_splash.png"
+  },
+  "d6d3ca85-4681-47c1-b5dd-d036a9d39ea2": {
+    "asset": 1785305933165,
+    "meta": 1787973467978,
+    "relativePath": "image\\default_scrollbar_vertical.png"
+  },
+  "617323dd-11f4-4dd3-8eec-0caf6b3b45b9": {
+    "asset": 1785305933165,
+    "meta": 1787973467982,
+    "relativePath": "image\\default_scrollbar_vertical_bg.png"
+  },
+  "6e056173-d285-473c-b206-40a7fff5386e": {
+    "asset": 1785305933166,
+    "meta": 1787973467986,
+    "relativePath": "image\\default_sprite.png"
+  },
+  "897ef7a1-4860-4f64-968d-f5924b18668a": {
+    "asset": 1785305933211,
+    "meta": 1787973468003,
+    "relativePath": "prefab\\2d-camera.prefab"
+  },
+  "2be36297-9abb-4fee-8049-9ed5e271da8a": {
+    "asset": 1785305933185,
+    "meta": 1787973468017,
+    "relativePath": "misc\\default_video.mp4"
+  },
+  "73a0903d-d80e-4e3c-aa67-f999543c08f5": {
+    "asset": 1785305933169,
+    "meta": 1787973467989,
+    "relativePath": "image\\default_toggle_checkmark.png"
+  },
+  "a3ee0214-b432-4865-9666-4a3211814282": {
+    "asset": 1785305933237,
+    "meta": 1787973468019,
+    "relativePath": "prefab\\light"
+  },
+  "c25b9d50-c8fc-4d27-beeb-6e7c1f2e5c0f": {
+    "asset": 1785305933169,
+    "meta": 1787973467991,
+    "relativePath": "image\\default_toggle_disabled.png"
+  },
+  "70d7cdb0-04cd-41bb-9480-c06a4785f386": {
+    "asset": 1785305933211,
+    "meta": 1787973468024,
+    "relativePath": "prefab\\3d-camera.prefab"
+  },
+  "b181c1e4-0a72-4a91-bfb0-ae6f36ca60bd": {
+    "asset": 1785305933172,
+    "meta": 1787973467994,
+    "relativePath": "image\\default_toggle_pressed.png"
+  },
+  "d29077ba-1627-4a72-9579-7b56a235340c": {
+    "asset": 1785305933171,
+    "meta": 1787973467996,
+    "relativePath": "image\\default_toggle_normal.png"
+  },
+  "70bbeb73-6dc2-4ee4-8faf-76b3a0e34ec4": {
+    "asset": 1785305933212,
+    "meta": 1787973468032,
+    "relativePath": "prefab\\3d-particle.prefab"
+  },
+  "ed88f13d-fcad-4848-aa35-65a2cb973584": {
+    "asset": 1785305933225,
+    "meta": 1787973468034,
+    "relativePath": "prefab\\3d-stage.prefab"
+  },
+  "2c937608-2562-40ea-b264-7395df6f0cea": {
+    "asset": 1785305933228,
+    "meta": 1787973468037,
+    "relativePath": "prefab\\canvas.prefab"
+  },
+  "27756ebb-3d33-44b0-9b96-e858fadd4dd4": {
+    "asset": 1785305933230,
+    "meta": 1787973468039,
+    "relativePath": "prefab\\label.prefab"
+  },
+  "972b9a4d-47ee-4c74-b5c3-61d8a69bc29f": {
+    "asset": 1785305933227,
+    "meta": 1787973468041,
+    "relativePath": "prefab\\button.prefab"
+  },
+  "8a96b965-2dc0-4e03-aa90-3b79cb93b5b4": {
+    "asset": 1785305933205,
+    "meta": 1787973468020,
+    "relativePath": "obsolete\\atom.png"
+  },
+  "61aeb05b-3b32-452b-8eed-2b76deeed554": {
+    "asset": 1785305933229,
+    "meta": 1787973468044,
+    "relativePath": "prefab\\editbox.prefab"
+  },
+  "785a442c-3ceb-45be-a46e-7317f625f3b9": {
+    "asset": 1785305933231,
+    "meta": 1787973468047,
+    "relativePath": "prefab\\layout.prefab"
+  },
+  "ca8401fe-ad6e-41a8-bd46-8e3e4e9945be": {
+    "asset": 1785305933238,
+    "meta": 1787973468065,
+    "relativePath": "prefab\\pageview.prefab"
+  },
+  "d0a82d39-bede-46c4-b698-c81ff0dedfff": {
+    "asset": 1785305933208,
+    "meta": 1787973468027,
+    "relativePath": "particle\\atom.png"
+  },
+  "cd33edea-55f5-46c2-958d-357a01384a36": {
+    "asset": 1785305933238,
+    "meta": 1787973468067,
+    "relativePath": "prefab\\particlesystem.prefab"
+  },
+  "4a37dd57-78cd-4cec-aad4-f11a73d12b63": {
+    "asset": 1785305933241,
+    "meta": 1787973468070,
+    "relativePath": "prefab\\richtext.prefab"
+  },
+  "5965ffac-69da-4b55-bcde-9225d0613c28": {
+    "asset": 1785305933240,
+    "meta": 1787973468074,
+    "relativePath": "prefab\\progressBar.prefab"
+  },
+  "96083d03-c332-4a3f-9386-d03e2d19e8ee": {
+    "asset": 1785305933248,
+    "meta": 1787973468086,
+    "relativePath": "prefab\\sprite.prefab"
+  },
+  "294c1663-4adf-4a1e-a795-53808011a38a": {
+    "asset": 1785305933268,
+    "meta": 1787973468086,
+    "relativePath": "resources\\effects"
+  },
+  "32044bd2-481f-4cf1-a656-e2b2fb1594eb": {
+    "asset": 1785305933242,
+    "meta": 1787973468089,
+    "relativePath": "prefab\\scrollview.prefab"
+  },
+  "bbee2217-c261-49bd-a8ce-708d6bcc3500": {
+    "asset": 1785305933280,
+    "meta": 1787973468090,
+    "relativePath": "resources\\materials"
+  },
+  "1f55e3be-b89b-4b79-88de-47fd31018044": {
+    "asset": 1785305933249,
+    "meta": 1787973468093,
+    "relativePath": "prefab\\sprite_splash.prefab"
+  },
+  "0e42ba95-1fa1-46aa-b2cf-143cd1bcee2c": {
+    "asset": 1785305933252,
+    "meta": 1787973468097,
+    "relativePath": "prefab\\tiledtile.prefab"
+  },
+  "7de03a80-4457-438d-95a7-3e7cdffd6086": {
+    "asset": 1785305933251,
+    "meta": 1787973468100,
+    "relativePath": "prefab\\tiledmap.prefab"
+  },
+  "0004d1cf-a0ad-47d8-ab17-34d3db9d35a3": {
+    "asset": 1785305933243,
+    "meta": 1787973468111,
+    "relativePath": "prefab\\slider.prefab"
+  },
+  "0d784963-d024-4ea6-a7db-03be0ad63010": {
+    "asset": 1785305933252,
+    "meta": 1787973468114,
+    "relativePath": "prefab\\toggle.prefab"
+  },
+  "d1b8be49-b0a0-435c-83b7-552bed4bbe35": {
+    "asset": 1785305933255,
+    "meta": 1787973468117,
+    "relativePath": "prefab\\toggleGroup.prefab"
+  },
+  "bf0a434c-84dd-4a8e-a08a-7a36f180cc75": {
+    "asset": 1785305933254,
+    "meta": 1787973468141,
+    "relativePath": "prefab\\toggleContainer.prefab"
+  },
+  "8c5001fd-07ee-4a4b-a8a0-63e15195e94d": {
+    "asset": 1785305933257,
+    "meta": 1787973468144,
+    "relativePath": "prefab\\webview.prefab"
+  },
+  "232d2782-c4bd-4bb4-9e01-909f03d6d3b9": {
+    "asset": 1785305933256,
+    "meta": 1787973468149,
+    "relativePath": "prefab\\videoplayer.prefab"
+  },
+  "fe1417b6-fe6b-46a4-ae7c-9fd331f33a2a": {
+    "asset": 1785305933188,
+    "meta": 1787973468155,
+    "relativePath": "model\\prefab\\capsule.prefab"
+  },
+  "b5fc2cf2-7942-483d-be1f-bbeadc4714ad": {
+    "asset": 1785305933191,
+    "meta": 1787973468156,
+    "relativePath": "model\\prefab\\cone.prefab"
+  },
+  "30682f87-9f0d-4f17-8a44-72863791461b": {
+    "asset": 1785305933260,
+    "meta": 1787973468183,
+    "relativePath": "resources\\effects\\builtin-2d-graphics.effect"
+  },
+  "144c3297-af63-49e8-b8ef-1cfa29b3be28": {
+    "asset": 1785305933261,
+    "meta": 1787973468208,
+    "relativePath": "resources\\effects\\builtin-2d-gray-sprite.effect"
+  },
+  "a87cc147-01b2-43f8-8e42-a7ca90b0c757": {
+    "asset": 1785305933188,
+    "meta": 1787973468211,
+    "relativePath": "model\\prefab\\box.prefab"
+  },
+  "f18742d7-56d2-4eb5-ae49-2d9d710b37c8": {
+    "asset": 1785305933262,
+    "meta": 1787973468223,
+    "relativePath": "resources\\effects\\builtin-2d-label.effect"
+  },
+  "6c9ef10d-b479-420b-bfe6-39cdda6a8ae0": {
+    "asset": 1785305933194,
+    "meta": 1787973468224,
+    "relativePath": "model\\prefab\\quad.prefab"
+  },
+  "0e93aeaa-0b53-4e40-b8e0-6268b4e07bd7": {
+    "asset": 1785305933263,
+    "meta": 1787973468242,
+    "relativePath": "resources\\effects\\builtin-2d-spine.effect"
+  },
+  "3f376125-a699-40ca-ad05-04d662eaa1f2": {
+    "asset": 1785305933194,
+    "meta": 1787973468244,
+    "relativePath": "model\\prefab\\plane.prefab"
+  },
+  "2874f8dd-416c-4440-81b7-555975426e93": {
+    "asset": 1785305933263,
+    "meta": 1787973468257,
+    "relativePath": "resources\\effects\\builtin-2d-sprite.effect"
+  },
+  "1c5e4038-953a-44c2-b620-0bbfc6170477": {
+    "asset": 1785305933192,
+    "meta": 1787973468261,
+    "relativePath": "model\\prefab\\cylinder.prefab"
+  },
+  "829a282c-b049-4019-bd38-5ace8d8a6417": {
+    "asset": 1785305933265,
+    "meta": 1787973468318,
+    "relativePath": "resources\\effects\\builtin-3d-particle.effect"
+  },
+  "2a7c0036-e0b3-4fe1-8998-89a54b8a2bec": {
+    "asset": 1785305933266,
+    "meta": 1787973468345,
+    "relativePath": "resources\\effects\\builtin-3d-trail.effect"
+  },
+  "c0040c95-c57f-49cd-9cbc-12316b73d0d4": {
+    "asset": 1785305933266,
+    "meta": 1787973468355,
+    "relativePath": "resources\\effects\\builtin-clear-stencil.effect"
+  },
+  "6d91e591-4ce0-465c-809f-610ec95019c6": {
+    "asset": 1785305933268,
+    "meta": 1787973468393,
+    "relativePath": "resources\\effects\\builtin-unlit.effect"
+  },
+  "2d9a4b85-b0ab-4c46-84c5-18f393ab2058": {
+    "asset": 1785305933195,
+    "meta": 1787973468397,
+    "relativePath": "model\\prefab\\sphere.prefab"
+  },
+  "de510076-056b-484f-b94c-83bef217d0e1": {
+    "asset": 1785305933197,
+    "meta": 1787973468399,
+    "relativePath": "model\\prefab\\torus.prefab"
+  },
+  "ddb99b39-7004-47cd-9705-751905c43c46": {
+    "asset": 1785305933234,
+    "meta": 1787973468403,
+    "relativePath": "prefab\\light\\directional.prefab"
+  },
+  "61906da3-7003-4bda-9abc-5769c76faee4": {
+    "asset": 1785305933233,
+    "meta": 1787973468406,
+    "relativePath": "prefab\\light\\ambient.prefab"
+  },
+  "0cf30284-9073-46bc-9eba-e62b69dbbff3": {
+    "asset": 1785305933235,
+    "meta": 1787973468410,
+    "relativePath": "prefab\\light\\point.prefab"
+  },
+  "f5331fd2-bf42-4ee3-a3fd-3e1657600eff": {
+    "asset": 1785305933237,
+    "meta": 1787973468413,
+    "relativePath": "prefab\\light\\spot.prefab"
+  },
+  "a153945d-2511-4c14-be7b-05d242f47d57": {
+    "asset": 1785305933271,
+    "meta": 1787973468647,
+    "relativePath": "resources\\materials\\builtin-2d-graphics.mtl"
+  },
+  "6f801092-0c37-4f30-89ef-c8d960825b36": {
+    "asset": 1785305933270,
+    "meta": 1787973468648,
+    "relativePath": "resources\\materials\\builtin-2d-base.mtl"
+  },
+  "3a7bb79f-32fd-422e-ada2-96f518fed422": {
+    "asset": 1785305933273,
+    "meta": 1787973468650,
+    "relativePath": "resources\\materials\\builtin-2d-gray-sprite.mtl"
+  },
+  "e02d87d4-e599-4d16-8001-e14891ac6506": {
+    "asset": 1785305933274,
+    "meta": 1787973468651,
+    "relativePath": "resources\\materials\\builtin-2d-label.mtl"
+  },
+  "7afd064b-113f-480e-b793-8817d19f63c3": {
+    "asset": 1785305933274,
+    "meta": 1787973468652,
+    "relativePath": "resources\\materials\\builtin-2d-spine.mtl"
+  },
+  "eca5d2f2-8ef6-41c2-bbe6-f9c79d09c432": {
+    "asset": 1785305933276,
+    "meta": 1787973468653,
+    "relativePath": "resources\\materials\\builtin-2d-sprite.mtl"
+  },
+  "cf7e0bb8-a81c-44a9-ad79-d28d43991032": {
+    "asset": 1785305933279,
+    "meta": 1787973468653,
+    "relativePath": "resources\\materials\\builtin-clear-stencil.mtl"
+  },
+  "466d4f9b-e5f4-4ea8-85d5-3c6e9a65658a": {
+    "asset": 1785305933277,
+    "meta": 1787973468655,
+    "relativePath": "resources\\materials\\builtin-3d-trail.mtl"
+  },
+  "432fa09c-cf03-4cff-a186-982604408a07": {
+    "asset": 1785305933277,
+    "meta": 1787973468656,
+    "relativePath": "resources\\materials\\builtin-3d-particle.mtl"
+  },
+  "2a296057-247c-4a1c-bbeb-0548b6c98650": {
+    "asset": 1785305933280,
+    "meta": 1787973468657,
+    "relativePath": "resources\\materials\\builtin-unlit.mtl"
+  },
+  "b8223619-7e38-47c4-841f-9160c232495a": {
+    "asset": 1785305933205,
+    "meta": 1787973468673,
+    "relativePath": "obsolete\\atom.plist"
+  },
+  "b2687ac4-099e-403c-a192-ff477686f4f5": {
+    "asset": 1785305933208,
+    "meta": 1787973468675,
+    "relativePath": "particle\\atom.plist"
+  },
+  "954fec8b-cd16-4bb9-a3b7-7719660e7558": {
+    "asset": 1785305933201,
+    "meta": 1787973470460,
+    "relativePath": "model\\primitives.fbx"
+  },
+  "353aaaa5-3101-4cfc-b1e1-c40d52b27dc7": {
+    "asset": 1780137816000,
+    "meta": 1787973472058,
+    "relativePath": "altes"
+  },
+  "a8a1053d-5e66-4a0e-bb83-a80540a9bafe": {
+    "asset": 1780137816000,
+    "meta": 1787973472059,
+    "relativePath": "commonGameAssets"
+  },
+  "f78a8535-210b-4076-899d-829d7c3ea0c9": {
+    "asset": 1780137816000,
+    "meta": 1787973472060,
+    "relativePath": "fontBundle"
+  },
+  "ac06500d-2505-4da8-8bbc-4e07c1ab79ab": {
+    "asset": 1780137816000,
+    "meta": 1787973472060,
+    "relativePath": "gameBundle"
+  },
+  "5698a6fc-fe19-4947-aba0-bd979ef394c5": {
+    "asset": 1780137816000,
+    "meta": 1787973472061,
+    "relativePath": "GameFrameBundle"
+  },
+  "57371d22-a441-4262-907a-5d1a1e3073bd": {
+    "asset": 1780137816000,
+    "meta": 1787973472063,
+    "relativePath": "levelBundles"
+  },
+  "7f2a9c70-1650-499a-aa45-930f0e8a9636": {
+    "asset": 1780137816000,
+    "meta": 1787973472064,
+    "relativePath": "mainRes"
+  },
+  "cd48a1ac-5d9a-44bb-916c-7edb342698b6": {
+    "asset": 1780137816000,
+    "meta": 1787973472064,
+    "relativePath": "mainScenes"
+  },
+  "70acc464-b884-420a-b8cb-3cf29f8384ca": {
+    "asset": 1780137816000,
+    "meta": 1787973472066,
+    "relativePath": "modes"
+  },
+  "e14e8154-5b45-4000-be60-4889f94bc6dd": {
+    "asset": 1780137816000,
+    "meta": 1787973472067,
+    "relativePath": "o1ModuleRes"
+  },
+  "37c4630d-f8db-4985-9b0a-dd0338cb21a2": {
+    "asset": 1780137816000,
+    "meta": 1787973472068,
+    "relativePath": "o1SceneBundles"
+  },
+  "93e4e9d2-a2d4-453e-9782-b7722205530f": {
+    "asset": 1780137816000,
+    "meta": 1787973472069,
+    "relativePath": "resources"
+  },
+  "4d0e6335-8adf-4bf1-a79c-00851900ec0e": {
+    "asset": 1780137816000,
+    "meta": 1787973472070,
+    "relativePath": "scripts"
+  },
+  "7c289f7b-3599-4440-80ba-23c9b0f26bfc": {
+    "asset": 1780137816000,
+    "meta": 1787973472073,
+    "relativePath": "altes\\button"
+  },
+  "b8cf9d33-dfaa-4e1f-946f-208d22706262": {
+    "asset": 1780137816000,
+    "meta": 1787973472145,
+    "relativePath": "altes\\modalTitle"
+  },
+  "c2ec0d48-430b-41d4-9fa5-c86fa186b605": {
+    "asset": 1780137816000,
+    "meta": 1787973472131,
+    "relativePath": "altes\\cb.png"
+  },
+  "a2f55103-e79d-42d2-8b76-beec86097541": {
+    "asset": 1780137816000,
+    "meta": 1787973472138,
+    "relativePath": "altes\\cb2.png"
+  },
+  "b2aed03b-dce8-4a19-b348-03aff0ab2607": {
+    "asset": 1780137816000,
+    "meta": 1787973472141,
+    "relativePath": "altes\\left.png"
+  },
+  "56f86fd6-acbe-4a1c-a80f-bb946619b66d": {
+    "asset": 1780137816000,
+    "meta": 1787973472144,
+    "relativePath": "altes\\linghun.png"
+  },
+  "92f18a0d-7d92-4858-adfb-3115ae5e13f2": {
+    "asset": 1780137816000,
+    "meta": 1787973472149,
+    "relativePath": "altes\\close.png"
+  },
+  "2fb93af3-bc90-43f7-8ad8-9493a62a87a4": {
+    "asset": 1780137816000,
+    "meta": 1787973472154,
+    "relativePath": "altes\\cb1.png"
+  },
+  "f90447e7-44e4-4962-830d-faa45773fcc9": {
+    "asset": 1780137816000,
+    "meta": 1787973472157,
+    "relativePath": "altes\\levelBg.png"
+  },
+  "9f9b954d-35d3-431b-9137-952139c9fe91": {
+    "asset": 1780137816000,
+    "meta": 1787973472171,
+    "relativePath": "altes\\backGame.png"
+  },
+  "35c649cf-ee49-407d-a111-ec77ef0e2058": {
+    "asset": 1780137816000,
+    "meta": 1787973472174,
+    "relativePath": "altes\\hechengbg.png"
+  },
+  "7dc3141a-b756-4898-9b64-2842700dea3c": {
+    "asset": 1780137816000,
+    "meta": 1787973472180,
+    "relativePath": "altes\\add.png"
+  },
+  "6a261332-4c47-4022-b26b-1b257b1a4c85": {
+    "asset": 1780137816000,
+    "meta": 1787973472184,
+    "relativePath": "altes\\homerole.png"
+  },
+  "f9002fb9-9fb7-4e2d-9bd6-2cd580861eaa": {
+    "asset": 1780137816000,
+    "meta": 1787973472201,
+    "relativePath": "altes\\lock.png"
+  },
+  "30efa6c2-7eae-4c6e-a2da-47f16273e95a": {
+    "asset": 1780137816000,
+    "meta": 1787973472209,
+    "relativePath": "altes\\maskLabel.png"
+  },
+  "80b73ae2-0342-4511-8b60-aa7861b1c66f": {
+    "asset": 1780137816000,
+    "meta": 1787973472212,
+    "relativePath": "altes\\bg.png"
+  },
+  "5fa37f3d-9b82-4e90-bb9c-9669220a3a6a": {
+    "asset": 1780137816000,
+    "meta": 1787973472216,
+    "relativePath": "altes\\phb.png"
+  },
+  "2a9f8eb6-5271-4fa3-bb59-2bfb63756a10": {
+    "asset": 1780137816000,
+    "meta": 1787973472220,
+    "relativePath": "altes\\paiz.png"
+  },
+  "e921b51b-0373-4acb-86fc-1ba8339a448c": {
+    "asset": 1780137816000,
+    "meta": 1787973472224,
+    "relativePath": "altes\\right.png"
+  },
+  "11f48f4c-adc6-478b-809b-989f876329a5": {
+    "asset": 1780137816000,
+    "meta": 1787973472227,
+    "relativePath": "altes\\openGameBtn.png"
+  },
+  "65a55a9a-dfe1-4b3f-b06d-cd7644895aa6": {
+    "asset": 1780137816000,
+    "meta": 1787973472231,
+    "relativePath": "altes\\proress.png"
+  },
+  "55aae498-174f-457a-a30e-1e10955fc2f8": {
+    "asset": 1780137816000,
+    "meta": 1787973472232,
+    "relativePath": "altes\\logo.png"
+  },
+  "a9dfa97d-50a0-4e5d-be01-35a3490625c8": {
+    "asset": 1780137816000,
+    "meta": 1787973472238,
+    "relativePath": "altes\\pop-box.png"
+  },
+  "4a287bcb-ffd9-4cab-bd90-2591f24160f9": {
+    "asset": 1780137816000,
+    "meta": 1787973472250,
+    "relativePath": "altes\\role.png"
+  },
+  "3bb6d580-6c83-4f70-aac3-61c7e5d59808": {
+    "asset": 1780137816000,
+    "meta": 1787973472252,
+    "relativePath": "altes\\roleLoading.png"
+  },
+  "65ba82bc-0ff2-4310-9c1b-d5da5b0d7361": {
+    "asset": 1780137816000,
+    "meta": 1787973472264,
+    "relativePath": "altes\\share.png"
+  },
+  "76d8416a-9d39-478c-b843-1a88206e0239": {
+    "asset": 1780137816000,
+    "meta": 1787973472268,
+    "relativePath": "altes\\selet-act.png"
+  },
+  "96bab7c2-cf15-4765-8dba-6f46925c953d": {
+    "asset": 1780137816000,
+    "meta": 1787973472271,
+    "relativePath": "altes\\set.png"
+  },
+  "4cbce773-f12a-4239-a2de-cb919e3ae1fa": {
+    "asset": 1780137816000,
+    "meta": 1787973472274,
+    "relativePath": "altes\\selet.png"
+  },
+  "83c87923-4f50-41e0-90af-b35373a86502": {
+    "asset": 1780137816000,
+    "meta": 1787973472297,
+    "relativePath": "commonGameAssets\\peopleArchery"
+  },
+  "696c06da-a95c-40e7-acea-00069b9bf6a4": {
+    "asset": 1780137816000,
+    "meta": 1787973472283,
+    "relativePath": "altes\\sy-off.png"
+  },
+  "37fa2bce-69e0-4a4f-82f9-c5f7ef673d0a": {
+    "asset": 1780137816000,
+    "meta": 1787973472315,
+    "relativePath": "fontBundle\\font.TTF"
+  },
+  "c821827b-88ab-4cd3-86f5-a4d4a8b0c6c0": {
+    "asset": 1780137816000,
+    "meta": 1787973472286,
+    "relativePath": "altes\\sy-on.png"
+  },
+  "2346936b-7f83-4c52-aaf6-aeed32a41650": {
+    "asset": 1780137816000,
+    "meta": 1787973472317,
+    "relativePath": "gameBundle\\commonPrefab"
+  },
+  "c09780bc-9ab1-4725-80a1-1293f01685a3": {
+    "asset": 1780137816000,
+    "meta": 1787973472317,
+    "relativePath": "gameBundle\\config"
+  },
+  "3e2e72c7-b9ab-4129-b429-4ad376d09bca": {
+    "asset": 1780137816000,
+    "meta": 1787973472290,
+    "relativePath": "altes\\tili.png"
+  },
+  "7b52063d-3120-4f86-bfa3-8071ba2c7b8f": {
+    "asset": 1780137816000,
+    "meta": 1787973472320,
+    "relativePath": "gameBundle\\UI"
+  },
+  "7b968927-1668-47de-a1ff-7b0336cee23a": {
+    "asset": 1780137816000,
+    "meta": 1787973472323,
+    "relativePath": "GameFrameBundle\\ani"
+  },
+  "1dfa220e-687f-4864-8a45-a7b7afdf1000": {
+    "asset": 1780137816000,
+    "meta": 1787973472293,
+    "relativePath": "altes\\tlBg.png"
+  },
+  "41fd503d-01f1-4e15-b164-c5b150a016c0": {
+    "asset": 1780137816000,
+    "meta": 1787973472326,
+    "relativePath": "GameFrameBundle\\Img"
+  },
+  "971e5878-9fc6-4ee5-abcb-7aea9b49aae4": {
+    "asset": 1780137816000,
+    "meta": 1787973472328,
+    "relativePath": "GameFrameBundle\\Obj"
+  },
+  "a8c02a80-c8c6-415a-b118-fef542ee917e": {
+    "asset": 1780137816000,
+    "meta": 1787973472295,
+    "relativePath": "altes\\winBoxShaw.png"
+  },
+  "f0ce7e56-ad9f-40f9-9d83-c86c708bebee": {
+    "asset": 1780137816000,
+    "meta": 1787973472332,
+    "relativePath": "GameFrameBundle\\Page"
+  },
+  "d91aa043-302d-43d1-9941-dcd144e04626": {
+    "asset": 1780137816000,
+    "meta": 1787973472299,
+    "relativePath": "altes\\tilibg.png"
+  },
+  "698752d1-6cf0-4708-a035-caabf2b7d636": {
+    "asset": 1780137816000,
+    "meta": 1787973472337,
+    "relativePath": "GameFrameBundle\\Prefab"
+  },
+  "8505a28d-f59c-4f9f-a4ac-5eed5c433ca1": {
+    "asset": 1780137816000,
+    "meta": 1787973472338,
+    "relativePath": "levelBundles\\level29"
+  },
+  "d33863db-1cee-47cb-b0e8-3c762232afc7": {
+    "asset": 1780137816000,
+    "meta": 1787973472339,
+    "relativePath": "levelBundles\\level32"
+  },
+  "cd68847b-8bb9-4f8a-a2ea-0786640a65e1": {
+    "asset": 1780137816000,
+    "meta": 1787973472344,
+    "relativePath": "levelBundles\\level_abb_00001"
+  },
+  "17f83ef5-5853-4880-b0ae-8b7537b28e4c": {
+    "asset": 1780137816000,
+    "meta": 1787973472346,
+    "relativePath": "levelBundles\\level_abb_00002"
+  },
+  "705690ce-9a3f-4a1b-b483-420ed580953a": {
+    "asset": 1780137816000,
+    "meta": 1787973472347,
+    "relativePath": "levelBundles\\level_abb_00003"
+  },
+  "eb4324a3-7425-4766-b1bc-1930aa612b95": {
+    "asset": 1780137816000,
+    "meta": 1787973472348,
+    "relativePath": "levelBundles\\level_abb_00006"
+  },
+  "1f12bfdf-73f3-47b4-adf6-e944a18d6892": {
+    "asset": 1780137816000,
+    "meta": 1787973472336,
+    "relativePath": "altes\\winDj.png"
+  },
+  "b60924b1-6212-42a3-9eb9-9a1eab4913c2": {
+    "asset": 1780137816000,
+    "meta": 1787973472353,
+    "relativePath": "levelBundles\\level_abb_00007"
+  },
+  "f4e9d4ca-4640-4875-9646-4a4630a89f56": {
+    "asset": 1780137816000,
+    "meta": 1787973472356,
+    "relativePath": "levelBundles\\level_abb_00008"
+  },
+  "65a28006-055d-4255-b3de-9b288f2d9f77": {
+    "asset": 1780137816000,
+    "meta": 1787973472359,
+    "relativePath": "levelBundles\\level_abb_00009"
+  },
+  "1c39cae9-98ce-4add-b85e-3583196b0632": {
+    "asset": 1780137816000,
+    "meta": 1787973472360,
+    "relativePath": "levelBundles\\level_abb_00010"
+  },
+  "a54403af-23f4-4119-9f2d-0a47d6b8de3a": {
+    "asset": 1780137816000,
+    "meta": 1787973472343,
+    "relativePath": "altes\\winLingT.png"
+  },
+  "d5dbadc7-078f-435a-b229-52ebfd7c60a0": {
+    "asset": 1780137816000,
+    "meta": 1787973472361,
+    "relativePath": "levelBundles\\level_abb_00011"
+  },
+  "a7f900d9-3dcc-486e-b1f8-b2bfc81340f3": {
+    "asset": 1780137816000,
+    "meta": 1787973472365,
+    "relativePath": "levelBundles\\level_abb_00012"
+  },
+  "96f9f8f6-0aa2-4b46-ba71-7a2f60d070c9": {
+    "asset": 1780137816000,
+    "meta": 1787973472352,
+    "relativePath": "altes\\yun-1.png"
+  },
+  "fd47d99d-25b0-42b7-bfca-5b020c604358": {
+    "asset": 1780137816000,
+    "meta": 1787973472367,
+    "relativePath": "mainRes\\anim"
+  },
+  "98a07ab8-bf4f-48a1-b8d6-a960b4a704a7": {
+    "asset": 1780137816000,
+    "meta": 1787973472372,
+    "relativePath": "mainRes\\loading"
+  },
+  "a634856a-e3f1-4fe3-8f1e-6f6ccf232939": {
+    "asset": 1780137816000,
+    "meta": 1787973472374,
+    "relativePath": "modes\\normalMode"
+  },
+  "3ea0c759-ad88-409d-a78a-c51cda854c66": {
+    "asset": 1780137816000,
+    "meta": 1787973472375,
+    "relativePath": "o1ModuleRes\\preload"
+  },
+  "a4587775-44e0-4220-aeee-9ff5d13f6678": {
+    "asset": 1780137816000,
+    "meta": 1787973472376,
+    "relativePath": "o1ModuleRes\\public"
+  },
+  "6e4aa67e-90c4-435b-a1a8-1755043c91c0": {
+    "asset": 1780137816000,
+    "meta": 1787973472364,
+    "relativePath": "altes\\wonBoxShaw.png"
+  },
+  "923c9b3b-a5b4-461e-b584-36484156d9b5": {
+    "asset": 1780137816000,
+    "meta": 1787973472377,
+    "relativePath": "o1SceneBundles\\hall"
+  },
+  "28cea5ff-5bf1-474d-922a-298f1f2c3201": {
+    "asset": 1780137816000,
+    "meta": 1787973472379,
+    "relativePath": "resources\\effect"
+  },
+  "05a03f14-e0f7-465c-afa3-704f96cf3418": {
+    "asset": 1780137816000,
+    "meta": 1787973472366,
+    "relativePath": "altes\\winTop.png"
+  },
+  "627eec52-b150-40cd-ba2e-2e716f6bda10": {
+    "asset": 1780137816000,
+    "meta": 1787973472382,
+    "relativePath": "resources\\Json"
+  },
+  "9e9f8f5e-b7e7-4be3-9b34-59ece75a1ae6": {
+    "asset": 1780137816000,
+    "meta": 1787973472371,
+    "relativePath": "altes\\yun.png"
+  },
+  "a005e7bf-0c80-415d-9124-ae422b5cc1ce": {
+    "asset": 1780137816000,
+    "meta": 1787973472384,
+    "relativePath": "scripts\\config"
+  },
+  "d2c056e8-2a2a-47df-8020-61b4e38b557a": {
+    "asset": 1780137816000,
+    "meta": 1787973472476,
+    "relativePath": "scripts\\douyin.ts"
+  },
+  "f17e7fb4-e470-44d1-b508-303a08ad3987": {
+    "asset": 1780137816000,
+    "meta": 1787973472478,
+    "relativePath": "scripts\\engines"
+  },
+  "cfd4c045-43d2-4716-9a65-94b73d6e78cc": {
+    "asset": 1780137816000,
+    "meta": 1787973472479,
+    "relativePath": "scripts\\Game"
+  },
+  "b8268874-6d48-4bb1-8815-8de6c6e9a6fa": {
+    "asset": 1780137816000,
+    "meta": 1787973472480,
+    "relativePath": "scripts\\levelBundles"
+  },
+  "2b59cbfb-489b-4a74-9bda-a5e90fa27c4a": {
+    "asset": 1780137816000,
+    "meta": 1787973472381,
+    "relativePath": "altes\\wonTop.png"
+  },
+  "a9a7d06b-697f-4e13-8d04-1fe7ed0b3375": {
+    "asset": 1780137816000,
+    "meta": 1787973472499,
+    "relativePath": "scripts\\modal.ts"
+  },
+  "a4e31144-af4f-421e-91c3-8babd988dd81": {
+    "asset": 1780137816000,
+    "meta": 1787973472500,
+    "relativePath": "scripts\\modes"
+  },
+  "194c1bd9-822e-46fd-993f-d76590619b3f": {
+    "asset": 1780137816000,
+    "meta": 1787973472501,
+    "relativePath": "scripts\\O1ModuleRes"
+  },
+  "f75e0922-6689-4fcd-9ae2-c312266cb2e9": {
+    "asset": 1780137816000,
+    "meta": 1787973472383,
+    "relativePath": "altes\\yy-off.png"
+  },
+  "5e4bcbfd-b030-494c-87b7-201f8790d0cb": {
+    "asset": 1780137816000,
+    "meta": 1787973472502,
+    "relativePath": "scripts\\res"
+  },
+  "3979ce98-f57e-4764-94a6-4dcb289ee5f3": {
+    "asset": 1780137816000,
+    "meta": 1787973472504,
+    "relativePath": "scripts\\scenes"
+  },
+  "f6fc49c4-0e34-4a8d-842c-b510169eb2dd": {
+    "asset": 1780137816000,
+    "meta": 1787973472387,
+    "relativePath": "altes\\yy-on.png"
+  },
+  "0c744db7-6142-4383-9096-c84d445c88b4": {
+    "asset": 1780137816000,
+    "meta": 1787973472506,
+    "relativePath": "scripts\\sdk"
+  },
+  "27b594d3-0653-4883-84ed-8307eeceaba7": {
+    "asset": 1780137816000,
+    "meta": 1787973472520,
+    "relativePath": "mainScenes\\loading.fire"
+  },
+  "5d4a8cc6-e3a4-44e6-9606-f939e94d7279": {
+    "asset": 1780137816000,
+    "meta": 1787973472564,
+    "relativePath": "mainScenes\\start.fire"
+  },
+  "1fbbc7b9-6ca9-44b2-8c35-081b5133a716": {
+    "asset": 1780137816000,
+    "meta": 1787973472504,
+    "relativePath": "gameBundle\\electricIcon.png"
+  },
+  "940d251f-f488-496a-ad3c-af6dde6d1e79": {
+    "asset": 1780137816000,
+    "meta": 1787973472516,
+    "relativePath": "altes\\位图 (4).png"
+  },
+  "0d3bc2eb-5f38-469f-8fbe-7124fe77f3c3": {
+    "asset": 1780137816000,
+    "meta": 1787973472591,
+    "relativePath": "altes\\button\\12.png"
+  },
+  "e8b2fe87-ac0e-4148-a2f5-de48726c0102": {
+    "asset": 1780137816000,
+    "meta": 1787973472594,
+    "relativePath": "altes\\button\\14.png"
+  },
+  "e2dae304-8479-47a5-92da-b7a952b60faf": {
+    "asset": 1780137816000,
+    "meta": 1787973472597,
+    "relativePath": "altes\\button\\15.png"
+  },
+  "c4e29980-7354-44c0-ad5d-04fac7bc48f4": {
+    "asset": 1780137816000,
+    "meta": 1787973472615,
+    "relativePath": "altes\\button\\AutoAtlas.pac"
+  },
+  "37ebfd57-cee9-4682-ad1c-ca9bc6518c08": {
+    "asset": 1780137816000,
+    "meta": 1787973472602,
+    "relativePath": "altes\\button\\16.png"
+  },
+  "4212bda5-16be-4dca-9165-e0098a1db84c": {
+    "asset": 1780137816000,
+    "meta": 1787973472605,
+    "relativePath": "altes\\button\\1.png"
+  },
+  "1896e2cc-11ce-4b75-bab9-450868311ad0": {
+    "asset": 1780137816000,
+    "meta": 1787973472607,
+    "relativePath": "altes\\button\\13.png"
+  },
+  "3ca7166a-ebf2-4c9d-95e6-be3e4eea0ebc": {
+    "asset": 1780137816000,
+    "meta": 1787973472610,
+    "relativePath": "altes\\button\\11.png"
+  },
+  "7783575c-03b0-4ddb-9a54-b8673201ecff": {
+    "asset": 1780137816000,
+    "meta": 1787973472614,
+    "relativePath": "altes\\button\\10.png"
+  },
+  "3e0b3636-4a22-493c-8efa-2591d9a7641d": {
+    "asset": 1780137816000,
+    "meta": 1787973472618,
+    "relativePath": "altes\\button\\19.png"
+  },
+  "63d3ae07-12ef-4222-9959-e401eed72263": {
+    "asset": 1780137816000,
+    "meta": 1787973472621,
+    "relativePath": "altes\\button\\17.png"
+  },
+  "3337509a-69de-40e8-9ba2-67eee4768136": {
+    "asset": 1780137816000,
+    "meta": 1787973472623,
+    "relativePath": "altes\\button\\18.png"
+  },
+  "01cdb569-2c43-4c44-a89b-62a6a1e7b978": {
+    "asset": 1780137816000,
+    "meta": 1787973472628,
+    "relativePath": "altes\\button\\2.png"
+  },
+  "4f99d8c6-e0ab-4eed-9a49-9c17d9bee275": {
+    "asset": 1780137816000,
+    "meta": 1787973472666,
+    "relativePath": "altes\\modalTitle\\AutoAtlas.pac"
+  },
+  "553256aa-c9ef-4a6d-96b8-f4bc31adb04f": {
+    "asset": 1780137816000,
+    "meta": 1787973472667,
+    "relativePath": "commonGameAssets\\peopleArchery\\anim"
+  },
+  "e45666b7-2e2d-405d-873d-03200b2342dd": {
+    "asset": 1780137816000,
+    "meta": 1787973472650,
+    "relativePath": "altes\\button\\5.png"
+  },
+  "2f155d6c-d268-4ebb-8946-0e54fdbaad6f": {
+    "asset": 1780137816000,
+    "meta": 1787973472656,
+    "relativePath": "altes\\button\\4.png"
+  },
+  "ec69866c-669f-47aa-8996-eb1c9ad642f3": {
+    "asset": 1780137816000,
+    "meta": 1787973472669,
+    "relativePath": "commonGameAssets\\peopleArchery\\bg"
+  },
+  "b0349587-9675-42e6-b5d4-03df5aaf12de": {
+    "asset": 1780137816000,
+    "meta": 1787973472658,
+    "relativePath": "altes\\button\\6.png"
+  },
+  "09034e9b-ad7a-4331-bb57-3f16519326e4": {
+    "asset": 1780137816000,
+    "meta": 1787973472672,
+    "relativePath": "commonGameAssets\\peopleArchery\\bullet"
+  },
+  "23c0260d-f963-486e-94b5-df82bdd03957": {
+    "asset": 1780137816000,
+    "meta": 1787973472660,
+    "relativePath": "altes\\button\\8.png"
+  },
+  "2d36a3e0-a9a7-4110-818c-32bd2f3d5f6f": {
+    "asset": 1780137816000,
+    "meta": 1787973472664,
+    "relativePath": "altes\\button\\close.png"
+  },
+  "3875c8f7-8f01-42b5-9e23-99154ea049df": {
+    "asset": 1780137816000,
+    "meta": 1787973472675,
+    "relativePath": "commonGameAssets\\peopleArchery\\dialog"
+  },
+  "95c1a741-f36f-4484-88a4-ee44b22a8e93": {
+    "asset": 1780137816000,
+    "meta": 1787973472679,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game"
+  },
+  "63fc815d-4d2e-479a-82d9-68e8ac8e76f5": {
+    "asset": 1780137816000,
+    "meta": 1787973472680,
+    "relativePath": "commonGameAssets\\peopleArchery\\getPeopleMoney"
+  },
+  "7cd28399-9814-4cc5-aca0-7b020552e3b0": {
+    "asset": 1780137816000,
+    "meta": 1787973472682,
+    "relativePath": "commonGameAssets\\peopleArchery\\level_abb_peopleArchery"
+  },
+  "cc628574-f403-4736-aecf-0209775172e3": {
+    "asset": 1780137816000,
+    "meta": 1787973472668,
+    "relativePath": "altes\\button\\3.png"
+  },
+  "0e1b9955-3ffa-4ca0-9946-870bd4c5a1b3": {
+    "asset": 1780137816000,
+    "meta": 1787973472683,
+    "relativePath": "commonGameAssets\\peopleArchery\\resultPage"
+  },
+  "b54c0391-8a18-4022-b146-a1419839ed66": {
+    "asset": 1780137816000,
+    "meta": 1787973472670,
+    "relativePath": "altes\\button\\9.png"
+  },
+  "01a3573b-d28c-4eb8-a3b1-07f3dea4075c": {
+    "asset": 1780137816000,
+    "meta": 1787973472686,
+    "relativePath": "commonGameAssets\\peopleArchery\\selectWeapon"
+  },
+  "f76e889b-cab4-4135-93be-8f5b3c357381": {
+    "asset": 1780137816000,
+    "meta": 1787973472674,
+    "relativePath": "altes\\button\\7.png"
+  },
+  "bd6784c9-5685-4f16-b9e1-75d22ba28c8a": {
+    "asset": 1780137816000,
+    "meta": 1787973472690,
+    "relativePath": "commonGameAssets\\peopleArchery\\synthPage"
+  },
+  "d066b11b-1de1-4311-8008-d32881f1bd8d": {
+    "asset": 1780137816000,
+    "meta": 1787973472693,
+    "relativePath": "gameBundle\\commonPrefab\\level_abb_relationalGraph"
+  },
+  "724a0ce0-dae1-4c45-a3ee-d90f822b1fa9": {
+    "asset": 1780137816000,
+    "meta": 1787973472693,
+    "relativePath": "gameBundle\\config\\csv"
+  },
+  "c0557c92-ff2e-4892-9627-9520f4b674d2": {
+    "asset": 1780137816000,
+    "meta": 1787973472694,
+    "relativePath": "gameBundle\\UI\\btn"
+  },
+  "04799bd4-4201-4f5d-90d0-9d83cb95986c": {
+    "asset": 1780137816000,
+    "meta": 1787973472695,
+    "relativePath": "gameBundle\\UI\\dialog"
+  },
+  "781573b7-31b1-4ed9-9314-746994f9a95c": {
+    "asset": 1780137816000,
+    "meta": 1787973472696,
+    "relativePath": "GameFrameBundle\\Img\\Game"
+  },
+  "18b4c376-3e69-4a5b-bf2a-08287d9e1e95": {
+    "asset": 1780137816000,
+    "meta": 1787973472684,
+    "relativePath": "altes\\modalTitle\\1.png"
+  },
+  "61afb7a3-2e17-4504-96bc-6bd5549bb6dc": {
+    "asset": 1780137816000,
+    "meta": 1787973472701,
+    "relativePath": "GameFrameBundle\\Img\\Page"
+  },
+  "7a231171-86b5-4273-8a78-0b779c0ec97c": {
+    "asset": 1780137816000,
+    "meta": 1787973472689,
+    "relativePath": "altes\\modalTitle\\2.png"
+  },
+  "290c5fc1-118c-4ee1-a078-0e2796b9786d": {
+    "asset": 1780137816000,
+    "meta": 1787973472709,
+    "relativePath": "GameFrameBundle\\ani\\powerBtn.anim"
+  },
+  "61549ecc-1b6e-45f0-be50-96994aa69d50": {
+    "asset": 1780137816000,
+    "meta": 1787973472729,
+    "relativePath": "GameFrameBundle\\Page\\level_peopleArchery_ResultPage.prefab"
+  },
+  "a53d0fc5-d92f-4d93-8d4d-4957f14bccba": {
+    "asset": 1780137816000,
+    "meta": 1787973472732,
+    "relativePath": "GameFrameBundle\\Obj\\LevelBtn.prefab"
+  },
+  "e54088bc-6dd6-4165-b199-8c7c2c4375a3": {
+    "asset": 1780137816000,
+    "meta": 1787973472735,
+    "relativePath": "GameFrameBundle\\Page\\PageBase.prefab"
+  },
+  "2637d9af-b551-4857-aa33-e37ed14a10e7": {
+    "asset": 1780137816000,
+    "meta": 1787973472739,
+    "relativePath": "GameFrameBundle\\Page\\ModeMenu.prefab"
+  },
+  "0fab700f-d992-4954-ab7b-7feb272960eb": {
+    "asset": 1780137816000,
+    "meta": 1787973472747,
+    "relativePath": "GameFrameBundle\\Page\\level_peopleArchery_ExitDialog.prefab"
+  },
+  "f00e56aa-3da6-4eec-a8fc-c5dad92e0a05": {
+    "asset": 1780137816000,
+    "meta": 1787973472749,
+    "relativePath": "levelBundles\\level29\\img"
+  },
+  "f20a5a68-418e-4e51-ac15-c79ce6b86211": {
+    "asset": 1780137816000,
+    "meta": 1787973472700,
+    "relativePath": "altes\\button\\winLinghun.png"
+  },
+  "383ee91a-8f51-442e-a7c2-85671affb22e": {
+    "asset": 1780137816000,
+    "meta": 1787973472753,
+    "relativePath": "GameFrameBundle\\Page\\PeopleArcheryGetMoneyPage.prefab"
+  },
+  "928ac8a5-fabe-4d9d-961e-d7ec2677f338": {
+    "asset": 1780137816000,
+    "meta": 1787973472766,
+    "relativePath": "GameFrameBundle\\Page\\peopleArcheryRougePage.prefab"
+  },
+  "cff520d2-a4df-4f5a-bc8f-67bc0efd8c03": {
+    "asset": 1780137816000,
+    "meta": 1787973472706,
+    "relativePath": "altes\\modalTitle\\3.png"
+  },
+  "e851022a-a1d0-4d32-ba45-ec7bb4114a4a": {
+    "asset": 1780137816000,
+    "meta": 1787973472790,
+    "relativePath": "GameFrameBundle\\Page\\PeopleArcherySynthPage.prefab"
+  },
+  "bfb29b7e-0a1a-4ba8-b597-547f1e5e996d": {
+    "asset": 1780137816000,
+    "meta": 1787973472794,
+    "relativePath": "GameFrameBundle\\Page\\peopleArcherySelectRolePage.prefab"
+  },
+  "10a217c5-566f-4f2e-8435-32023684ccf1": {
+    "asset": 1780137816000,
+    "meta": 1787973472799,
+    "relativePath": "GameFrameBundle\\Page\\peopleArcheryStartPage.prefab"
+  },
+  "06bf12de-a980-4e05-900f-5c93132de477": {
+    "asset": 1780137816000,
+    "meta": 1787973472806,
+    "relativePath": "GameFrameBundle\\Prefab\\ef_Door.prefab"
+  },
+  "95d6fb5c-963c-4624-be2a-ca30d0d2ecae": {
+    "asset": 1780137816000,
+    "meta": 1787973472808,
+    "relativePath": "GameFrameBundle\\Page\\PeopleInGamePage.prefab"
+  },
+  "a57c1846-dd7a-4c64-8136-dab8334be996": {
+    "asset": 1780137816000,
+    "meta": 1787973472811,
+    "relativePath": "levelBundles\\level29\\level29.prefab"
+  },
+  "4739ac95-87eb-44b5-88f7-772e11ffb781": {
+    "asset": 1780137816000,
+    "meta": 1787973472780,
+    "relativePath": "altes\\modalTitle\\5.png"
+  },
+  "ce578ad5-fa19-48a3-8551-e5b6c346cfeb": {
+    "asset": 1780137816000,
+    "meta": 1787973472818,
+    "relativePath": "levelBundles\\level32\\level32.prefab"
+  },
+  "ca039401-7ab7-4858-bde4-e92cba901411": {
+    "asset": 1780137816000,
+    "meta": 1787973472821,
+    "relativePath": "levelBundles\\level_abb_00001\\level_abb_00001.prefab"
+  },
+  "aa6a9872-1124-442b-94a9-de12214c9f7d": {
+    "asset": 1780137816000,
+    "meta": 1787973472826,
+    "relativePath": "levelBundles\\level_abb_00002\\level_abb_00002.prefab"
+  },
+  "aed09cd8-7187-4d6e-a499-ab696e66506e": {
+    "asset": 1780137816000,
+    "meta": 1787973472829,
+    "relativePath": "levelBundles\\level_abb_00006\\level_abb_00006.prefab"
+  },
+  "87dbd455-efd5-4f5b-a2c9-65cd9edba426": {
+    "asset": 1780137816000,
+    "meta": 1787973472832,
+    "relativePath": "levelBundles\\level_abb_00003\\level_abb_00003.prefab"
+  },
+  "e0026c98-87a8-40ff-8ff1-3a6732ccd589": {
+    "asset": 1780137816000,
+    "meta": 1787973472835,
+    "relativePath": "levelBundles\\level_abb_00007\\level_abb_00007.prefab"
+  },
+  "91c0f9f6-7a17-4593-bb7f-0495700ecc53": {
+    "asset": 1780137816000,
+    "meta": 1787973472813,
+    "relativePath": "altes\\modalTitle\\4.png"
+  },
+  "c33a7a92-b1b4-45b5-a10c-f7147acf9027": {
+    "asset": 1780137816000,
+    "meta": 1787973472838,
+    "relativePath": "levelBundles\\level_abb_00008\\level_abb_00008.prefab"
+  },
+  "825bce0a-ad0a-4d67-ab0c-172816bfe65e": {
+    "asset": 1780137816000,
+    "meta": 1787973472840,
+    "relativePath": "levelBundles\\level_abb_00009\\level_abb_00009.prefab"
+  },
+  "34b15f73-7c8c-4870-9b8c-02fa88846d06": {
+    "asset": 1780137816000,
+    "meta": 1787973472814,
+    "relativePath": "altes\\modalTitle\\6.png"
+  },
+  "0f302e9c-1445-420b-a1f4-762eff2581ea": {
+    "asset": 1780137816000,
+    "meta": 1787973472842,
+    "relativePath": "levelBundles\\level_abb_00011\\level_abb_00011.prefab"
+  },
+  "a25b6dc7-ff69-4f75-aa6d-278eadad47df": {
+    "asset": 1780137816000,
+    "meta": 1787973472845,
+    "relativePath": "levelBundles\\level_abb_00010\\level_abb_00010.prefab"
+  },
+  "4fe32434-35af-400a-9b31-743d69ef0ed8": {
+    "asset": 1780137816000,
+    "meta": 1787973472847,
+    "relativePath": "mainRes\\anim\\run.anim"
+  },
+  "46e16b09-4604-457c-8b7e-ceb5e72d03cd": {
+    "asset": 1780137816000,
+    "meta": 1787973472850,
+    "relativePath": "levelBundles\\level_abb_00012\\level_abb_00012.prefab"
+  },
+  "ef43472b-ddf2-4769-8b95-0d59a0c015dc": {
+    "asset": 1780137816000,
+    "meta": 1787973472823,
+    "relativePath": "altes\\modalTitle\\7.png"
+  },
+  "0084d744-79e2-41ce-bbba-174e895c00c0": {
+    "asset": 1780137816000,
+    "meta": 1787973472851,
+    "relativePath": "mainRes\\anim\\start.anim"
+  },
+  "94476fad-6861-4f9c-a26c-5496118b72aa": {
+    "asset": 1780137816000,
+    "meta": 1787973472853,
+    "relativePath": "mainRes\\anim\\tool.anim"
+  },
+  "532f012a-1f5a-4079-8a33-8ec371874f76": {
+    "asset": 1780137816000,
+    "meta": 1787973472871,
+    "relativePath": "mainRes\\loading\\arrow.png"
+  },
+  "71403a9b-a252-4e94-ae20-be9420f7c796": {
+    "asset": 1780137816000,
+    "meta": 1787973472876,
+    "relativePath": "mainRes\\loading\\CollectionButton_ShouCangAnNiu.png"
+  },
+  "a824aebb-428d-42e0-9c5e-d24326ffc4cd": {
+    "asset": 1780137816000,
+    "meta": 1787973472880,
+    "relativePath": "mainRes\\loading\\HintButton_TiShiAnNiu.png"
+  },
+  "356f10be-e299-4c8e-99aa-b55efce96e7c": {
+    "asset": 1780137816000,
+    "meta": 1787973472884,
+    "relativePath": "mainRes\\loading\\head.png"
+  },
+  "0e3212b2-76be-41c7-9863-5af38ab09e08": {
+    "asset": 1780137816000,
+    "meta": 1787973472888,
+    "relativePath": "mainRes\\loading\\jiazai.png"
+  },
+  "44d15d00-cf90-40db-bb83-2ae001d7c330": {
+    "asset": 1780137816000,
+    "meta": 1787973472892,
+    "relativePath": "mainRes\\loading\\Jdt_Gdt.png"
+  },
+  "07a051c1-5f93-41c6-882b-4cf57e823612": {
+    "asset": 1780137816000,
+    "meta": 1787973472906,
+    "relativePath": "modes\\normalMode\\DiliverMode"
+  },
+  "3082583d-7285-4212-b893-5ce9890c19be": {
+    "asset": 1780137816000,
+    "meta": 1787973472908,
+    "relativePath": "modes\\normalMode\\Level"
+  },
+  "b9d38a63-47b4-4503-a7d4-e1febd0e155e": {
+    "asset": 1780137816000,
+    "meta": 1787973472895,
+    "relativePath": "mainRes\\loading\\Jdt_D.png"
+  },
+  "86e41f1a-7629-47a0-8b1e-5a9f1246759a": {
+    "asset": 1780137816000,
+    "meta": 1787973472898,
+    "relativePath": "mainRes\\loading\\Jdt_Gx.png"
+  },
+  "f38e7e60-09bb-41d4-b53a-bb18fd38c24b": {
+    "asset": 1780137816000,
+    "meta": 1787973472911,
+    "relativePath": "modes\\normalMode\\prefab"
+  },
+  "06583ed1-2f93-40de-9778-6b9268f71e87": {
+    "asset": 1780137816000,
+    "meta": 1787973472911,
+    "relativePath": "modes\\normalMode\\scene"
+  },
+  "a0d2a7f7-826c-4ec3-9c27-7370ae475a38": {
+    "asset": 1780137816000,
+    "meta": 1787973472900,
+    "relativePath": "mainRes\\loading\\jdt_white.png"
+  },
+  "3b116a97-27d1-4fdf-bcf9-da89cc125fa2": {
+    "asset": 1780137816000,
+    "meta": 1787973472912,
+    "relativePath": "o1ModuleRes\\preload\\control"
+  },
+  "3a5cb807-c290-49ee-bf4b-b654a4c00745": {
+    "asset": 1780137816000,
+    "meta": 1787973472914,
+    "relativePath": "mainRes\\loading\\loadingFather.anim"
+  },
+  "30019c54-e208-4308-b65e-243947751594": {
+    "asset": 1780137816000,
+    "meta": 1787973472902,
+    "relativePath": "mainRes\\loading\\loading...-fs8.png"
+  },
+  "06de0fab-49e7-4b7c-a7de-c4b7a1a515c4": {
+    "asset": 1780137816000,
+    "meta": 1787973472914,
+    "relativePath": "o1ModuleRes\\preload\\effect"
+  },
+  "2adbf43f-d643-4d51-a145-5a1a7b309fa5": {
+    "asset": 1780137816000,
+    "meta": 1787973472916,
+    "relativePath": "mainRes\\loading\\loadingSon.anim"
+  },
+  "d36f17a5-ed90-4057-bc51-f822d023d460": {
+    "asset": 1780137816000,
+    "meta": 1787973472904,
+    "relativePath": "mainRes\\loading\\ldtk-fs8-fs8.png"
+  },
+  "cfaab6ce-3cb6-4481-8d18-4cbb8d09e99f": {
+    "asset": 1780137816000,
+    "meta": 1787973472917,
+    "relativePath": "o1ModuleRes\\preload\\frame"
+  },
+  "203d44ff-3ba5-4749-a26a-3b0d39df6721": {
+    "asset": 1780137816000,
+    "meta": 1787973472918,
+    "relativePath": "o1ModuleRes\\preload\\hallIcon"
+  },
+  "2b2c3ead-3b5f-4ba1-9c2f-f8edbc25dc2c": {
+    "asset": 1780137816000,
+    "meta": 1787973472920,
+    "relativePath": "o1ModuleRes\\preload\\o1Loading"
+  },
+  "841907d6-428a-4378-b430-7bf7a4f6ef1b": {
+    "asset": 1780137816000,
+    "meta": 1787973472921,
+    "relativePath": "o1ModuleRes\\preload\\scrollMiniGameJump"
+  },
+  "4169e4b7-b651-4633-b86d-6802d0761ae5": {
+    "asset": 1780137816000,
+    "meta": 1787973472909,
+    "relativePath": "mainRes\\loading\\ldtn-fs8-fs8.png"
+  },
+  "0a3fd394-beb2-416a-9971-265d2a060e63": {
+    "asset": 1780137816000,
+    "meta": 1787973472924,
+    "relativePath": "o1ModuleRes\\public\\image"
+  },
+  "c93e0e2a-b4fb-4702-bd0f-b24c24d1f342": {
+    "asset": 1780137816000,
+    "meta": 1787973472926,
+    "relativePath": "o1ModuleRes\\public\\prefab"
+  },
+  "1efeca74-5f59-454f-a708-1a391a0b087b": {
+    "asset": 1780137816000,
+    "meta": 1787973472929,
+    "relativePath": "o1ModuleRes\\preload\\infinitypower.prefab"
+  },
+  "04d24c08-22fe-448a-8fe8-73acbcc82347": {
+    "asset": 1780137816000,
+    "meta": 1787973472931,
+    "relativePath": "o1ModuleRes\\preload\\MoShui.prefab"
+  },
+  "93251c8d-4fcb-4a3e-9547-fff4c196f06c": {
+    "asset": 1780137816000,
+    "meta": 1787973472931,
+    "relativePath": "o1SceneBundles\\hall\\prefab"
+  },
+  "7381f53a-916b-48ea-bedf-b5214ec5ddca": {
+    "asset": 1780137816000,
+    "meta": 1787973472932,
+    "relativePath": "o1SceneBundles\\hall\\test"
+  },
+  "ede39e9c-b0ed-4f27-9fa3-806a801394b1": {
+    "asset": 1780137816000,
+    "meta": 1787973472934,
+    "relativePath": "resources\\effect\\Mat"
+  },
+  "1cb07033-4970-4509-9142-d7e969a7b53c": {
+    "asset": 1780137816000,
+    "meta": 1787973472939,
+    "relativePath": "o1ModuleRes\\preload\\scrollMiniGameJump.prefab"
+  },
+  "d301c52a-deeb-43dc-ba4b-b5dc78de69bb": {
+    "asset": 1780137816000,
+    "meta": 1787973472939,
+    "relativePath": "resources\\effect\\Shader"
+  },
+  "a6f90b25-c3db-4671-a5ff-893e3cc02ed9": {
+    "asset": 1780137816000,
+    "meta": 1787973472953,
+    "relativePath": "o1SceneBundles\\hall\\hall.fire"
+  },
+  "1805fa6a-7f88-4a3b-92fb-c8f38a57f476": {
+    "asset": 1780137816000,
+    "meta": 1787973472966,
+    "relativePath": "resources\\Json\\redBlock"
+  },
+  "e05ec98f-e7ba-4fdd-9a2e-1886e534b636": {
+    "asset": 1780137816000,
+    "meta": 1787973472977,
+    "relativePath": "scripts\\config\\inteface.ts"
+  },
+  "6efa0ccb-e269-4fc1-ae13-27abcb105b47": {
+    "asset": 1780137816000,
+    "meta": 1787973472956,
+    "relativePath": "mainRes\\loading\\ProgressBar_Part_2.png"
+  },
+  "6b867467-493c-4d14-927c-f0e3472e9900": {
+    "asset": 1780137816000,
+    "meta": 1787973472981,
+    "relativePath": "scripts\\config\\nomal"
+  },
+  "a393e02e-82c2-4349-b389-a4b93f3465bc": {
+    "asset": 1780137816000,
+    "meta": 1787973472983,
+    "relativePath": "resources\\Json\\backup.json"
+  },
+  "2d586d08-af67-425c-92c4-db6f085986ef": {
+    "asset": 1780137816000,
+    "meta": 1787973472961,
+    "relativePath": "mainRes\\loading\\ProgressBar_Part_1.png"
+  },
+  "79cc854d-3f66-4d47-a7fe-dddf6753b74a": {
+    "asset": 1780137816000,
+    "meta": 1787973472985,
+    "relativePath": "scripts\\engines\\components"
+  },
+  "7b7cf596-1b54-4370-9aa5-15a9f5e612f4": {
+    "asset": 1780137816000,
+    "meta": 1787973472988,
+    "relativePath": "resources\\Json\\NormalLevelConfig.json"
+  },
+  "6c66f47c-03fc-4a3f-88b0-7143ccac237c": {
+    "asset": 1780137816000,
+    "meta": 1787973472965,
+    "relativePath": "mainRes\\loading\\RankButton_PaiHangAnNiu.png"
+  },
+  "83ea323b-045e-4e8c-9067-7f8e7d920c99": {
+    "asset": 1780137816000,
+    "meta": 1787973472988,
+    "relativePath": "scripts\\engines\\configs"
+  },
+  "0cec24f2-4538-4251-b436-bfd499bb4a67": {
+    "asset": 1780137816000,
+    "meta": 1787973472989,
+    "relativePath": "resources\\Json\\NormalLianxianLevelConfig.json"
+  },
+  "1b48c182-4d97-4265-9090-46a1b9e6a2d8": {
+    "asset": 1780137816000,
+    "meta": 1787973473042,
+    "relativePath": "scripts\\engines\\gameEngine.ts"
+  },
+  "795aece1-c14f-4e91-a2b2-8f61a70c0e98": {
+    "asset": 1780137816000,
+    "meta": 1787973472969,
+    "relativePath": "mainRes\\loading\\name.png"
+  },
+  "99c9d8e7-681c-4c80-8cf7-eb11d3ced5ce": {
+    "asset": 1780137816000,
+    "meta": 1787973473043,
+    "relativePath": "scripts\\engines\\libs"
+  },
+  "4eeb0c8d-5b5f-4658-b8d3-badbf39d1bd6": {
+    "asset": 1780137816000,
+    "meta": 1787973472979,
+    "relativePath": "mainRes\\loading\\ReturnButton_FanHuiAnNiu.png"
+  },
+  "63582b2f-c78d-43b2-8676-9df6f9db2ee9": {
+    "asset": 1780137816000,
+    "meta": 1787973473047,
+    "relativePath": "scripts\\engines\\managers"
+  },
+  "ffe0726b-5e66-473d-be23-d58494d22329": {
+    "asset": 1780137816000,
+    "meta": 1787973473048,
+    "relativePath": "scripts\\engines\\modules"
+  },
+  "37e71ebd-9e8e-4961-b5ae-eade687470ae": {
+    "asset": 1780137816000,
+    "meta": 1787973473048,
+    "relativePath": "scripts\\engines\\services"
+  },
+  "21d4601b-fc0b-491b-a147-37d55aabee70": {
+    "asset": 1780137816000,
+    "meta": 1787973473054,
+    "relativePath": "scripts\\engines\\superInterface.ts"
+  },
+  "c2c71061-3eb7-4a4d-bdb8-74c4de26f587": {
+    "asset": 1780137816000,
+    "meta": 1787973473105,
+    "relativePath": "scripts\\Game\\AccelerometerMgr.ts"
+  },
+  "39e8568c-0136-472b-ba2b-9748386cceb9": {
+    "asset": 1780137816000,
+    "meta": 1787973473107,
+    "relativePath": "scripts\\Game\\Base"
+  },
+  "db95e772-4374-496c-9fa4-e11d79be3ac6": {
+    "asset": 1780137816000,
+    "meta": 1787973473119,
+    "relativePath": "scripts\\Game\\Const.ts"
+  },
+  "2caf8ea8-0d81-46d0-91f9-47498487f4b6": {
+    "asset": 1780137816000,
+    "meta": 1787973473043,
+    "relativePath": "mainRes\\loading\\splash.png"
+  },
+  "50bcf4f2-5f2c-44d6-ba56-a82dbeb67c7d": {
+    "asset": 1780137816000,
+    "meta": 1787973473134,
+    "relativePath": "scripts\\Game\\Enum.ts"
+  },
+  "0abc6c81-c430-4255-9ca6-caf893e79bfe": {
+    "asset": 1780137816000,
+    "meta": 1787973473046,
+    "relativePath": "mainRes\\loading\\zhujiemianui__7.png"
+  },
+  "1bc2072d-c7b6-47c5-8d9e-b0c0eb2ba720": {
+    "asset": 1780137816000,
+    "meta": 1787973473172,
+    "relativePath": "scripts\\Game\\GyroscopeMgr.ts"
+  },
+  "99871288-c54b-4103-911a-78896af74262": {
+    "asset": 1780137816000,
+    "meta": 1787973473186,
+    "relativePath": "scripts\\Game\\Interface.ts"
+  },
+  "112c630c-869e-4dcc-893b-e3f75f6b0c08": {
+    "asset": 1780137816000,
+    "meta": 1787973473214,
+    "relativePath": "scripts\\Game\\MainRoot.ts"
+  },
+  "f9b89698-5c66-46d9-92ad-03117938fd5d": {
+    "asset": 1780137816000,
+    "meta": 1787973473214,
+    "relativePath": "scripts\\Game\\Obj"
+  },
+  "9d46704a-bba2-4104-8f68-95c7039c777a": {
+    "asset": 1780137816000,
+    "meta": 1787973473215,
+    "relativePath": "scripts\\Game\\Page"
+  },
+  "74721d6c-0c1f-4ec8-b1c6-4aba83992a75": {
+    "asset": 1780137816000,
+    "meta": 1787973473217,
+    "relativePath": "scripts\\Game\\Services"
+  },
+  "7facdbd6-a557-46b5-ac26-f7ecc0e35e52": {
+    "asset": 1780137816000,
+    "meta": 1787973473217,
+    "relativePath": "scripts\\Game\\System"
+  },
+  "f6f71fcb-d12a-46e0-becf-6c7f33cbdf16": {
+    "asset": 1780137816000,
+    "meta": 1787973473218,
+    "relativePath": "scripts\\levelBundles\\level_PeopleArchery"
+  },
+  "b725c56b-e95d-490d-94d4-3c51a40a1cfc": {
+    "asset": 1780137816000,
+    "meta": 1787973473219,
+    "relativePath": "scripts\\modes\\base"
+  },
+  "e4d59217-4453-48c2-9be7-8ac9fc341219": {
+    "asset": 1780137816000,
+    "meta": 1787973473221,
+    "relativePath": "scripts\\modes\\normalMode"
+  },
+  "fe6ef759-80ce-4300-b87f-de193b86ef57": {
+    "asset": 1780137816000,
+    "meta": 1787973473136,
+    "relativePath": "mainRes\\loading\\shudi.png"
+  },
+  "a87760c2-5ca7-4b25-9676-9a271a99d275": {
+    "asset": 1780137816000,
+    "meta": 1787973473230,
+    "relativePath": "scripts\\modes\\normalMode.ts"
+  },
+  "31466889-83e0-412c-98f2-cfde161a65e7": {
+    "asset": 1780137816000,
+    "meta": 1787973473231,
+    "relativePath": "scripts\\O1ModuleRes\\control"
+  },
+  "b8b74cf4-6bfa-441f-8564-352bb1ebce56": {
+    "asset": 1780137816000,
+    "meta": 1787973473233,
+    "relativePath": "scripts\\O1ModuleRes\\frame"
+  },
+  "df1d9cae-9884-4e08-b1ba-90fad302c87b": {
+    "asset": 1780137816000,
+    "meta": 1787973473233,
+    "relativePath": "scripts\\O1ModuleRes\\preload"
+  },
+  "df46cb5f-2768-45c0-958c-ad00af95533a": {
+    "asset": 1780137816000,
+    "meta": 1787973473234,
+    "relativePath": "scripts\\O1ModuleRes\\public"
+  },
+  "a2744ecb-1c0e-4acf-a71a-1858a551a879": {
+    "asset": 1780137816000,
+    "meta": 1787973473253,
+    "relativePath": "scripts\\res\\infinitypower.ts"
+  },
+  "0caea6aa-a1d5-4a0e-a127-11eee884da20": {
+    "asset": 1780137816000,
+    "meta": 1787973473295,
+    "relativePath": "scripts\\res\\nineSpace.ts"
+  },
+  "3067f1f6-14f8-4b06-8715-5fee540ce767": {
+    "asset": 1780137816000,
+    "meta": 1787973473331,
+    "relativePath": "scripts\\res\\shouShi_database.ts"
+  },
+  "a1206f74-5824-4039-abb3-1121dc522f6f": {
+    "asset": 1780137816000,
+    "meta": 1787973473387,
+    "relativePath": "scripts\\res\\skill_map_pos_json.ts"
+  },
+  "15df00fb-5489-4d41-8c72-2b55f1902dc6": {
+    "asset": 1780137816000,
+    "meta": 1787973473388,
+    "relativePath": "scripts\\scenes\\hall"
+  },
+  "3479dd32-d93b-4b16-89bb-49c180a9ede3": {
+    "asset": 1780137816000,
+    "meta": 1787973473405,
+    "relativePath": "scripts\\scenes\\hall.ts"
+  },
+  "dc63b398-a172-456a-a485-9daf46234a90": {
+    "asset": 1780137816000,
+    "meta": 1787973473406,
+    "relativePath": "scripts\\scenes\\loading"
+  },
+  "603a3ac0-2643-43ca-8b04-f50a4ac0744d": {
+    "asset": 1780137816000,
+    "meta": 1787973473450,
+    "relativePath": "scripts\\scenes\\loading.ts"
+  },
+  "f2f353f8-05c3-453d-b416-ba361564589a": {
+    "asset": 1780137816000,
+    "meta": 1787973473451,
+    "relativePath": "scripts\\scenes\\start"
+  },
+  "427a00fd-7a41-4cbb-9ed5-4afe6e10f000": {
+    "asset": 1780137816000,
+    "meta": 1787973473465,
+    "relativePath": "scripts\\scenes\\start.ts"
+  },
+  "2dcddf34-17b5-4960-9921-11971dd4a783": {
+    "asset": 1780137816000,
+    "meta": 1787973473467,
+    "relativePath": "resources\\Json\\NormalShenQiLevelConfig.json"
+  },
+  "39107f63-dc81-44a7-a1d0-961999e1a345": {
+    "asset": 1780137816000,
+    "meta": 1787973473468,
+    "relativePath": "scripts\\scenes\\test"
+  },
+  "bf3e96d1-4563-4bc3-a063-bae99728d7cf": {
+    "asset": 1780137816000,
+    "meta": 1787973473469,
+    "relativePath": "resources\\Json\\NormalNewestLevelConfig.json"
+  },
+  "4d1e0e56-d1d2-4cab-b16c-09b8f23190d0": {
+    "asset": 1780137816000,
+    "meta": 1787973473469,
+    "relativePath": "scripts\\sdk\\uma"
+  },
+  "99649a5b-08c7-4c51-8363-aed2bbfd44d9": {
+    "asset": 1780137816000,
+    "meta": 1787973473471,
+    "relativePath": "resources\\Json\\NormalWanGengLevelConfig.json"
+  },
+  "7b00b0be-621f-4950-bc0a-0ce4c3e3f720": {
+    "asset": 1780137816000,
+    "meta": 1787973473472,
+    "relativePath": "commonGameAssets\\peopleArchery\\anim\\bullet"
+  },
+  "93e33936-0618-443a-8731-7832ee0b20b9": {
+    "asset": 1780137816000,
+    "meta": 1787973473476,
+    "relativePath": "commonGameAssets\\peopleArchery\\anim\\ray"
+  },
+  "384891ef-8e96-4ccf-965c-8dbb5bec9be7": {
+    "asset": 1780137816000,
+    "meta": 1787973473477,
+    "relativePath": "commonGameAssets\\peopleArchery\\anim\\role"
+  },
+  "26f1a40c-cc67-4e07-98aa-fe785c40683c": {
+    "asset": 1780137816000,
+    "meta": 1787973473480,
+    "relativePath": "commonGameAssets\\peopleArchery\\bullet\\bulletCopy"
+  },
+  "509e80f6-facb-4dec-b4dc-93cd7541a8b7": {
+    "asset": 1780137816000,
+    "meta": 1787973473481,
+    "relativePath": "commonGameAssets\\peopleArchery\\bullet\\bulletEffect"
+  },
+  "96f46381-1b56-478c-abe8-6ab37c687dd6": {
+    "asset": 1780137816000,
+    "meta": 1787973473482,
+    "relativePath": "resources\\Json\\删除关卡.txt"
+  },
+  "7d7fd5d8-2de9-4e55-bc05-3137f5c634c0": {
+    "asset": 1780137816000,
+    "meta": 1787973473486,
+    "relativePath": "commonGameAssets\\peopleArchery\\anim\\moShot.anim"
+  },
+  "c9f71213-b77e-44c2-956d-0b252377b03d": {
+    "asset": 1780137816000,
+    "meta": 1787973473487,
+    "relativePath": "commonGameAssets\\peopleArchery\\anim\\Shot.anim"
+  },
+  "adde6b94-888c-435d-8bb1-f59189562097": {
+    "asset": 1780137816000,
+    "meta": 1787973473489,
+    "relativePath": "commonGameAssets\\peopleArchery\\anim\\moAttack.anim"
+  },
+  "8c0780f8-cdcf-419e-a413-ae99f3d0f897": {
+    "asset": 1780137816000,
+    "meta": 1787973473492,
+    "relativePath": "commonGameAssets\\peopleArchery\\anim\\xianShot.anim"
+  },
+  "a66808d6-3a35-415a-ab98-2ba409a3c6ec": {
+    "asset": 1780137816000,
+    "meta": 1787973473493,
+    "relativePath": "commonGameAssets\\peopleArchery\\anim\\mocloudRun.anim"
+  },
+  "2251e267-ba01-4525-8d2d-f31c634ba202": {
+    "asset": 1780137816000,
+    "meta": 1787973473495,
+    "relativePath": "commonGameAssets\\peopleArchery\\anim\\addHp.anim"
+  },
+  "bc5b37b5-934b-41d7-af0c-071efc75300c": {
+    "asset": 1780137816000,
+    "meta": 1787973473498,
+    "relativePath": "commonGameAssets\\peopleArchery\\anim\\cloudRun.anim"
+  },
+  "da508124-f388-48a7-b609-9a110edcc9a9": {
+    "asset": 1780137816000,
+    "meta": 1787973473499,
+    "relativePath": "commonGameAssets\\peopleArchery\\anim\\xiancloudRun.anim"
+  },
+  "3522bf13-6ed9-4d42-903e-14d99824a128": {
+    "asset": 1780137816000,
+    "meta": 1787973473517,
+    "relativePath": "commonGameAssets\\peopleArchery\\bullet\\mozidan_1.png"
+  },
+  "5479ecbd-7215-476f-9e99-c3aad44a2ea6": {
+    "asset": 1780137816000,
+    "meta": 1787973473525,
+    "relativePath": "commonGameAssets\\peopleArchery\\bullet\\mozidan_3.png"
+  },
+  "96145e9f-c181-440c-a606-13dda292ed19": {
+    "asset": 1780137816000,
+    "meta": 1787973473528,
+    "relativePath": "commonGameAssets\\peopleArchery\\bullet\\mozidan_6.png"
+  },
+  "667369b1-fed8-40c4-bc4d-950ff7960929": {
+    "asset": 1780137816000,
+    "meta": 1787973473530,
+    "relativePath": "commonGameAssets\\peopleArchery\\bullet\\mozidan_2.png"
+  },
+  "1b514acc-d211-4bd9-a5f2-32bbb847d38f": {
+    "asset": 1780137816000,
+    "meta": 1787973473534,
+    "relativePath": "commonGameAssets\\peopleArchery\\bullet\\mozidan_4.png"
+  },
+  "9b587b37-f1b9-4d85-a3d6-61d32003d7ca": {
+    "asset": 1780137816000,
+    "meta": 1787973473538,
+    "relativePath": "commonGameAssets\\peopleArchery\\bullet\\mozidan_7.png"
+  },
+  "f2d9a909-90b4-42fb-8103-7a887a8c0571": {
+    "asset": 1780137816000,
+    "meta": 1787973473541,
+    "relativePath": "commonGameAssets\\peopleArchery\\bullet\\xianzidan_2.png"
+  },
+  "faf81283-d7a7-4144-a1fc-e0174dd6944e": {
+    "asset": 1780137816000,
+    "meta": 1787973473543,
+    "relativePath": "commonGameAssets\\peopleArchery\\bullet\\mozidan_5.png"
+  },
+  "084f8678-9779-460e-bae0-c24a1f2097ac": {
+    "asset": 1780137816000,
+    "meta": 1787973473546,
+    "relativePath": "commonGameAssets\\peopleArchery\\bullet\\xianmb.png"
+  },
+  "d5f0b690-2f1c-4822-9cb0-d04234ca973a": {
+    "asset": 1780137816000,
+    "meta": 1787973473548,
+    "relativePath": "commonGameAssets\\peopleArchery\\bullet\\xianzidan_1.png"
+  },
+  "15842d18-ae77-4621-9945-83029536d511": {
+    "asset": 1780137816000,
+    "meta": 1787973473549,
+    "relativePath": "commonGameAssets\\peopleArchery\\bullet\\xianzidan_3.png"
+  },
+  "c8511312-92dc-4547-a2ad-a19d9eb7008d": {
+    "asset": 1780137816000,
+    "meta": 1787973473584,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\addHp"
+  },
+  "8970e287-54fa-43be-b8e1-94498d3ebef5": {
+    "asset": 1780137816000,
+    "meta": 1787973473568,
+    "relativePath": "commonGameAssets\\peopleArchery\\bullet\\xianzidan_4.png"
+  },
+  "712eb026-617b-4d05-897e-a741ae37b09e": {
+    "asset": 1780137816000,
+    "meta": 1787973473572,
+    "relativePath": "commonGameAssets\\peopleArchery\\bullet\\xianzidan_5.png"
+  },
+  "78855c5a-c584-445b-a702-3898396502a7": {
+    "asset": 1780137816000,
+    "meta": 1787973473577,
+    "relativePath": "commonGameAssets\\peopleArchery\\bullet\\zidan_1.png"
+  },
+  "ae224267-de37-41ce-92f6-0f957c46b716": {
+    "asset": 1780137816000,
+    "meta": 1787973473592,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\knife"
+  },
+  "efe6c994-d652-480c-beea-73d99c0d873d": {
+    "asset": 1780137816000,
+    "meta": 1787973473580,
+    "relativePath": "commonGameAssets\\peopleArchery\\bullet\\zidan_2.png"
+  },
+  "b7b5c05a-f600-43a7-b26a-11d1ad53a2bd": {
+    "asset": 1780137816000,
+    "meta": 1787973473583,
+    "relativePath": "commonGameAssets\\peopleArchery\\bullet\\xianzidan_6.png"
+  },
+  "636ff54d-ac9b-4e71-ba96-6c7b9ea488c6": {
+    "asset": 1780137816000,
+    "meta": 1787973473596,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\men"
+  },
+  "83880863-8295-44fc-ad1d-65ffa8c8e114": {
+    "asset": 1780137816000,
+    "meta": 1787973473586,
+    "relativePath": "commonGameAssets\\peopleArchery\\bullet\\zidan_3.png"
+  },
+  "21db90fb-93ac-4820-967c-362af6f453dc": {
+    "asset": 1780137816000,
+    "meta": 1787973473599,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\ray"
+  },
+  "9cb20a9a-a9d5-4ef4-bcb2-6d7f4e1c7507": {
+    "asset": 1780137816000,
+    "meta": 1787973473588,
+    "relativePath": "commonGameAssets\\peopleArchery\\bullet\\xianzidan_7.png"
+  },
+  "5c8a7354-5805-4f66-83de-1bda081ed81d": {
+    "asset": 1780137816000,
+    "meta": 1787973473600,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\role"
+  },
+  "7ed51fbc-38b1-44a9-bb56-e16364c850d8": {
+    "asset": 1780137816000,
+    "meta": 1787973473589,
+    "relativePath": "commonGameAssets\\peopleArchery\\bg\\jjj_ditu2.jpg"
+  },
+  "27c0a7a5-715b-4fc5-8451-1fffb1e9b6df": {
+    "asset": 1780137816000,
+    "meta": 1787973473602,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\title"
+  },
+  "6f508c32-bb2b-44bf-81af-97fa5d228777": {
+    "asset": 1780137816000,
+    "meta": 1787973473603,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\yun"
+  },
+  "ff27b7b5-d423-4972-bbd8-846c62fea26f": {
+    "asset": 1780137816000,
+    "meta": 1787973473594,
+    "relativePath": "commonGameAssets\\peopleArchery\\bullet\\zidan_7.png"
+  },
+  "dd270418-c1c6-4f9e-85de-42c2e6fb5b26": {
+    "asset": 1780137816000,
+    "meta": 1787973473611,
+    "relativePath": "commonGameAssets\\peopleArchery\\level_abb_peopleArchery\\level_abb_peopleArchery_Box.prefab"
+  },
+  "25585df2-dcb4-408e-a1f1-97c891e946a7": {
+    "asset": 1780137816000,
+    "meta": 1787973473616,
+    "relativePath": "commonGameAssets\\peopleArchery\\level_abb_peopleArchery\\level_abb_peopleArchery_bullet.prefab"
+  },
+  "4c3f5383-3480-4bfe-a896-fa29f0faf5ba": {
+    "asset": 1780137816000,
+    "meta": 1787973473598,
+    "relativePath": "commonGameAssets\\peopleArchery\\bullet\\zidan_6.png"
+  },
+  "dc804ea9-104f-45d8-81bc-d8caf260d3f1": {
+    "asset": 1780137816000,
+    "meta": 1787973473642,
+    "relativePath": "commonGameAssets\\peopleArchery\\level_abb_peopleArchery\\level_abb_peopleArchery_enemy.prefab"
+  },
+  "d7f88621-19c6-4150-af13-d15623f91fb4": {
+    "asset": 1780137816000,
+    "meta": 1787973473600,
+    "relativePath": "commonGameAssets\\peopleArchery\\bullet\\zidan_4.png"
+  },
+  "baae209a-5cb7-48b1-ad69-b97ad7a0beae": {
+    "asset": 1780137816000,
+    "meta": 1787973473605,
+    "relativePath": "commonGameAssets\\peopleArchery\\bullet\\zidan_5.png"
+  },
+  "ac1e1a74-59f3-417c-a1dd-9c9f5ed5dac7": {
+    "asset": 1780137816000,
+    "meta": 1787973473654,
+    "relativePath": "commonGameAssets\\peopleArchery\\level_abb_peopleArchery\\level_abb_peopleArchery_option.prefab"
+  },
+  "47b61bb1-2036-46aa-9a27-cbd55268578b": {
+    "asset": 1780137816000,
+    "meta": 1787973473637,
+    "relativePath": "commonGameAssets\\peopleArchery\\dialog\\gong.png"
+  },
+  "aa263306-dc3e-4a81-b008-7cb520d343fa": {
+    "asset": 1780137816000,
+    "meta": 1787973473644,
+    "relativePath": "commonGameAssets\\peopleArchery\\dialog\\cijian.png"
+  },
+  "961b2b7e-6715-437c-b5d0-ca58595cddfb": {
+    "asset": 1780137816000,
+    "meta": 1787973473646,
+    "relativePath": "commonGameAssets\\peopleArchery\\dialog\\xuanzhong.png"
+  },
+  "7bd285e1-7aa1-4602-ab30-12fb949e0c13": {
+    "asset": 1780137816000,
+    "meta": 1787973473648,
+    "relativePath": "commonGameAssets\\peopleArchery\\dialog\\xue.png"
+  },
+  "37eeeb7e-e743-4dcc-97a0-01c1dc6ec753": {
+    "asset": 1780137816000,
+    "meta": 1787973473671,
+    "relativePath": "commonGameAssets\\peopleArchery\\level_abb_peopleArchery\\level_abb_peopleArchery_people.prefab"
+  },
+  "820bd118-da1c-42ee-9b40-84523071324f": {
+    "asset": 1780137816000,
+    "meta": 1787973473673,
+    "relativePath": "commonGameAssets\\peopleArchery\\level_abb_peopleArchery\\subLb.prefab"
+  },
+  "4cc4ea5e-eb42-41d3-85ed-e70de08be4c6": {
+    "asset": 1780137816000,
+    "meta": 1787973473656,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\baoji.png"
+  },
+  "ef9759ff-a5d9-4052-97bb-68355b5d496d": {
+    "asset": 1780137816000,
+    "meta": 1787973473659,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\dj_1.png"
+  },
+  "48edb12e-fe13-4e63-8ed7-8f80ffd131f5": {
+    "asset": 1780137816000,
+    "meta": 1787973473679,
+    "relativePath": "commonGameAssets\\peopleArchery\\level_abb_peopleArchery\\level_peopleArchery_openBoxDialog.prefab"
+  },
+  "c1784dee-8c23-47a6-9bf9-80c41b8cc4e1": {
+    "asset": 1780137816000,
+    "meta": 1787973473660,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\dj_2.png"
+  },
+  "a155b185-7361-4568-9112-8755b02d9a9d": {
+    "asset": 1780137816000,
+    "meta": 1787973473663,
+    "relativePath": "commonGameAssets\\peopleArchery\\getPeopleMoney\\huodexiuwei_1.png"
+  },
+  "f0876e9f-2dfa-4c2a-8506-d69f518eb17f": {
+    "asset": 1780137816000,
+    "meta": 1787973473665,
+    "relativePath": "commonGameAssets\\peopleArchery\\getPeopleMoney\\huodexiuwei_2.png"
+  },
+  "9b960d1c-5756-438c-991b-31896a146107": {
+    "asset": 1780137816000,
+    "meta": 1787973473676,
+    "relativePath": "commonGameAssets\\peopleArchery\\getPeopleMoney\\huodexiuwei_3.png"
+  },
+  "e8c2c4cd-eba1-4165-9d78-ae97f5b0b1c9": {
+    "asset": 1780137816000,
+    "meta": 1787973473703,
+    "relativePath": "commonGameAssets\\peopleArchery\\resultPage\\C.png"
+  },
+  "8079bede-e86b-48c2-b74f-bbb80a393a68": {
+    "asset": 1780137816000,
+    "meta": 1787973473705,
+    "relativePath": "commonGameAssets\\peopleArchery\\resultPage\\A.png"
+  },
+  "44b39ac4-8180-4a37-ab8b-9860e7f3db2f": {
+    "asset": 1780137816000,
+    "meta": 1787973473710,
+    "relativePath": "commonGameAssets\\peopleArchery\\resultPage\\B.png"
+  },
+  "05f16490-9893-4aab-9f30-f03fa61ecb8f": {
+    "asset": 1780137816000,
+    "meta": 1787973473713,
+    "relativePath": "commonGameAssets\\peopleArchery\\resultPage\\D.png"
+  },
+  "02365360-d61a-4e60-add2-674707127fa6": {
+    "asset": 1780137816000,
+    "meta": 1787973473716,
+    "relativePath": "commonGameAssets\\peopleArchery\\resultPage\\S.png"
+  },
+  "27fa31c4-1d1d-4591-9f7f-72f14ec6c9f6": {
+    "asset": 1780137816000,
+    "meta": 1787973473720,
+    "relativePath": "commonGameAssets\\peopleArchery\\resultPage\\shengli_1.png"
+  },
+  "9d0d922a-0f23-4204-a2a3-43f4d02eff61": {
+    "asset": 1780137816000,
+    "meta": 1787973473722,
+    "relativePath": "commonGameAssets\\peopleArchery\\resultPage\\shengli_2.png"
+  },
+  "1cfd030b-0f70-4254-ac64-a180526d64fd": {
+    "asset": 1780137816000,
+    "meta": 1787973473724,
+    "relativePath": "commonGameAssets\\peopleArchery\\resultPage\\shibai_1.png"
+  },
+  "1ea4ff16-405d-4276-b725-16f87abb9817": {
+    "asset": 1780137816000,
+    "meta": 1787973473737,
+    "relativePath": "commonGameAssets\\peopleArchery\\resultPage\\SS.png"
+  },
+  "19f80370-7718-42f6-874e-98ef8d42e851": {
+    "asset": 1780137816000,
+    "meta": 1787973473740,
+    "relativePath": "commonGameAssets\\peopleArchery\\resultPage\\SSS.png"
+  },
+  "ae334998-1265-48aa-b263-b4cd3de5865a": {
+    "asset": 1780137816000,
+    "meta": 1787973473743,
+    "relativePath": "commonGameAssets\\peopleArchery\\resultPage\\shibai_2.png"
+  },
+  "75743f8a-ecc2-4f88-b8ae-670a0430570f": {
+    "asset": 1780137816000,
+    "meta": 1787973473749,
+    "relativePath": "commonGameAssets\\peopleArchery\\selectWeapon\\beijing.png"
+  },
+  "c2ebe346-0c58-4bf8-8e14-548911abac0d": {
+    "asset": 1780137816000,
+    "meta": 1787973473762,
+    "relativePath": "commonGameAssets\\peopleArchery\\selectWeapon\\fabaoxuanzhe.png"
+  },
+  "4a9116ea-becf-4eb6-b1dc-af5d1a1c4b93": {
+    "asset": 1780137816000,
+    "meta": 1787973473765,
+    "relativePath": "commonGameAssets\\peopleArchery\\selectWeapon\\zhuangbeikuang_1.png"
+  },
+  "7c30b366-ad71-4c45-9e89-9d3d5e48aeb4": {
+    "asset": 1780137816000,
+    "meta": 1787973473768,
+    "relativePath": "commonGameAssets\\peopleArchery\\selectWeapon\\zhuangbeikuang_xuangzhong.png"
+  },
+  "e69a635e-2dac-424d-9898-d104c84f3f43": {
+    "asset": 1780137816000,
+    "meta": 1787973473780,
+    "relativePath": "gameBundle\\config\\csv\\bunchbunchbunch"
+  },
+  "9d5486ec-41de-4cc8-89d8-dde0aafaf8b4": {
+    "asset": 1780137816000,
+    "meta": 1787973473782,
+    "relativePath": "gameBundle\\config\\csv\\cardComposition"
+  },
+  "8872cb76-0b92-4a0b-80c6-8e10339b8dcb": {
+    "asset": 1780137816000,
+    "meta": 1787973473770,
+    "relativePath": "commonGameAssets\\peopleArchery\\selectWeapon\\zhuangbeilan.png"
+  },
+  "2c8f30de-2ad2-427a-8d43-c5cd4273fa3c": {
+    "asset": 1780137816000,
+    "meta": 1787973473784,
+    "relativePath": "gameBundle\\config\\csv\\goldMiner"
+  },
+  "1a90b57f-f6c9-4388-9cc4-c73dd9ab9668": {
+    "asset": 1780137816000,
+    "meta": 1787973473787,
+    "relativePath": "gameBundle\\config\\csv\\peopleArchery"
+  },
+  "6709c247-310f-4193-a3cb-f40a5109779d": {
+    "asset": 1780137816000,
+    "meta": 1787973473773,
+    "relativePath": "commonGameAssets\\peopleArchery\\selectWeapon\\zhuangbei_1.png"
+  },
+  "fff8a06f-c00e-4e62-aae7-9b445f2b13c3": {
+    "asset": 1780137816000,
+    "meta": 1787973473790,
+    "relativePath": "gameBundle\\commonPrefab\\level_abb_relationalGraph\\relationalGraphRoleItem.prefab"
+  },
+  "78d9db1a-24ff-43f8-9b1e-9d9a6c53e947": {
+    "asset": 1780137816000,
+    "meta": 1787973473774,
+    "relativePath": "commonGameAssets\\peopleArchery\\selectWeapon\\zhuangbeilan_gaoji.png"
+  },
+  "d86b718b-1a52-4a1e-9936-14f889a07f78": {
+    "asset": 1780137816000,
+    "meta": 1787973473776,
+    "relativePath": "commonGameAssets\\peopleArchery\\selectWeapon\\zhuangbei_2.png"
+  },
+  "43f16f30-5c02-4470-9418-ebb680c27f2a": {
+    "asset": 1780137816000,
+    "meta": 1787973473798,
+    "relativePath": "gameBundle\\commonPrefab\\level_abb_relationalGraph\\relationGraphItem.prefab"
+  },
+  "76f614ed-59cb-416f-94f1-87912b17586c": {
+    "asset": 1780137816000,
+    "meta": 1787973473779,
+    "relativePath": "commonGameAssets\\peopleArchery\\selectWeapon\\zhuangbei_3.png"
+  },
+  "f412c756-a51c-4d5b-8822-e1d72713caec": {
+    "asset": 1780137816000,
+    "meta": 1787973473793,
+    "relativePath": "commonGameAssets\\peopleArchery\\selectWeapon\\zhuangbei_4.png"
+  },
+  "6c36fead-bccc-4def-a374-4829f3770a7b": {
+    "asset": 1780137816000,
+    "meta": 1787973473796,
+    "relativePath": "commonGameAssets\\peopleArchery\\selectWeapon\\zhuangbei_5.png"
+  },
+  "b24aa624-c83c-4ec2-a9d2-f1dd0ec1974c": {
+    "asset": 1780137816000,
+    "meta": 1787973473800,
+    "relativePath": "commonGameAssets\\peopleArchery\\selectWeapon\\zhuangbei_6.png"
+  },
+  "bfa47709-e78d-48e1-a8b8-138aaea869b0": {
+    "asset": 1780137816000,
+    "meta": 1787973473808,
+    "relativePath": "commonGameAssets\\peopleArchery\\selectWeapon\\zhuangbei_7.png"
+  },
+  "2a763d72-7c40-4c37-ae48-efa72ccf2d8d": {
+    "asset": 1780137816000,
+    "meta": 1787973473814,
+    "relativePath": "commonGameAssets\\peopleArchery\\selectWeapon\\zhuangbei_8.png"
+  },
+  "bc27e75f-d0f5-4aa0-a9cf-27faac1b2ed4": {
+    "asset": 1780137816000,
+    "meta": 1787973473816,
+    "relativePath": "commonGameAssets\\peopleArchery\\synthPage\\chenggonghechen_1.png"
+  },
+  "77adc65b-624a-4d29-b777-1615841dcd27": {
+    "asset": 1780137816000,
+    "meta": 1787973473819,
+    "relativePath": "commonGameAssets\\peopleArchery\\synthPage\\chenggonghechen_3.png"
+  },
+  "9d46da77-853a-47fb-8610-a5b63c420ce5": {
+    "asset": 1780137816000,
+    "meta": 1787973473843,
+    "relativePath": "GameFrameBundle\\Img\\Game\\common"
+  },
+  "1b1631e1-bb97-4095-b9a2-df454a8b1c03": {
+    "asset": 1780137816000,
+    "meta": 1787973473822,
+    "relativePath": "commonGameAssets\\peopleArchery\\synthPage\\chenggonghechen_2.png"
+  },
+  "1ac8b69c-9b7a-475c-8274-be9cd615f72f": {
+    "asset": 1780137816000,
+    "meta": 1787973473846,
+    "relativePath": "GameFrameBundle\\Img\\Page\\Common"
+  },
+  "bf9b355e-e68e-4372-b0c2-c3dca1e3f41c": {
+    "asset": 1780137816000,
+    "meta": 1787973473830,
+    "relativePath": "commonGameAssets\\peopleArchery\\synthPage\\shengli_2.png"
+  },
+  "24d0bc9a-79c1-41d8-8bb8-db9471acddb7": {
+    "asset": 1780137816000,
+    "meta": 1787973473848,
+    "relativePath": "GameFrameBundle\\Img\\Page\\Dialog"
+  },
+  "8d5d148a-1749-4ce2-8a6f-e24171436aaa": {
+    "asset": 1780137816000,
+    "meta": 1787973473849,
+    "relativePath": "GameFrameBundle\\Img\\Page\\hall"
+  },
+  "28ca7d84-0e93-454c-bef1-a76c52f5dc1b": {
+    "asset": 1780137816000,
+    "meta": 1787973473833,
+    "relativePath": "gameBundle\\UI\\btn\\BlueButton_AnNiuHuangDi.png"
+  },
+  "ec1bb233-fd77-40fc-ac56-8185762eaaed": {
+    "asset": 1780137816000,
+    "meta": 1787973473838,
+    "relativePath": "gameBundle\\UI\\btn\\YellowButton_AnNiuHuangDi.png"
+  },
+  "284b9a71-d921-4bf2-8aeb-cdc501675782": {
+    "asset": 1780137816000,
+    "meta": 1787973473851,
+    "relativePath": "GameFrameBundle\\Img\\Page\\InGame"
+  },
+  "8cf7ef03-2196-4518-a872-c8919a7536a2": {
+    "asset": 1780137816000,
+    "meta": 1787973473842,
+    "relativePath": "gameBundle\\UI\\btn\\OffButton_GuanBiAnNiu.png"
+  },
+  "580ad2d8-feb5-4357-8cc8-d24ca96e2b2f": {
+    "asset": 1780137816000,
+    "meta": 1787973473853,
+    "relativePath": "GameFrameBundle\\Img\\Page\\InGamePage"
+  },
+  "fd632118-9130-416f-ab72-c5d9f4dece4e": {
+    "asset": 1780137816000,
+    "meta": 1787973473855,
+    "relativePath": "GameFrameBundle\\Img\\Page\\LevelMenu"
+  },
+  "194d4597-758d-4bc3-99f2-a7da52203e58": {
+    "asset": 1780137816000,
+    "meta": 1787973473845,
+    "relativePath": "gameBundle\\UI\\dialog\\Cartoon2_QuanBuJieSuo.png"
+  },
+  "e8cad5a7-a820-410b-bff0-fb78d325145c": {
+    "asset": 1780137816000,
+    "meta": 1787973473856,
+    "relativePath": "GameFrameBundle\\Img\\Page\\LevelSkinMenu"
+  },
+  "57b9f42d-8d45-4c2f-b2f9-6ffaa2c875ac": {
+    "asset": 1780137816000,
+    "meta": 1787973473857,
+    "relativePath": "GameFrameBundle\\Img\\Page\\loading"
+  },
+  "ca14a2ee-295f-4932-84cc-160f67a93bc7": {
+    "asset": 1780137816000,
+    "meta": 1787973473858,
+    "relativePath": "GameFrameBundle\\Img\\Page\\LosePage"
+  },
+  "e887e5e5-cdb8-4bc0-ad24-f162f803bcc6": {
+    "asset": 1780137816000,
+    "meta": 1787973473858,
+    "relativePath": "GameFrameBundle\\Img\\Page\\ModeMenu"
+  },
+  "60540cff-4224-4f73-98fc-4dea4b9f40f5": {
+    "asset": 1780137816000,
+    "meta": 1787973473859,
+    "relativePath": "GameFrameBundle\\Img\\Page\\peopleArcheryInGame"
+  },
+  "c293a972-1acd-407e-8be3-6e01b29a0232": {
+    "asset": 1780137816000,
+    "meta": 1787973473850,
+    "relativePath": "gameBundle\\UI\\btn\\OffButton_GuanBiAnNiu1.png"
+  },
+  "dc3c2c73-49d9-4fb1-ab4c-3daa8027e99d": {
+    "asset": 1780137816000,
+    "meta": 1787973473860,
+    "relativePath": "GameFrameBundle\\Img\\Page\\selectRole"
+  },
+  "7b3e9ece-f6a8-456f-bab3-61e6f4b1ecc5": {
+    "asset": 1780137816000,
+    "meta": 1787973473861,
+    "relativePath": "GameFrameBundle\\Img\\Page\\Start"
+  },
+  "1d7fb6bc-74bc-49f2-a5af-36b882c9114f": {
+    "asset": 1780137816000,
+    "meta": 1787973473852,
+    "relativePath": "gameBundle\\UI\\dialog\\Cartoon1_MianGuangGaoBi.png"
+  },
+  "644de66e-f26c-4f3e-b4ac-c14ded0f7659": {
+    "asset": 1780137816000,
+    "meta": 1787973473882,
+    "relativePath": "gameBundle\\UI\\dialog\\Cartoon3_TiQianJieSuo.png"
+  },
+  "5c9e0bcc-e9e2-4af3-bdc3-5d904566f78e": {
+    "asset": 1780137816000,
+    "meta": 1787973473886,
+    "relativePath": "gameBundle\\UI\\dialog\\Cartoon4_MeiRiJiangLi1.png"
+  },
+  "9cc5f24d-df6d-4d0e-bbaa-9035dc4d9d08": {
+    "asset": 1780137816000,
+    "meta": 1787973474042,
+    "relativePath": "modes\\normalMode\\DiliverMode\\ef_Win.prefab"
+  },
+  "9e54d431-c534-4b3a-b3f2-4d6bc09026f6": {
+    "asset": 1780137816000,
+    "meta": 1787973473986,
+    "relativePath": "gameBundle\\UI\\dialog\\Cartoon5_MeiRiJiangLi2.png"
+  },
+  "c1379c85-3943-48a7-b9a6-6d4685a1e333": {
+    "asset": 1780137816000,
+    "meta": 1787973474052,
+    "relativePath": "modes\\normalMode\\Level\\NormalLevelBase.prefab"
+  },
+  "f5e31385-679b-4403-afe2-a0a5945a47a9": {
+    "asset": 1780137816000,
+    "meta": 1787973473990,
+    "relativePath": "gameBundle\\UI\\dialog\\cartoon6.png"
+  },
+  "eabfbb79-e8e2-47fa-aed5-61ea5d413857": {
+    "asset": 1780137816000,
+    "meta": 1787973474076,
+    "relativePath": "modes\\normalMode\\prefab\\Bezier.prefab"
+  },
+  "d8978202-d133-4f2c-844e-3e11c29fd8cd": {
+    "asset": 1780137816000,
+    "meta": 1787973474003,
+    "relativePath": "gameBundle\\UI\\dialog\\Cartoon5_MeiRiJiangLi3.png"
+  },
+  "2bfe2c94-33e8-4e89-b78e-78c9003a2331": {
+    "asset": 1780137816000,
+    "meta": 1787973474097,
+    "relativePath": "o1ModuleRes\\preload\\effect\\eazax-gaussian-blur.effect"
+  },
+  "678d6f9f-35a0-4fd0-9d5b-7f5640b82257": {
+    "asset": 1780137816000,
+    "meta": 1787973474098,
+    "relativePath": "modes\\normalMode\\scene\\normalMode.fire"
+  },
+  "50805997-aab9-4a1d-b9ca-eb82a84d8a17": {
+    "asset": 1780137816000,
+    "meta": 1787973474007,
+    "relativePath": "gameBundle\\UI\\dialog\\CoinBackground_Biditu.png"
+  },
+  "c19cd6c0-6137-422f-a816-ab5be8af643b": {
+    "asset": 1780137816000,
+    "meta": 1787973474100,
+    "relativePath": "levelBundles\\level29\\img\\ef_ZiFu.atlas"
+  },
+  "a06e9ee2-cfb1-4790-b06e-3210367f5458": {
+    "asset": 1780137816000,
+    "meta": 1787973474106,
+    "relativePath": "o1ModuleRes\\preload\\control\\addUserProp.prefab"
+  },
+  "08ce9e63-8da7-4c79-94ff-8faf5a2673ef": {
+    "asset": 1780137816000,
+    "meta": 1787973474019,
+    "relativePath": "gameBundle\\UI\\dialog\\组 80.png"
+  },
+  "cc2b9e28-8410-4be5-a358-7617e136ecd8": {
+    "asset": 1780137816000,
+    "meta": 1787973474107,
+    "relativePath": "o1ModuleRes\\preload\\frame\\versionNotice"
+  },
+  "62ba777b-3bc6-4ab4-bf00-f8ab215066fc": {
+    "asset": 1780137816000,
+    "meta": 1787973474109,
+    "relativePath": "o1ModuleRes\\preload\\control\\btButton.prefab"
+  },
+  "c9f34dd7-d0e0-4e5a-bf41-7d1d0eb374d1": {
+    "asset": 1780137816000,
+    "meta": 1787973474112,
+    "relativePath": "o1ModuleRes\\preload\\control\\coin.prefab"
+  },
+  "2c2b844b-a235-44ee-8edb-6224c0088e80": {
+    "asset": 1780137816000,
+    "meta": 1787973474064,
+    "relativePath": "gameBundle\\UI\\dialog\\tili_3.png"
+  },
+  "5bcbf3fa-7c91-420f-9cae-385b4f409ad3": {
+    "asset": 1780137816000,
+    "meta": 1787973474120,
+    "relativePath": "o1ModuleRes\\preload\\control\\gameSetting.prefab"
+  },
+  "3f927f5d-618d-4bc1-b51f-89ed92d65a10": {
+    "asset": 1780137816000,
+    "meta": 1787973474124,
+    "relativePath": "o1ModuleRes\\preload\\control\\RewardView.prefab"
+  },
+  "19feaf99-d600-468b-931d-212be30b0ae0": {
+    "asset": 1780137816000,
+    "meta": 1787973474128,
+    "relativePath": "o1ModuleRes\\preload\\control\\power.prefab"
+  },
+  "78ee5e59-cde6-49b8-af06-1ca82f5f0ef2": {
+    "asset": 1780137816000,
+    "meta": 1787973479858,
+    "relativePath": "o1ModuleRes\\preload\\effect\\gaussian.mtl"
+  },
+  "dc92812d-34f7-4d15-8ec4-2b2863f718b1": {
+    "asset": 1780137816000,
+    "meta": 1787973474133,
+    "relativePath": "o1ModuleRes\\preload\\control\\settingBtn.prefab"
+  },
+  "23ec5cc2-f536-411d-9b3d-2a5f541028d1": {
+    "asset": 1780137816000,
+    "meta": 1787973474135,
+    "relativePath": "o1ModuleRes\\preload\\frame\\o1Loading.prefab"
+  },
+  "5e6f5540-5069-497a-9b5f-f440ca970a87": {
+    "asset": 1780137816000,
+    "meta": 1787973474138,
+    "relativePath": "o1ModuleRes\\preload\\frame\\o1MessageBox.prefab"
+  },
+  "9fd2da63-23ed-47fb-8108-0721ba75d3ef": {
+    "asset": 1780137816000,
+    "meta": 1787973474115,
+    "relativePath": "levelBundles\\level29\\img\\aixing.png"
+  },
+  "7fceebe2-e3a7-45cd-884a-89d110d08761": {
+    "asset": 1780137816000,
+    "meta": 1787973474141,
+    "relativePath": "o1ModuleRes\\preload\\o1Loading\\run.anim"
+  },
+  "e328da62-f29e-4868-be97-1afc7a517d85": {
+    "asset": 1780137816000,
+    "meta": 1787973474131,
+    "relativePath": "levelBundles\\level29\\img\\ef_ZiFu.png"
+  },
+  "2c4476a2-b439-49ea-803a-b1bc061a852c": {
+    "asset": 1780137816000,
+    "meta": 1787973474177,
+    "relativePath": "o1ModuleRes\\public\\image\\buttom"
+  },
+  "a90fe452-7093-4fed-b810-972c256750d8": {
+    "asset": 1780137816000,
+    "meta": 1787973474161,
+    "relativePath": "o1ModuleRes\\preload\\hallIcon\\2.png"
+  },
+  "f68561c4-5ea6-45d2-a3e0-422f80d53fea": {
+    "asset": 1780137816000,
+    "meta": 1787973474166,
+    "relativePath": "o1ModuleRes\\preload\\hallIcon\\1.png"
+  },
+  "103dae95-7374-473d-98db-2b72b2dd5cc2": {
+    "asset": 1780137816000,
+    "meta": 1787973474172,
+    "relativePath": "o1ModuleRes\\preload\\hallIcon\\Option.png"
+  },
+  "66af5273-444e-4f94-bfbc-9656c8dc16ce": {
+    "asset": 1780137816000,
+    "meta": 1787973474176,
+    "relativePath": "o1ModuleRes\\preload\\hallIcon\\0.png"
+  },
+  "55dbb619-f831-4bb0-8cbc-6ad33c40e910": {
+    "asset": 1780137816000,
+    "meta": 1787973474188,
+    "relativePath": "o1ModuleRes\\public\\image\\dialog"
+  },
+  "c3c431ce-b1bc-4218-9441-e14c5c2a16ce": {
+    "asset": 1780137816000,
+    "meta": 1787973474179,
+    "relativePath": "o1ModuleRes\\preload\\scrollMiniGameJump\\bg_FullBG.png"
+  },
+  "b0568244-7f48-4e7c-a313-4f0b2d3701d6": {
+    "asset": 1780137816000,
+    "meta": 1787973474182,
+    "relativePath": "o1ModuleRes\\preload\\o1Loading\\ToBeTopOneLogo.png"
+  },
+  "ac51bb50-f027-4763-bf96-d15f8cd4217d": {
+    "asset": 1780137816000,
+    "meta": 1787973474184,
+    "relativePath": "o1ModuleRes\\public\\image\\An_Cw.png"
+  },
+  "8d6df773-26aa-436d-b36a-d52b74d82f46": {
+    "asset": 1780137816000,
+    "meta": 1787973474187,
+    "relativePath": "o1ModuleRes\\public\\image\\An_Gb.png"
+  },
+  "0ffee722-92b7-46b4-9546-ca788b7313f7": {
+    "asset": 1780137816000,
+    "meta": 1787973474190,
+    "relativePath": "o1ModuleRes\\preload\\scrollMiniGameJump\\bg_Title.png"
+  },
+  "5ca773af-e6aa-4954-9252-ce4f6b1ae646": {
+    "asset": 1780137816000,
+    "meta": 1787973474192,
+    "relativePath": "o1ModuleRes\\preload\\scrollMiniGameJump\\tx_Close.png"
+  },
+  "45b8ec7b-23c5-445b-8d13-2d07a82c9a3e": {
+    "asset": 1780137816000,
+    "meta": 1787973474194,
+    "relativePath": "o1ModuleRes\\public\\image\\An_Fh.png"
+  },
+  "137f7a94-9546-48e4-81af-a08735bc9712": {
+    "asset": 1780137816000,
+    "meta": 1787973474208,
+    "relativePath": "o1ModuleRes\\public\\image\\An_ZjZt.png"
+  },
+  "b85425cc-e94a-4ad9-82c4-a8f7ebd084bd": {
+    "asset": 1780137816000,
+    "meta": 1787973474227,
+    "relativePath": "o1ModuleRes\\public\\image\\An_Zy.png"
+  },
+  "ae5bc878-6ad3-442a-aa92-9f3ed94afef2": {
+    "asset": 1780137816000,
+    "meta": 1787973474231,
+    "relativePath": "o1ModuleRes\\public\\image\\box.png"
+  },
+  "e564b3c0-9c8a-4d2a-8423-031d35a84a26": {
+    "asset": 1780137816000,
+    "meta": 1787973474234,
+    "relativePath": "o1ModuleRes\\public\\image\\bglight.png"
+  },
+  "3fddc7e5-5636-43e5-99e0-86aae4182061": {
+    "asset": 1780137816000,
+    "meta": 1787973474238,
+    "relativePath": "o1ModuleRes\\public\\image\\caoda_tili.png"
+  },
+  "7042bc1b-8897-4802-82f7-5dc168a8388c": {
+    "asset": 1780137816000,
+    "meta": 1787973474240,
+    "relativePath": "o1ModuleRes\\public\\image\\ding_di.png"
+  },
+  "79c62d17-593e-4e88-8775-86b344e0f08c": {
+    "asset": 1780137816000,
+    "meta": 1787973474243,
+    "relativePath": "o1ModuleRes\\public\\image\\caoda_bi.png"
+  },
+  "e5f4139a-f4bb-45f7-890f-ed74407402b4": {
+    "asset": 1780137816000,
+    "meta": 1787973474246,
+    "relativePath": "o1ModuleRes\\public\\image\\CoinBar_JinBiShuLiang.png"
+  },
+  "6b845a0a-ac5e-4877-9065-a5e6fe2da806": {
+    "asset": 1780137816000,
+    "meta": 1787973474249,
+    "relativePath": "o1ModuleRes\\public\\image\\figure.png"
+  },
+  "ca8d0120-8a1c-4c4e-ac86-909d2bb56359": {
+    "asset": 1780137816000,
+    "meta": 1787973474250,
+    "relativePath": "o1ModuleRes\\public\\image\\CoinBar2_JinBiZengJia.png"
+  },
+  "ddfb9a01-4291-47a5-a544-3dce4a4f50a3": {
+    "asset": 1780137816000,
+    "meta": 1787973474284,
+    "relativePath": "o1ModuleRes\\public\\prefab\\ef_Confetti"
+  },
+  "045c7b98-d611-4547-8b4d-4b585165a0b4": {
+    "asset": 1780137816000,
+    "meta": 1787973474252,
+    "relativePath": "o1ModuleRes\\public\\image\\GameTitle_GYouXiBiaoTi.png"
+  },
+  "9c1ff724-60af-499b-ac65-a51dac0d951f": {
+    "asset": 1780137816000,
+    "meta": 1787973474255,
+    "relativePath": "o1ModuleRes\\public\\image\\Gksp.png"
+  },
+  "0ec1b808-5a52-401b-b379-e9a2c011e561": {
+    "asset": 1780137816000,
+    "meta": 1787973474288,
+    "relativePath": "o1ModuleRes\\public\\prefab\\ef_Star"
+  },
+  "53b90880-f041-46cc-80c5-2c4bb345f579": {
+    "asset": 1780137816000,
+    "meta": 1787973474267,
+    "relativePath": "o1ModuleRes\\public\\image\\guang.png"
+  },
+  "d26697a8-02c9-4301-b77c-8712a8011e12": {
+    "asset": 1780137816000,
+    "meta": 1787973474290,
+    "relativePath": "o1ModuleRes\\public\\prefab\\GuideFinger"
+  },
+  "da806b80-7ce3-414f-9ed5-e6b0fbe22f3b": {
+    "asset": 1780137816000,
+    "meta": 1787973474278,
+    "relativePath": "o1ModuleRes\\public\\image\\ti_da.png"
+  },
+  "f7bd6059-d44d-4873-a86a-6cd0a5d5b06a": {
+    "asset": 1780137816000,
+    "meta": 1787973474291,
+    "relativePath": "o1ModuleRes\\public\\prefab\\threeItem"
+  },
+  "e188184c-0289-436b-a879-13530bb5e41a": {
+    "asset": 1780137816000,
+    "meta": 1787973474292,
+    "relativePath": "o1ModuleRes\\public\\prefab\\twoItem"
+  },
+  "101e805e-b70c-4419-af56-9b43e8796a45": {
+    "asset": 1780137816000,
+    "meta": 1787973474282,
+    "relativePath": "o1ModuleRes\\public\\image\\mad.png"
+  },
+  "26966c9d-5416-42e9-90d9-b209c4ee284a": {
+    "asset": 1780137816000,
+    "meta": 1787973474285,
+    "relativePath": "o1ModuleRes\\public\\image\\SettingButton_SheZhiAnNiu.png"
+  },
+  "21e998ce-2cc4-4c0c-b87b-7a9720a6ff02": {
+    "asset": 1780137816000,
+    "meta": 1787973474289,
+    "relativePath": "o1ModuleRes\\public\\image\\Play.png"
+  },
+  "0f3a65f3-4d83-4bf7-9c3c-9bc7eeb832cc": {
+    "asset": 1780137816000,
+    "meta": 1787973474324,
+    "relativePath": "o1SceneBundles\\hall\\test\\test.ts"
+  },
+  "72cd639d-7587-4686-a4e9-43a6bfcebc91": {
+    "asset": 1780137816000,
+    "meta": 1787973474347,
+    "relativePath": "o1SceneBundles\\hall\\test\\testConfig.ts"
+  },
+  "332881bb-e7a0-4204-9d28-ebbad9c77096": {
+    "asset": 1780137816000,
+    "meta": 1787973474296,
+    "relativePath": "o1ModuleRes\\public\\image\\ti_ding.png"
+  },
+  "80631667-5a72-4871-ba3c-00d733153f7c": {
+    "asset": 1780137816000,
+    "meta": 1787973474299,
+    "relativePath": "o1ModuleRes\\public\\image\\videoRed.png"
+  },
+  "2a1598ad-68a7-4e38-978e-18765d804033": {
+    "asset": 1780137816000,
+    "meta": 1787973474302,
+    "relativePath": "o1ModuleRes\\public\\image\\Ztl_Qian_Xiao.png"
+  },
+  "d18ff70f-1b27-4d3c-9c30-ed5ece72828d": {
+    "asset": 1780137816000,
+    "meta": 1787973474361,
+    "relativePath": "o1SceneBundles\\hall\\prefab\\disFindItem.prefab"
+  },
+  "8c929e7e-3c50-4132-9962-1db9ed2fae00": {
+    "asset": 1780137816000,
+    "meta": 1787973474365,
+    "relativePath": "o1SceneBundles\\hall\\prefab\\disItem.prefab"
+  },
+  "bab2cb8e-ee72-40f7-a410-293091c6368b": {
+    "asset": 1780137816000,
+    "meta": 1787973474326,
+    "relativePath": "o1ModuleRes\\public\\image\\Ty_Dhk.png"
+  },
+  "95bb0800-0f7b-4434-88eb-26373e5b1969": {
+    "asset": 1780137816000,
+    "meta": 1787973479879,
+    "relativePath": "resources\\effect\\Mat\\BreathMat.mtl"
+  },
+  "8986255f-1f3a-42b1-956f-4ed3a6ebdc86": {
+    "asset": 1780137816000,
+    "meta": 1787973479881,
+    "relativePath": "resources\\effect\\Mat\\BreathMat2.mtl"
+  },
+  "776cc101-4bf9-4f2e-a29c-edc036395158": {
+    "asset": 1780137816000,
+    "meta": 1787973479882,
+    "relativePath": "resources\\effect\\Mat\\BreathMat1.mtl"
+  },
+  "2b766a2f-74c0-4c32-8933-a42ac05b2754": {
+    "asset": 1780137816000,
+    "meta": 1787973474353,
+    "relativePath": "o1ModuleRes\\public\\image\\Ztl_Tili_Xiao.png"
+  },
+  "4f04b6ab-c3bc-4e27-893b-47f5af82e57d": {
+    "asset": 1780137816000,
+    "meta": 1787973474372,
+    "relativePath": "o1SceneBundles\\hall\\prefab\\disPlayItem.prefab"
+  },
+  "2b284074-20b9-4998-808a-8881864a4aab": {
+    "asset": 1780137816000,
+    "meta": 1787973479884,
+    "relativePath": "resources\\effect\\Mat\\ColorChangeMat.mtl"
+  },
+  "bd93d687-c105-4bb5-88af-e01b55f639d1": {
+    "asset": 1780137816000,
+    "meta": 1787973474355,
+    "relativePath": "o1ModuleRes\\public\\image\\Ty_FxChuangkou.png"
+  },
+  "47d7c317-5a6a-4e09-9525-43ed87410567": {
+    "asset": 1780137816000,
+    "meta": 1787973479887,
+    "relativePath": "resources\\effect\\Mat\\ColorPipe.mtl"
+  },
+  "d3736745-10b4-4943-95ee-617cc3b812fe": {
+    "asset": 1780137816000,
+    "meta": 1787973479888,
+    "relativePath": "resources\\effect\\Mat\\Efkili.mtl"
+  },
+  "884f968b-8c46-467c-bea5-bf7ca104d304": {
+    "asset": 1780137816000,
+    "meta": 1787973474357,
+    "relativePath": "o1ModuleRes\\public\\image\\Ty_Gongxi.png"
+  },
+  "7fd26526-8b6e-4f0d-89fb-7ef8896cc4bb": {
+    "asset": 1780137816000,
+    "meta": 1787973479889,
+    "relativePath": "resources\\effect\\Mat\\FlagMat.mtl"
+  },
+  "1bee1378-e340-4856-b9f8-006f14e5254e": {
+    "asset": 1780137816000,
+    "meta": 1787973479890,
+    "relativePath": "resources\\effect\\Mat\\FrogMat.mtl"
+  },
+  "0582f978-bb20-4534-9b7f-1dd5f98b6f39": {
+    "asset": 1780137816000,
+    "meta": 1787973479891,
+    "relativePath": "resources\\effect\\Mat\\gaosimohu.mtl"
+  },
+  "3fba478f-ef9b-4df1-a485-b2cfdfa284aa": {
+    "asset": 1780137816000,
+    "meta": 1787973479892,
+    "relativePath": "resources\\effect\\Mat\\GaseMat.mtl"
+  },
+  "0d6fb91e-5df0-4d21-806a-d5e5a8d65c0c": {
+    "asset": 1780137816000,
+    "meta": 1787973479892,
+    "relativePath": "resources\\effect\\Mat\\Gaussian.mtl"
+  },
+  "cb2ffadb-9543-419d-b452-524acf56ade3": {
+    "asset": 1780137816000,
+    "meta": 1787973479894,
+    "relativePath": "resources\\effect\\Mat\\Invild.mtl"
+  },
+  "09d91a0c-0b46-4965-9c18-28e1df40efcb": {
+    "asset": 1780137816000,
+    "meta": 1787973479895,
+    "relativePath": "resources\\effect\\Mat\\gaussianBlur.mtl"
+  },
+  "289f5141-a6eb-481c-b373-968067c0bf56": {
+    "asset": 1780137816000,
+    "meta": 1787973479896,
+    "relativePath": "resources\\effect\\Mat\\LightLoopMatCut.mtl"
+  },
+  "91991a25-70b4-4fa9-bb22-bf12cd929e26": {
+    "asset": 1780137816000,
+    "meta": 1787973474412,
+    "relativePath": "resources\\effect\\Shader\\BlurTest.effect"
+  },
+  "e0b0025c-0909-429c-b6ee-53a9afd80e12": {
+    "asset": 1780137816000,
+    "meta": 1787973479899,
+    "relativePath": "resources\\effect\\Mat\\LightLoopMat.mtl"
+  },
+  "1f3c9848-3627-4099-9910-2f591cd54877": {
+    "asset": 1780137816000,
+    "meta": 1787973474428,
+    "relativePath": "resources\\effect\\Shader\\Breath.effect"
+  },
+  "b40a1e92-346c-4967-8f0f-279e61857185": {
+    "asset": 1780137816000,
+    "meta": 1787973479901,
+    "relativePath": "resources\\effect\\Mat\\LightLoopMatCut2.mtl"
+  },
+  "474392ff-4c34-4d0a-86ce-b6a9a75a15c0": {
+    "asset": 1780137816000,
+    "meta": 1787973474440,
+    "relativePath": "resources\\effect\\Shader\\ColorChange.effect"
+  },
+  "13c7955a-e643-4e2e-94d1-ae0e5d9ceb66": {
+    "asset": 1780137816000,
+    "meta": 1787973474451,
+    "relativePath": "resources\\effect\\Shader\\ColorPipe.effect"
+  },
+  "557da861-9017-49ca-94f7-0f9583edb46b": {
+    "asset": 1780137816000,
+    "meta": 1787973474461,
+    "relativePath": "resources\\effect\\Shader\\Fat.effect"
+  },
+  "ca20d1c5-3919-4197-bbc2-e55bf20257e3": {
+    "asset": 1780137816000,
+    "meta": 1787973474474,
+    "relativePath": "resources\\effect\\Shader\\Flag.effect"
+  },
+  "66e40ea2-8482-42ed-9f45-23065233bcde": {
+    "asset": 1780137816000,
+    "meta": 1787973474398,
+    "relativePath": "o1ModuleRes\\public\\image\\Ztl_Zs_Xiao.png"
+  },
+  "e022caad-20cc-4b35-ba50-0b26c726e7e0": {
+    "asset": 1780137816000,
+    "meta": 1787973474488,
+    "relativePath": "resources\\effect\\Shader\\Frog.effect"
+  },
+  "c672699d-16a1-48f9-b74c-60785e421f86": {
+    "asset": 1780137816000,
+    "meta": 1787973479906,
+    "relativePath": "resources\\effect\\Mat\\LineFrame.mtl"
+  },
+  "ea070db2-5bb7-4ee3-b575-280f9656f144": {
+    "asset": 1780137816000,
+    "meta": 1787973474501,
+    "relativePath": "resources\\effect\\Shader\\gaosimohu.effect"
+  },
+  "dbcc57ea-9d73-4adb-b08f-1109af9906d0": {
+    "asset": 1780137816000,
+    "meta": 1787973474518,
+    "relativePath": "resources\\effect\\Shader\\Gase.effect"
+  },
+  "5081050c-ab96-48c9-b749-c011b2d1980b": {
+    "asset": 1780137816000,
+    "meta": 1787973474526,
+    "relativePath": "resources\\effect\\Shader\\Gaussian.effect"
+  },
+  "ba45bc75-f45a-4c36-a6fe-192e51c25a7f": {
+    "asset": 1780137816000,
+    "meta": 1787973474537,
+    "relativePath": "resources\\effect\\Shader\\gaussianBlur.effect"
+  },
+  "067d96dc-0bf6-4a71-abfa-e2760407b7a1": {
+    "asset": 1780137816000,
+    "meta": 1787973474548,
+    "relativePath": "resources\\effect\\Shader\\Gradual.effect"
+  },
+  "460bcd08-b08e-4cf8-8ea4-e6e9e9f4d367": {
+    "asset": 1780137816000,
+    "meta": 1787973474559,
+    "relativePath": "resources\\effect\\Shader\\InerLight.effect"
+  },
+  "73bccb1a-b42b-43e5-8ffd-04ae794e21fb": {
+    "asset": 1780137816000,
+    "meta": 1787973474570,
+    "relativePath": "resources\\effect\\Shader\\Invild.effect"
+  },
+  "4760553f-164e-440b-9aba-78fc2d7b0318": {
+    "asset": 1780137816000,
+    "meta": 1787973474476,
+    "relativePath": "o1ModuleRes\\public\\image\\zym_gztb-fs8.png"
+  },
+  "576869b8-045b-4bb9-8b4c-f56fd8ead756": {
+    "asset": 1780137816000,
+    "meta": 1787973474582,
+    "relativePath": "resources\\effect\\Shader\\LightLoop.effect"
+  },
+  "ae10b52a-5484-43b5-9848-499dffe6c803": {
+    "asset": 1780137816000,
+    "meta": 1787973474594,
+    "relativePath": "resources\\effect\\Shader\\LineFrame.effect"
+  },
+  "32dd3ebc-5733-4f3d-80c3-bfe418725d9a": {
+    "asset": 1780137816000,
+    "meta": 1787973474608,
+    "relativePath": "resources\\effect\\Shader\\LoopAnim.effect"
+  },
+  "261ac693-801c-44b1-ab12-b825155c2fa8": {
+    "asset": 1780137816000,
+    "meta": 1787973474620,
+    "relativePath": "resources\\effect\\Shader\\Mosaic.effect"
+  },
+  "9f514c8f-2901-49c6-a6a2-a0ca14613b7e": {
+    "asset": 1780137816000,
+    "meta": 1787973479912,
+    "relativePath": "resources\\effect\\Mat\\MosaicMat.mtl"
+  },
+  "762aaaac-3da2-48d3-858a-8de831eb653c": {
+    "asset": 1780137816000,
+    "meta": 1787973474632,
+    "relativePath": "resources\\effect\\Shader\\NewOutline.effect"
+  },
+  "780aa470-1eea-4600-b462-57b3f03e9b92": {
+    "asset": 1780137816000,
+    "meta": 1787973479913,
+    "relativePath": "resources\\effect\\Mat\\MosaicMatText.mtl"
+  },
+  "c46dc98b-1d82-47b7-8268-9b0581819179": {
+    "asset": 1780137816000,
+    "meta": 1787973474645,
+    "relativePath": "resources\\effect\\Shader\\NoiseSample.effect"
+  },
+  "4ebddae5-77f9-4997-91a5-f123837018dc": {
+    "asset": 1780137816000,
+    "meta": 1787973479915,
+    "relativePath": "resources\\effect\\Mat\\OutLine.mtl"
+  },
+  "85b163d8-eaa4-4644-b048-174b72ce59bc": {
+    "asset": 1780137816000,
+    "meta": 1787973474657,
+    "relativePath": "resources\\effect\\Shader\\OutLine.effect"
+  },
+  "d967b8fb-def0-4804-b0d8-87c5875f0292": {
+    "asset": 1780137816000,
+    "meta": 1787973479917,
+    "relativePath": "resources\\effect\\Mat\\MosaicMat1.mtl"
+  },
+  "c6090114-82ee-433a-b94e-fda6e3ce3763": {
+    "asset": 1780137816000,
+    "meta": 1787973474668,
+    "relativePath": "resources\\effect\\Shader\\rongyan.effect"
+  },
+  "5b079aa8-acd9-41fe-9b83-7623abb91f0d": {
+    "asset": 1780137816000,
+    "meta": 1787973474679,
+    "relativePath": "resources\\effect\\Shader\\RoundRect.effect"
+  },
+  "12053d5d-f194-4acc-8ec9-174c6acaf66c": {
+    "asset": 1780137816000,
+    "meta": 1787973474688,
+    "relativePath": "resources\\effect\\Shader\\Rule.effect"
+  },
+  "dbf7c3ff-b40d-4a20-ab63-6fe27b3d7e40": {
+    "asset": 1780137816000,
+    "meta": 1787973474697,
+    "relativePath": "resources\\effect\\Shader\\Shake.effect"
+  },
+  "712807f6-5607-43ee-8ece-57675b13cef9": {
+    "asset": 1780137816000,
+    "meta": 1787973474706,
+    "relativePath": "resources\\effect\\Shader\\SizeBreath.effect"
+  },
+  "665681b8-0402-4203-af6b-696aa8e1b296": {
+    "asset": 1780137816000,
+    "meta": 1787973474715,
+    "relativePath": "resources\\effect\\Shader\\Test.effect"
+  },
+  "227c46be-fa0d-4590-906a-1359f97317cf": {
+    "asset": 1780137816000,
+    "meta": 1787973474728,
+    "relativePath": "scripts\\config\\nomal\\WordConfig.ts"
+  },
+  "d8293079-7223-4c7f-ad5d-8d6660bcfd33": {
+    "asset": 1780137816000,
+    "meta": 1787973474757,
+    "relativePath": "scripts\\engines\\components\\addDestok.ts"
+  },
+  "84151981-b7ec-47f7-99fc-c945e64bb9ca": {
+    "asset": 1780137816000,
+    "meta": 1787973479921,
+    "relativePath": "resources\\effect\\Mat\\rongjie.mtl"
+  },
+  "c397b306-8cc2-4dfa-bb0c-ec3bc9c68d5e": {
+    "asset": 1780137816000,
+    "meta": 1787973474775,
+    "relativePath": "scripts\\engines\\components\\ChangeImgUtil.ts"
+  },
+  "c323659e-3838-44d9-af2b-25055b5d1070": {
+    "asset": 1780137816000,
+    "meta": 1787973479923,
+    "relativePath": "resources\\effect\\Mat\\RoundRectMat.mtl"
+  },
+  "70dfa76b-fe77-4c74-9657-ca39aa773230": {
+    "asset": 1780137816000,
+    "meta": 1787973474789,
+    "relativePath": "scripts\\engines\\components\\cloudFloat.ts"
+  },
+  "c6ff4613-4f72-4515-97d1-250073500cde": {
+    "asset": 1780137816000,
+    "meta": 1787973479925,
+    "relativePath": "resources\\effect\\Mat\\Test.mtl"
+  },
+  "9ec58759-3800-4ee2-8ded-aaaaa793cee9": {
+    "asset": 1780137816000,
+    "meta": 1787973474800,
+    "relativePath": "scripts\\engines\\components\\comFirstPlayerProtect.ts"
+  },
+  "97b4c4e8-fede-4659-93fc-74efb81e1206": {
+    "asset": 1780137816000,
+    "meta": 1787973474824,
+    "relativePath": "scripts\\engines\\components\\comSpSkeleton.ts"
+  },
+  "c6fcd7a7-ee3d-4018-918e-f3db84545226": {
+    "asset": 1780137816000,
+    "meta": 1787973474836,
+    "relativePath": "scripts\\engines\\components\\level.ts"
+  },
+  "3a1ec4a7-4231-4c8b-ac47-83754eb64862": {
+    "asset": 1780137816000,
+    "meta": 1787973474848,
+    "relativePath": "scripts\\engines\\components\\nodeBreath.ts"
+  },
+  "9a01f0fd-7f86-45cc-a57a-a75f1b6e2548": {
+    "asset": 1780137816000,
+    "meta": 1787973474859,
+    "relativePath": "scripts\\engines\\components\\nodeLight.ts"
+  },
+  "7e3fbcf3-2049-421f-bf1d-6f2f0278e836": {
+    "asset": 1780137816000,
+    "meta": 1787973474908,
+    "relativePath": "scripts\\engines\\components\\slider.ts"
+  },
+  "39a38a06-4e56-4367-a88f-cfc146d8314f": {
+    "asset": 1780137816000,
+    "meta": 1787973474913,
+    "relativePath": "scripts\\engines\\configs\\copy.ts"
+  },
+  "ea8289c3-ec88-47af-84cc-bdbd7634544a": {
+    "asset": 1780137816000,
+    "meta": 1787973474920,
+    "relativePath": "scripts\\engines\\configs\\engineConfig.ts"
+  },
+  "eaa557df-0195-4593-81e5-bef5f50567e2": {
+    "asset": 1780137816000,
+    "meta": 1787973474936,
+    "relativePath": "scripts\\engines\\configs\\gameConfig.ts"
+  },
+  "1a1c000f-76bf-442a-9697-cab3ca1529df": {
+    "asset": 1780137816000,
+    "meta": 1787973474943,
+    "relativePath": "scripts\\engines\\configs\\logConfig.ts"
+  },
+  "abbf74b0-c045-46bb-8a84-8b3440ef8808": {
+    "asset": 1780137816000,
+    "meta": 1787973474950,
+    "relativePath": "scripts\\engines\\configs\\ziBi_json.ts"
+  },
+  "20491941-4716-4daa-bf78-ab9637041e54": {
+    "asset": 1780137816000,
+    "meta": 1787973475188,
+    "relativePath": "scripts\\engines\\configs\\zi_json.ts"
+  },
+  "07e7ff8a-e545-4d2d-bd43-f0acd289d403": {
+    "asset": 1780137816000,
+    "meta": 1787973475243,
+    "relativePath": "scripts\\engines\\configs\\zi_jsonTwo.ts"
+  },
+  "592dcdf1-bdb8-40a2-b6e5-3f6b978303b1": {
+    "asset": 1780137816000,
+    "meta": 1787973475302,
+    "relativePath": "scripts\\engines\\libs\\CsvFileKind.ts"
+  },
+  "f11ac815-814d-4042-a0f6-cceec8363ac1": {
+    "asset": 1780137816000,
+    "meta": 1787973475378,
+    "relativePath": "scripts\\engines\\libs\\data_control.ts"
+  },
+  "bc5a7e86-90ab-4a15-b7a6-510c51de90a8": {
+    "asset": 1780137816000,
+    "meta": 1787973475385,
+    "relativePath": "scripts\\engines\\libs\\FileKind.ts"
+  },
+  "761c0b45-143b-4c64-98a6-20d73923cd1b": {
+    "asset": 1780137816000,
+    "meta": 1787973479937,
+    "relativePath": "levelBundles\\level29\\img\\ef_ZiFu.json"
+  },
+  "e6dbff93-0c1d-4657-9874-d702aea7baf1": {
+    "asset": 1780137816000,
+    "meta": 1787973475410,
+    "relativePath": "scripts\\engines\\libs\\node_component.ts"
+  },
+  "76fbe46a-b2e6-4762-9ee5-2980934a4d5b": {
+    "asset": 1780137816000,
+    "meta": 1787973475422,
+    "relativePath": "scripts\\engines\\libs\\ParseCSV.ts"
+  },
+  "372155dd-ec4f-4bce-a390-63b6a793c47b": {
+    "asset": 1780137816000,
+    "meta": 1787973475449,
+    "relativePath": "scripts\\engines\\libs\\physics_tool.ts"
+  },
+  "7d347c52-aa19-4e3a-acba-dda8d3e2cd0b": {
+    "asset": 1780137816000,
+    "meta": 1787973475470,
+    "relativePath": "scripts\\engines\\libs\\utilsModel.ts"
+  },
+  "dad824df-be87-41ed-94ce-d3f7ed78c3d5": {
+    "asset": 1780137816000,
+    "meta": 1787973475500,
+    "relativePath": "scripts\\engines\\managers\\CsvDataManage.ts"
+  },
+  "5a9ecc7f-80b4-49c5-9b62-cb8858af514e": {
+    "asset": 1780137816000,
+    "meta": 1787973475503,
+    "relativePath": "scripts\\engines\\managers\\gameContent"
+  },
+  "c63c5a08-8824-4f2d-a0bc-d580f4534a27": {
+    "asset": 1780137816000,
+    "meta": 1787973475531,
+    "relativePath": "scripts\\engines\\managers\\gameManager.ts"
+  },
+  "97fbbf4d-77cb-4f2f-998c-0cb424235783": {
+    "asset": 1780137816000,
+    "meta": 1787973475539,
+    "relativePath": "scripts\\engines\\managers\\goldMinerManager.ts"
+  },
+  "7aca9974-ebbf-46dd-896b-bfce199f094b": {
+    "asset": 1780137816000,
+    "meta": 1787973475569,
+    "relativePath": "scripts\\engines\\managers\\peopleArcheryManage.ts"
+  },
+  "410d4394-59fe-43b7-a215-b676bb7170c1": {
+    "asset": 1780137816000,
+    "meta": 1787973475597,
+    "relativePath": "scripts\\engines\\managers\\soundManager.ts"
+  },
+  "74f25b3e-dc49-4e51-9a1f-7dd1b80639c1": {
+    "asset": 1780137816000,
+    "meta": 1787973475604,
+    "relativePath": "scripts\\engines\\managers\\superManager.ts"
+  },
+  "c8cc2222-b682-414d-be2e-73c096883e70": {
+    "asset": 1780137816000,
+    "meta": 1787973475672,
+    "relativePath": "scripts\\engines\\managers\\ziManager.ts"
+  },
+  "3957c98d-485e-426a-886f-b0862c7eb92c": {
+    "asset": 1780137816000,
+    "meta": 1787973475692,
+    "relativePath": "scripts\\engines\\modules\\gameHttpModule.ts"
+  },
+  "f6c48e7e-943d-4e9c-ab80-2fac365596d3": {
+    "asset": 1780137816000,
+    "meta": 1787973475693,
+    "relativePath": "scripts\\engines\\modules\\gameWebSocketContent"
+  },
+  "2d0fcc7b-bf69-45ac-9786-cfd38cc25eaa": {
+    "asset": 1780137816000,
+    "meta": 1787973475712,
+    "relativePath": "scripts\\engines\\modules\\gameWebSocketModule.ts"
+  },
+  "384e9b9b-ec33-420e-833c-01771ab698b5": {
+    "asset": 1780137816000,
+    "meta": 1787973475714,
+    "relativePath": "scripts\\engines\\modules\\httpContent"
+  },
+  "a3724556-8210-423f-b37f-21059c26b1ee": {
+    "asset": 1780137816000,
+    "meta": 1787973475720,
+    "relativePath": "scripts\\engines\\modules\\superModule.ts"
+  },
+  "69ad5f85-68ad-4395-9474-3157fc2ce83c": {
+    "asset": 1780137816000,
+    "meta": 1787973475721,
+    "relativePath": "scripts\\engines\\modules\\uiModule"
+  },
+  "d217245d-b5b8-49e3-b714-15117f431e88": {
+    "asset": 1780137816000,
+    "meta": 1787973475765,
+    "relativePath": "scripts\\engines\\modules\\uiModule.ts"
+  },
+  "9ba94d5a-bfa9-4667-a37a-426e11f2b55a": {
+    "asset": 1780137816000,
+    "meta": 1787973475776,
+    "relativePath": "scripts\\engines\\services\\localStorageService.ts"
+  },
+  "29d69989-c1c3-43df-8c60-6694a99efac7": {
+    "asset": 1780137816000,
+    "meta": 1787973475804,
+    "relativePath": "scripts\\engines\\services\\logService.ts"
+  },
+  "3b169cbb-9c58-4cc1-b2fd-770be1d9d774": {
+    "asset": 1780137816000,
+    "meta": 1787973475805,
+    "relativePath": "scripts\\engines\\services\\miniGameContent"
+  },
+  "2e1947a5-7197-4d28-ba27-5c69d64de90c": {
+    "asset": 1780137816000,
+    "meta": 1787973475816,
+    "relativePath": "scripts\\engines\\services\\miniGameService.ts"
+  },
+  "276fae3e-0a43-45c2-a210-b387c06b3988": {
+    "asset": 1780137816000,
+    "meta": 1787973475836,
+    "relativePath": "scripts\\engines\\services\\ossService.ts"
+  },
+  "db9306c8-9334-406f-9985-10022d390362": {
+    "asset": 1780137816000,
+    "meta": 1787973475843,
+    "relativePath": "scripts\\engines\\services\\superService.ts"
+  },
+  "76353646-fc82-4a50-97fb-630f92ccdd99": {
+    "asset": 1780137816000,
+    "meta": 1787973475843,
+    "relativePath": "scripts\\engines\\services\\userContent"
+  },
+  "3eca8379-ff7a-4385-aa9d-b60374296b79": {
+    "asset": 1780137816000,
+    "meta": 1787973475889,
+    "relativePath": "scripts\\engines\\services\\userService.ts"
+  },
+  "9629380c-eab6-4470-88c6-4ea4ae368a74": {
+    "asset": 1780137816000,
+    "meta": 1787973475896,
+    "relativePath": "scripts\\Game\\Base\\ClickBase.ts"
+  },
+  "daaf924f-da2a-4b17-af8c-7c747ca55195": {
+    "asset": 1780137816000,
+    "meta": 1787973475912,
+    "relativePath": "scripts\\Game\\Base\\DragBase.ts"
+  },
+  "913d14f1-ea40-4d73-9e5d-6ef889a88ddd": {
+    "asset": 1780137816000,
+    "meta": 1787973475923,
+    "relativePath": "scripts\\Game\\Base\\GuassianBlur.ts"
+  },
+  "7d4ee831-f994-4c04-986b-87d1d87a3cb8": {
+    "asset": 1780137816000,
+    "meta": 1787973475972,
+    "relativePath": "scripts\\Game\\Base\\LevelBase.ts"
+  },
+  "7ab0d755-1d38-45e6-a8fc-06c174315e81": {
+    "asset": 1780137816000,
+    "meta": 1787973475997,
+    "relativePath": "scripts\\Game\\Base\\PageBase.ts"
+  },
+  "324ef516-8297-4487-9483-dac1ddd2a164": {
+    "asset": 1780137816000,
+    "meta": 1787973476005,
+    "relativePath": "scripts\\Game\\Base\\ServicesBase.ts"
+  },
+  "3b12d17c-f5bb-484a-b089-dcba67467d2b": {
+    "asset": 1780137816000,
+    "meta": 1787973476011,
+    "relativePath": "scripts\\Game\\Base\\SystemBase.ts"
+  },
+  "1f934013-435d-4efd-9f25-3aebfce9641c": {
+    "asset": 1780137816000,
+    "meta": 1787973476022,
+    "relativePath": "scripts\\Game\\Obj\\DragonBtn.ts"
+  },
+  "a6eb5372-e250-448c-945a-ff6e154291d5": {
+    "asset": 1780137816000,
+    "meta": 1787973476022,
+    "relativePath": "resources\\Json\\redBlock\\Level1.json"
+  },
+  "92105c34-f6b0-4900-8e2d-612660b5e012": {
+    "asset": 1780137816000,
+    "meta": 1787973476030,
+    "relativePath": "scripts\\Game\\Obj\\Follow.ts"
+  },
+  "1dc0c0c0-30e4-4d17-968b-bfe5da1c0663": {
+    "asset": 1780137816000,
+    "meta": 1787973476037,
+    "relativePath": "resources\\Json\\redBlock\\Level2.json"
+  },
+  "b48e3175-1d91-4394-b943-075d5e733cab": {
+    "asset": 1780137816000,
+    "meta": 1787973476064,
+    "relativePath": "scripts\\Game\\Obj\\LevelBtn.ts"
+  },
+  "b7ff11eb-240c-4593-a4e2-f44a71c389a0": {
+    "asset": 1780137816000,
+    "meta": 1787973476076,
+    "relativePath": "scripts\\Game\\Obj\\Mass.ts"
+  },
+  "b323b92e-114c-4625-99e5-9d199983d8e3": {
+    "asset": 1780137816000,
+    "meta": 1787973476094,
+    "relativePath": "scripts\\Game\\Obj\\ModeBtn.ts"
+  },
+  "be7467d9-b15f-4ef2-8bf6-ba933ceab171": {
+    "asset": 1780137816000,
+    "meta": 1787973476105,
+    "relativePath": "scripts\\Game\\Obj\\peopleArcheryRoleItem.ts"
+  },
+  "4655ca7a-b0fc-4ec6-9230-88a59c7c6ce6": {
+    "asset": 1780137816000,
+    "meta": 1787973476110,
+    "relativePath": "scripts\\Game\\Obj\\settingBtn.ts"
+  },
+  "dfdecfee-6dd4-4f4e-a4fb-dc33b32caf1b": {
+    "asset": 1780137816000,
+    "meta": 1787973476135,
+    "relativePath": "scripts\\Game\\Obj\\tipsPageSpNode.ts"
+  },
+  "8643bab3-884f-44e6-9c30-0f70ba52f4e2": {
+    "asset": 1780137816000,
+    "meta": 1787973476152,
+    "relativePath": "scripts\\Game\\Obj\\TweenAnim.ts"
+  },
+  "4646a369-9d46-4025-b75e-039985ed3cbe": {
+    "asset": 1780137816000,
+    "meta": 1787973476162,
+    "relativePath": "scripts\\Game\\Obj\\videoBtn.ts"
+  },
+  "145fdcf1-f575-48d8-9e4d-3eb054129c1b": {
+    "asset": 1780137816000,
+    "meta": 1787973476190,
+    "relativePath": "scripts\\Game\\Page\\InGamePage.ts"
+  },
+  "45813d13-d00c-40e8-8feb-d12636fc6144": {
+    "asset": 1780137816000,
+    "meta": 1787973476216,
+    "relativePath": "scripts\\Game\\Page\\LevelMeun.ts"
+  },
+  "811be324-7f4d-4100-979e-25c6b83b8a1e": {
+    "asset": 1780137816000,
+    "meta": 1787973476225,
+    "relativePath": "scripts\\Game\\Page\\LevelPage.ts"
+  },
+  "3389a8de-78df-48ce-80e1-d3e1402ab082": {
+    "asset": 1780137816000,
+    "meta": 1787973476241,
+    "relativePath": "scripts\\Game\\Page\\LosePage.ts"
+  },
+  "b598c975-33c1-4c62-a2b8-2081bed62c06": {
+    "asset": 1780137816000,
+    "meta": 1787973476251,
+    "relativePath": "scripts\\Game\\Page\\ModeMenu.ts"
+  },
+  "bbc90248-be47-482f-9a79-9692a33c6d54": {
+    "asset": 1780137816000,
+    "meta": 1787973476266,
+    "relativePath": "scripts\\Game\\Page\\PausePage.ts"
+  },
+  "77e4a832-7fc5-46da-a666-e13f34d80fbd": {
+    "asset": 1780137816000,
+    "meta": 1787973476278,
+    "relativePath": "scripts\\Game\\Page\\PeopleArcheryGetMoneyPage.ts"
+  },
+  "d32cc556-d4aa-4296-bd78-1a061fcb4e4b": {
+    "asset": 1780137816000,
+    "meta": 1787973476307,
+    "relativePath": "scripts\\Game\\Page\\peopleArcheryInGamePage.ts"
+  },
+  "ddea7019-66fb-4276-a468-9ffeb3abf42b": {
+    "asset": 1780137816000,
+    "meta": 1787973476339,
+    "relativePath": "scripts\\Game\\Page\\peopleArcheryRouGePage.ts"
+  },
+  "e70e91d9-151d-487b-ab19-a5160b2e8e94": {
+    "asset": 1780137816000,
+    "meta": 1787973476380,
+    "relativePath": "scripts\\Game\\Page\\peopleArcherySelectRolePage.ts"
+  },
+  "4ee9afdb-0aa7-4d1f-be6e-994e8b04851b": {
+    "asset": 1780137816000,
+    "meta": 1787973476398,
+    "relativePath": "scripts\\Game\\Page\\peopleArcheryStartPage.ts"
+  },
+  "cddb0ad4-1a3c-4c6b-b6d9-e5da4d37e3a8": {
+    "asset": 1780137816000,
+    "meta": 1787973476410,
+    "relativePath": "scripts\\Game\\Page\\peopleArcherySynthPage.ts"
+  },
+  "c00f093e-8086-4fa6-988a-b809f7076490": {
+    "asset": 1780137816000,
+    "meta": 1787973476450,
+    "relativePath": "scripts\\Game\\Page\\TipsPage.ts"
+  },
+  "2fb66563-a68b-4963-b9ec-07e161ff3098": {
+    "asset": 1780137816000,
+    "meta": 1787973476466,
+    "relativePath": "scripts\\Game\\Page\\WinPage.ts"
+  },
+  "0308ded6-0322-43c6-af2f-bc42d099400d": {
+    "asset": 1780137816000,
+    "meta": 1787973476483,
+    "relativePath": "scripts\\Game\\Services\\ConfigService.ts"
+  },
+  "cc8bfc37-4af3-4712-86bf-3e6247f056c4": {
+    "asset": 1780137816000,
+    "meta": 1787973476491,
+    "relativePath": "scripts\\Game\\System\\InputSystem.ts"
+  },
+  "cf007083-42be-4674-8094-f38bdeb71d4d": {
+    "asset": 1780137816000,
+    "meta": 1787973476544,
+    "relativePath": "scripts\\Game\\System\\LevelSystem.ts"
+  },
+  "3098ce93-283b-49a9-b5b4-c67de344568d": {
+    "asset": 1780137816000,
+    "meta": 1787973476557,
+    "relativePath": "scripts\\Game\\System\\UISystem.ts"
+  },
+  "eb67c1ae-21d0-4ba6-9193-d42e3bd2a623": {
+    "asset": 1780137816000,
+    "meta": 1787973476558,
+    "relativePath": "scripts\\levelBundles\\level_PeopleArchery\\base"
+  },
+  "9bdc6033-f7bb-4291-9727-51f58311d2c6": {
+    "asset": 1780137816000,
+    "meta": 1787973476560,
+    "relativePath": "scripts\\levelBundles\\level_PeopleArchery\\const"
+  },
+  "33fa5cba-7fbb-4829-8640-7acbe066770e": {
+    "asset": 1780137816000,
+    "meta": 1787973476648,
+    "relativePath": "scripts\\levelBundles\\level_PeopleArchery\\level_peopleArchery.ts"
+  },
+  "e1142040-8938-4415-be48-79328fffea08": {
+    "asset": 1780137816000,
+    "meta": 1787973476649,
+    "relativePath": "scripts\\levelBundles\\level_PeopleArchery\\other"
+  },
+  "ee0777fa-a3f5-49b0-8d43-ee2652d3ab83": {
+    "asset": 1780137816000,
+    "meta": 1787973476650,
+    "relativePath": "scripts\\levelBundles\\level_PeopleArchery\\page"
+  },
+  "a8f2d0cc-9992-44d1-bd8f-61cf6a147626": {
+    "asset": 1780137816000,
+    "meta": 1787973476651,
+    "relativePath": "scripts\\levelBundles\\level_PeopleArchery\\pageItem"
+  },
+  "c6a485a5-4871-4918-bfbc-383d5c3cb0c9": {
+    "asset": 1780137816000,
+    "meta": 1787973476652,
+    "relativePath": "scripts\\levelBundles\\level_PeopleArchery\\unit"
+  },
+  "fe6cbe11-f28b-452b-b77a-02ab1c8f6e3c": {
+    "asset": 1780137816000,
+    "meta": 1787973476674,
+    "relativePath": "scripts\\modes\\base\\Bezier.ts"
+  },
+  "b8697d6c-8ed5-4364-b62d-371c5d5ed345": {
+    "asset": 1780137816000,
+    "meta": 1787973476675,
+    "relativePath": "scripts\\modes\\normalMode\\baseScript"
+  },
+  "9c7e9cf4-2621-412b-b502-f6545b3f8a69": {
+    "asset": 1780137816000,
+    "meta": 1787973476677,
+    "relativePath": "scripts\\modes\\normalMode\\levelAvoid"
+  },
+  "12b77687-f136-4250-94ab-4480155b8968": {
+    "asset": 1780137816000,
+    "meta": 1787973476677,
+    "relativePath": "scripts\\modes\\normalMode\\levelFindSprite"
+  },
+  "d0084507-76fe-4e6c-8a66-eb2a57e7d61c": {
+    "asset": 1780137816000,
+    "meta": 1787973476679,
+    "relativePath": "scripts\\modes\\normalMode\\levelLianXian"
+  },
+  "f4feb0d1-2dac-4291-b8d7-53850ca65b23": {
+    "asset": 1780137816000,
+    "meta": 1787973476680,
+    "relativePath": "scripts\\modes\\normalMode\\level_InputReply"
+  },
+  "8e0ccb5c-11b6-4edf-bffa-d240fbefa048": {
+    "asset": 1780137816000,
+    "meta": 1787973476705,
+    "relativePath": "scripts\\O1ModuleRes\\control\\addUserProp.ts"
+  },
+  "77650c0e-153c-4a22-8a3c-fa6553ac182f": {
+    "asset": 1780137816000,
+    "meta": 1787973476716,
+    "relativePath": "scripts\\O1ModuleRes\\control\\attention.ts"
+  },
+  "bdc9140e-ddd7-40b7-99d0-7d9afd2b61b7": {
+    "asset": 1780137816000,
+    "meta": 1787973476738,
+    "relativePath": "scripts\\O1ModuleRes\\control\\btButton.ts"
+  },
+  "647975c7-6b0a-46a6-8ef4-e22aff926fef": {
+    "asset": 1780137816000,
+    "meta": 1787973476746,
+    "relativePath": "scripts\\O1ModuleRes\\control\\coin.ts"
+  },
+  "dca3bbf0-6536-43bb-a36c-13b61dc2933e": {
+    "asset": 1780137816000,
+    "meta": 1787973476758,
+    "relativePath": "scripts\\O1ModuleRes\\control\\gameSetting.ts"
+  },
+  "7718e662-d677-454f-ad92-f75199a95910": {
+    "asset": 1780137816000,
+    "meta": 1787973476773,
+    "relativePath": "scripts\\O1ModuleRes\\control\\Ipha_SimpleAni_icon.ts"
+  },
+  "ad797b32-f8ff-48ed-a369-4e699d3507d8": {
+    "asset": 1780137816000,
+    "meta": 1787973476786,
+    "relativePath": "scripts\\O1ModuleRes\\control\\loadingAni.ts"
+  },
+  "bcdfbfc1-f547-4c86-87db-08fab150a43b": {
+    "asset": 1780137816000,
+    "meta": 1787973476794,
+    "relativePath": "scripts\\O1ModuleRes\\control\\power.ts"
+  },
+  "bee6a954-8834-43ed-a668-3d42fb610394": {
+    "asset": 1780137816000,
+    "meta": 1787973476815,
+    "relativePath": "scripts\\O1ModuleRes\\control\\recordVoiceChange.ts"
+  },
+  "30de0eef-523d-4292-ab7a-08ae3463cc5f": {
+    "asset": 1780137816000,
+    "meta": 1787973476826,
+    "relativePath": "scripts\\O1ModuleRes\\control\\RewardView.ts"
+  },
+  "69cdeb44-2124-4ba1-8c46-598939d403fa": {
+    "asset": 1780137816000,
+    "meta": 1787973476839,
+    "relativePath": "scripts\\O1ModuleRes\\frame\\logScreen.ts"
+  },
+  "7409e058-dd9e-4262-b532-b5f5a2141338": {
+    "asset": 1780137816000,
+    "meta": 1787973476847,
+    "relativePath": "scripts\\O1ModuleRes\\frame\\versionNotice.ts"
+  },
+  "a3cab5b9-26a4-419f-b3c0-c166c94649d4": {
+    "asset": 1780137816000,
+    "meta": 1787973476855,
+    "relativePath": "scripts\\O1ModuleRes\\preload\\cellLayerMiniGameJump.ts"
+  },
+  "22eb7d95-1324-4649-baae-70349014fd94": {
+    "asset": 1780137816000,
+    "meta": 1787973476865,
+    "relativePath": "scripts\\O1ModuleRes\\preload\\dialogMiniGameJump.ts"
+  },
+  "4b44e088-aa94-4d66-b43d-c448e45fc5ee": {
+    "asset": 1780137816000,
+    "meta": 1787973476880,
+    "relativePath": "scripts\\O1ModuleRes\\preload\\scrollMiniGameJump.ts"
+  },
+  "e71d5c46-2391-4eff-8f5d-a80937ac30e9": {
+    "asset": 1780137816000,
+    "meta": 1787973476886,
+    "relativePath": "scripts\\O1ModuleRes\\public\\cellMiniGameJump.ts"
+  },
+  "56059d7f-c8c9-412a-a9ba-984855780448": {
+    "asset": 1780137816000,
+    "meta": 1787973476894,
+    "relativePath": "scripts\\scenes\\hall\\disFindItem.ts"
+  },
+  "f59676e3-2319-4ad8-a8e3-5ca78fff17b7": {
+    "asset": 1780137816000,
+    "meta": 1787973476908,
+    "relativePath": "scripts\\scenes\\hall\\disItem.ts"
+  },
+  "2bb8561e-0d4d-4e95-b13b-fe5b80b3dc2d": {
+    "asset": 1780137816000,
+    "meta": 1787973476946,
+    "relativePath": "scripts\\scenes\\hall\\disPlayConfig.ts"
+  },
+  "eebaf44f-5632-4518-be3d-392cc699b8d3": {
+    "asset": 1780137816000,
+    "meta": 1787973476972,
+    "relativePath": "scripts\\scenes\\hall\\disPlayItem.ts"
+  },
+  "08c3b84e-ca44-4e83-8950-6d9ffdc2d209": {
+    "asset": 1780137816000,
+    "meta": 1787973476987,
+    "relativePath": "scripts\\scenes\\hall\\disPlayLayer.ts"
+  },
+  "68e934a9-eb12-42c3-98bd-11cce0b83380": {
+    "asset": 1780137816000,
+    "meta": 1787973476992,
+    "relativePath": "scripts\\scenes\\loading\\loadConfig_json.ts"
+  },
+  "a78d0952-ede8-4e87-b4e2-dd45f0c6f533": {
+    "asset": 1780137816000,
+    "meta": 1787973477088,
+    "relativePath": "scripts\\scenes\\start\\codeHead.ts"
+  },
+  "788a2295-7cdf-4e2f-a956-5a3ebbd663cc": {
+    "asset": 1780137816000,
+    "meta": 1787973477103,
+    "relativePath": "scripts\\scenes\\start\\realNameATT.ts"
+  },
+  "8c620760-4897-46b8-a64e-89df61252df1": {
+    "asset": 1780137816000,
+    "meta": 1787973477112,
+    "relativePath": "scripts\\scenes\\test\\filterWord.ts"
+  },
+  "42ea6df1-d5c5-4b6f-a0f6-58c5b37ee0cc": {
+    "asset": 1780137816000,
+    "meta": 1787973477113,
+    "relativePath": "scripts\\sdk\\uma\\src"
+  },
+  "62dd92c2-91df-4cce-95e5-7af7af122c56": {
+    "asset": 1780137816000,
+    "meta": 1787973477121,
+    "relativePath": "scripts\\sdk\\uma\\uma.d.ts"
+  },
+  "61439493-b926-455a-a275-793c7741e5cc": {
+    "asset": 1780137816000,
+    "meta": 1787973477123,
+    "relativePath": "commonGameAssets\\peopleArchery\\anim\\bullet\\mo.anim"
+  },
+  "65d264af-f8c7-4c0f-b16f-b7e5deed5c91": {
+    "asset": 1780137816000,
+    "meta": 1787973477125,
+    "relativePath": "commonGameAssets\\peopleArchery\\anim\\bullet\\putong.anim"
+  },
+  "5cd01277-72f1-4a17-8ab8-3e43693d1673": {
+    "asset": 1780137816000,
+    "meta": 1787973477127,
+    "relativePath": "commonGameAssets\\peopleArchery\\anim\\bullet\\xian.anim"
+  },
+  "0bbc680b-31e6-4d7d-978a-c625ab2fad34": {
+    "asset": 1780137816000,
+    "meta": 1787973477128,
+    "relativePath": "commonGameAssets\\peopleArchery\\anim\\role\\moGua.anim"
+  },
+  "56deedec-00c0-427c-b646-beef5d0b46ce": {
+    "asset": 1780137816000,
+    "meta": 1787973477130,
+    "relativePath": "commonGameAssets\\peopleArchery\\anim\\ray\\animation.anim"
+  },
+  "037a7fb3-efbd-4e42-b5a2-4296ecd5908d": {
+    "asset": 1780137816000,
+    "meta": 1787973477131,
+    "relativePath": "commonGameAssets\\peopleArchery\\anim\\role\\xianGua.anim"
+  },
+  "59f9b259-88ac-4dbb-9a41-80dd1ae5d571": {
+    "asset": 1780137816000,
+    "meta": 1787973477152,
+    "relativePath": "commonGameAssets\\peopleArchery\\bullet\\bulletCopy\\modaji-1.png"
+  },
+  "b9244921-fad6-4a7d-a4c0-ea9e63880fbb": {
+    "asset": 1780137816000,
+    "meta": 1787973477159,
+    "relativePath": "commonGameAssets\\peopleArchery\\bullet\\bulletCopy\\mozidan_1.png"
+  },
+  "b392df12-c7a7-4410-8387-8705e8fb5baa": {
+    "asset": 1780137816000,
+    "meta": 1787973477161,
+    "relativePath": "commonGameAssets\\peopleArchery\\bullet\\bulletCopy\\modaji_2.png"
+  },
+  "7d56a82a-65a3-4500-b350-07cac5815c73": {
+    "asset": 1780137816000,
+    "meta": 1787973477163,
+    "relativePath": "commonGameAssets\\peopleArchery\\bullet\\bulletCopy\\mozidan_2.png"
+  },
+  "fbfdc701-5736-4660-b950-b3bd37bf734f": {
+    "asset": 1780137816000,
+    "meta": 1787973477168,
+    "relativePath": "commonGameAssets\\peopleArchery\\bullet\\bulletCopy\\mozidan_3.png"
+  },
+  "ed722107-4eef-4e22-b51c-ed17c08c6aef": {
+    "asset": 1780137816000,
+    "meta": 1787973477175,
+    "relativePath": "commonGameAssets\\peopleArchery\\bullet\\bulletCopy\\putongzidan_1.png"
+  },
+  "d852197f-4c87-41f2-8e2e-24e3609331b1": {
+    "asset": 1780137816000,
+    "meta": 1787973477179,
+    "relativePath": "commonGameAssets\\peopleArchery\\bullet\\bulletCopy\\putongzidan_3.png"
+  },
+  "88be4263-ce92-4989-b08e-bd5f81cd343d": {
+    "asset": 1780137816000,
+    "meta": 1787973477183,
+    "relativePath": "commonGameAssets\\peopleArchery\\bullet\\bulletCopy\\putongzidan_2.png"
+  },
+  "a7013300-8a80-4338-8c86-7abaa5b6debb": {
+    "asset": 1780137816000,
+    "meta": 1787973477184,
+    "relativePath": "commonGameAssets\\peopleArchery\\bullet\\bulletCopy\\xiandaji_2.png"
+  },
+  "6882606f-9515-41a2-912d-a21a86af8d49": {
+    "asset": 1780137816000,
+    "meta": 1787973477187,
+    "relativePath": "commonGameAssets\\peopleArchery\\bullet\\bulletCopy\\xianzidan_1.png"
+  },
+  "41f75c67-8ec7-45cc-af67-39c25eb3b015": {
+    "asset": 1780137816000,
+    "meta": 1787973477190,
+    "relativePath": "commonGameAssets\\peopleArchery\\bullet\\bulletCopy\\xianzidan_2.png"
+  },
+  "dbf1fabc-8796-419b-b4a5-69db3a34fd95": {
+    "asset": 1780137816000,
+    "meta": 1787973477191,
+    "relativePath": "commonGameAssets\\peopleArchery\\bullet\\bulletCopy\\xiandaji_1.png"
+  },
+  "532d719d-e97f-4ae6-a342-05f7a59d8380": {
+    "asset": 1780137816000,
+    "meta": 1787973477211,
+    "relativePath": "commonGameAssets\\peopleArchery\\bullet\\bulletCopy\\xianzidan_3.png"
+  },
+  "123c2108-5547-4850-bcc1-4b6d241e2bc3": {
+    "asset": 1780137816000,
+    "meta": 1787973477217,
+    "relativePath": "commonGameAssets\\peopleArchery\\bullet\\bulletEffect\\xiandaji_1.png"
+  },
+  "53f0d920-44f1-44b8-914a-8f5cdc46daf3": {
+    "asset": 1780137816000,
+    "meta": 1787973477219,
+    "relativePath": "commonGameAssets\\peopleArchery\\bullet\\bulletEffect\\modaji-1.png"
+  },
+  "6711654f-1801-4e8c-b5fc-ebccab6dcb96": {
+    "asset": 1780137816000,
+    "meta": 1787973477223,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\addHp\\wukongjiaxue_1.png"
+  },
+  "e4a862a7-0ee0-4938-893e-19b5e9ace238": {
+    "asset": 1780137816000,
+    "meta": 1787973477228,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\addHp\\wukongjiaxue_2.png"
+  },
+  "3072efa6-a52e-43fa-b368-af890b81b77e": {
+    "asset": 1780137816000,
+    "meta": 1787973477230,
+    "relativePath": "commonGameAssets\\peopleArchery\\bullet\\bulletEffect\\xiandaji_2.png"
+  },
+  "1df479b3-8968-42ae-8d9f-0c14759fd7bf": {
+    "asset": 1780137816000,
+    "meta": 1787973477233,
+    "relativePath": "commonGameAssets\\peopleArchery\\bullet\\bulletEffect\\modaji_2.png"
+  },
+  "4f07442c-56c5-4524-841c-60fa95a2a6b8": {
+    "asset": 1780137816000,
+    "meta": 1787973477236,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\addHp\\wukongjiaxue_3.png"
+  },
+  "f37d0fe2-d66c-4339-b5c6-cdc86b05a568": {
+    "asset": 1780137816000,
+    "meta": 1787973477239,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\men\\cxian_1.png"
+  },
+  "c6791642-d9e2-4fdd-a43d-72708557eb7a": {
+    "asset": 1780137816000,
+    "meta": 1787973477242,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\knife\\mojianqi_1.png"
+  },
+  "99ba3066-4c76-467d-ba26-380abd075d6c": {
+    "asset": 1780137816000,
+    "meta": 1787973477243,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\knife\\mojianqi_2.png"
+  },
+  "b4bb99dd-3d98-40a0-b13e-216ef42c1e80": {
+    "asset": 1780137816000,
+    "meta": 1787973477245,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\men\\cmo_1.png"
+  },
+  "622890ea-40f2-41ea-95c6-a9e483a02cbd": {
+    "asset": 1780137816000,
+    "meta": 1787973477290,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\men\\dimingpaizi.png"
+  },
+  "c874af19-7fde-4469-9714-10010b89bb9d": {
+    "asset": 1780137816000,
+    "meta": 1787973477293,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\men\\guaiwudiaoluo.png"
+  },
+  "21fb07be-b69f-4b7c-a8d2-fb131809eca3": {
+    "asset": 1780137816000,
+    "meta": 1787973477296,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\men\\jiemen_1.png"
+  },
+  "4d8b0e92-e9da-4cc2-a63f-dbd894cd28fc": {
+    "asset": 1780137816000,
+    "meta": 1787973477299,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\men\\jiemen_3.png"
+  },
+  "55d27017-16ec-4e09-be47-08c9c2435d5a": {
+    "asset": 1780137816000,
+    "meta": 1787973477303,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\men\\menjiantou_1.png"
+  },
+  "ff58800b-9eb2-4aa1-ae83-b31b533e4f7e": {
+    "asset": 1780137816000,
+    "meta": 1787973477321,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\role\\enemy"
+  },
+  "50a148fe-547a-4877-9961-59ba019993cd": {
+    "asset": 1780137816000,
+    "meta": 1787973477322,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\role\\role"
+  },
+  "11fd4e96-e33c-4fb0-987d-8a43fa71dc36": {
+    "asset": 1780137816000,
+    "meta": 1787973477306,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\men\\jiemen_2.png"
+  },
+  "70b8ee5b-960f-43d2-98e3-3639d435f103": {
+    "asset": 1780137816000,
+    "meta": 1787973477309,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\men\\jiemen_4.png"
+  },
+  "fb0ec15e-69cb-4427-86d5-c785c787be0d": {
+    "asset": 1780137816000,
+    "meta": 1787973477312,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\men\\men_3.png"
+  },
+  "0c1896ef-3665-4eca-9d60-a4fd31f7f1de": {
+    "asset": 1780137816000,
+    "meta": 1787973477315,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\men\\menjiantou_2.png"
+  },
+  "5a84e81c-8ecf-43bf-b7fd-daa1c1417cd9": {
+    "asset": 1780137816000,
+    "meta": 1787973477320,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\men\\menjiantou_3.png"
+  },
+  "86d4836f-8aec-4e8d-aa13-94e3730d246c": {
+    "asset": 1780137816000,
+    "meta": 1787973477337,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\men\\men_2.png"
+  },
+  "1a5741e2-1cda-48f2-9d5f-68c3c6639f2e": {
+    "asset": 1780137816000,
+    "meta": 1787973477340,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\men\\men_1.png"
+  },
+  "55aee629-fb7a-4fce-9953-76812add767a": {
+    "asset": 1780137816000,
+    "meta": 1787973477347,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\men\\momen_1.png"
+  },
+  "4a7d2975-ff9a-4f92-b065-9cd23f5df298": {
+    "asset": 1780137816000,
+    "meta": 1787973477352,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\men\\xianmen_1.png"
+  },
+  "897b1eab-92fe-46dc-ab29-8c761c517789": {
+    "asset": 1780137816000,
+    "meta": 1787973477360,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\men\\xianmen_2.png"
+  },
+  "c778745c-e7f9-4231-b238-b4faf08a25b0": {
+    "asset": 1780137816000,
+    "meta": 1787973477363,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\men\\momen_2.png"
+  },
+  "b45fb453-9617-4dc6-8958-5a25bbf8ea88": {
+    "asset": 1780137816000,
+    "meta": 1787973477365,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\ray\\leijie_1.png"
+  },
+  "d2c3dc7f-d000-4937-bd92-f535fca1deff": {
+    "asset": 1780137816000,
+    "meta": 1787973477368,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\ray\\leijie_2.png"
+  },
+  "613c686d-b74d-48ae-ab43-0c10c38ad443": {
+    "asset": 1780137816000,
+    "meta": 1787973477372,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\ray\\leijie_3.png"
+  },
+  "3e76e8dc-f1f3-4e7f-8b2f-5c9cd27d8b29": {
+    "asset": 1780137816000,
+    "meta": 1787973477386,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\ray\\leijie_5.png"
+  },
+  "920ca80a-0fd7-4a0d-a8ea-7e8919de904c": {
+    "asset": 1780137816000,
+    "meta": 1787973477388,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\ray\\leijie_4.png"
+  },
+  "7ac1dda3-affd-4067-87b5-5d6c40c98026": {
+    "asset": 1780137816000,
+    "meta": 1787973477390,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\title\\chenghao_1.png"
+  },
+  "32b2d384-2701-4f15-86bd-5ccf0d5c1733": {
+    "asset": 1780137816000,
+    "meta": 1787973477406,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\title\\chenghao_3.png"
+  },
+  "968bf35d-a5df-4fb9-bdcf-033d5caec6dc": {
+    "asset": 1780137816000,
+    "meta": 1787973477408,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\title\\chenghao_2.png"
+  },
+  "364c97e6-9c76-4f23-bc99-b8136a6da22d": {
+    "asset": 1780137816000,
+    "meta": 1787973477412,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\yun\\moyun_1.png"
+  },
+  "093dc469-40ec-40c8-9381-495cc569bb70": {
+    "asset": 1780137816000,
+    "meta": 1787973477414,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\yun\\moyun_2.png"
+  },
+  "7581ff29-f1b2-4cb3-910a-aac8cb09d9c9": {
+    "asset": 1780137816000,
+    "meta": 1787973477433,
+    "relativePath": "gameBundle\\config\\csv\\cardComposition\\cardCompositionLevel.csv"
+  },
+  "a4457cbb-3f8f-4693-a0f2-27cb6198f2f2": {
+    "asset": 1780137816000,
+    "meta": 1787973477434,
+    "relativePath": "gameBundle\\config\\csv\\goldMiner\\goldMinerChats.csv"
+  },
+  "cd82bae8-2850-4af0-b15c-e79c479dadc3": {
+    "asset": 1780137816000,
+    "meta": 1787973477418,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\yun\\moyun_3.png"
+  },
+  "4e8abed0-fbdb-4a15-b8f7-e69a9d436f3e": {
+    "asset": 1780137816000,
+    "meta": 1787973477436,
+    "relativePath": "gameBundle\\config\\csv\\bunchbunchbunch\\bunchbunchbunchLevel.csv"
+  },
+  "34d245c3-e4de-422d-8a18-70f7aafcea66": {
+    "asset": 1780137816000,
+    "meta": 1787973477439,
+    "relativePath": "gameBundle\\config\\csv\\goldMiner\\goldMinerGoods.csv"
+  },
+  "d6f62906-4921-47c4-b3d1-5ac939fb9a05": {
+    "asset": 1780137816000,
+    "meta": 1787973477421,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\yun\\w_1.png"
+  },
+  "5793efe0-95ea-4b1d-a1be-c1aaccd57cf6": {
+    "asset": 1780137816000,
+    "meta": 1787973477441,
+    "relativePath": "gameBundle\\config\\csv\\goldMiner\\goldMinerHookLevel.csv"
+  },
+  "32013f27-19fd-4642-b683-01d1802e3db5": {
+    "asset": 1780137816000,
+    "meta": 1787973477444,
+    "relativePath": "gameBundle\\config\\csv\\goldMiner\\goldMinerLevel.csv"
+  },
+  "433c5fe2-ef1d-4eff-bde5-60735f529aca": {
+    "asset": 1780137816000,
+    "meta": 1787973477423,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\yun\\w_3.png"
+  },
+  "344029ca-9330-4436-baca-bcccdc5ef186": {
+    "asset": 1780137816000,
+    "meta": 1787973477446,
+    "relativePath": "gameBundle\\config\\csv\\goldMiner\\goldMinerProp.csv"
+  },
+  "fe5a6322-5f42-4415-b149-2571472cfbaa": {
+    "asset": 1780137816000,
+    "meta": 1787973477426,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\yun\\w_4.png"
+  },
+  "97014a9d-22b0-4e50-87d7-8612fa6167f7": {
+    "asset": 1780137816000,
+    "meta": 1787973477450,
+    "relativePath": "gameBundle\\config\\csv\\peopleArchery\\peopleArcheryBox.csv"
+  },
+  "1474212b-6210-43b6-8d87-03e397136cdd": {
+    "asset": 1780137816000,
+    "meta": 1787973477428,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\yun\\w_2.png"
+  },
+  "2c6d05a4-46c0-47a4-99dd-0ffd4ff8a0b8": {
+    "asset": 1780137816000,
+    "meta": 1787973477452,
+    "relativePath": "gameBundle\\config\\csv\\peopleArchery\\peopleArcheryInfinityEnemyHp.csv"
+  },
+  "53d476aa-6f99-4f08-b153-a3d7ea1327a4": {
+    "asset": 1780137816000,
+    "meta": 1787973477459,
+    "relativePath": "gameBundle\\config\\csv\\peopleArchery\\peopleArcheryMagicWeapon.csv"
+  },
+  "a649db41-8886-4f2f-98ae-dbe231e6f4a5": {
+    "asset": 1780137816000,
+    "meta": 1787973477460,
+    "relativePath": "gameBundle\\config\\csv\\peopleArchery\\role"
+  },
+  "adfc4619-63a4-46af-9e39-d4843740e93a": {
+    "asset": 1780137816000,
+    "meta": 1787973477461,
+    "relativePath": "gameBundle\\config\\csv\\peopleArchery\\peopleArcheryOption.csv"
+  },
+  "889f9909-8585-4988-a58b-94dd4907cfc4": {
+    "asset": 1780137816000,
+    "meta": 1787973477462,
+    "relativePath": "gameBundle\\config\\csv\\peopleArchery\\talent"
+  },
+  "1e90a560-1a14-43e5-9b0e-662c4f86f0d3": {
+    "asset": 1780137816000,
+    "meta": 1787973477449,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\yun\\xianyun_1.png"
+  },
+  "df1469c9-a11a-4109-9027-fc3268b8c491": {
+    "asset": 1780137816000,
+    "meta": 1787973477464,
+    "relativePath": "gameBundle\\config\\csv\\peopleArchery\\peopleArcheryOptionDoor.csv"
+  },
+  "eee3d6f4-68bd-481f-bc8c-12f1ae51d33b": {
+    "asset": 1780137816000,
+    "meta": 1787973477464,
+    "relativePath": "GameFrameBundle\\Img\\Game\\common\\peopleArcheryRole"
+  },
+  "5c126539-1251-4cee-b014-4b2cad0c7d66": {
+    "asset": 1780137816000,
+    "meta": 1787973477467,
+    "relativePath": "gameBundle\\config\\csv\\peopleArchery\\peopleArcheryRole.csv"
+  },
+  "00bb6b6e-d538-41ba-9291-156920b33f1f": {
+    "asset": 1780137816000,
+    "meta": 1787973477470,
+    "relativePath": "gameBundle\\config\\csv\\peopleArchery\\peopleArcheryTalent.csv"
+  },
+  "96f8434c-20af-4ef5-b7f1-5751fb516a4d": {
+    "asset": 1780137816000,
+    "meta": 1787973477454,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\yun\\xianyun_3.png"
+  },
+  "383c9934-62c0-4042-955e-4f1adbc2b394": {
+    "asset": 1780137816000,
+    "meta": 1787973477471,
+    "relativePath": "gameBundle\\config\\csv\\peopleArchery\\peopleArcherySurviveCatastrophe.csv"
+  },
+  "cf2b1727-4d19-4222-981c-e2f6ff7eb715": {
+    "asset": 1780137816000,
+    "meta": 1787973477473,
+    "relativePath": "gameBundle\\config\\csv\\peopleArchery\\peopleArcheryTimeLineFile0.csv"
+  },
+  "b5481712-321c-404e-9bb4-bf1a66eb990e": {
+    "asset": 1780137816000,
+    "meta": 1787973477456,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\yun\\xianyun_2.png"
+  },
+  "81fdc512-6d4a-4db6-b551-f21ad99117d2": {
+    "asset": 1780137816000,
+    "meta": 1787973477475,
+    "relativePath": "gameBundle\\config\\csv\\peopleArchery\\peopleArcheryTimeLine.csv"
+  },
+  "749f5fda-ca00-43c1-8533-5912f5c51a6f": {
+    "asset": 1780137816000,
+    "meta": 1787973477478,
+    "relativePath": "gameBundle\\config\\csv\\peopleArchery\\peopleArcheryTimeLineFile1.csv"
+  },
+  "a9b4b5bb-f80b-4055-a5fb-edd83d91bf79": {
+    "asset": 1780137816000,
+    "meta": 1787973477479,
+    "relativePath": "gameBundle\\config\\csv\\peopleArchery\\peopleArcheryTimeLineFile4.csv"
+  },
+  "a19a509e-29b6-4597-bf18-11857b64610d": {
+    "asset": 1780137816000,
+    "meta": 1787973477481,
+    "relativePath": "gameBundle\\config\\csv\\peopleArchery\\peopleArcheryTimeLineFile3.csv"
+  },
+  "6ba73ce6-4b62-4805-acf7-7d5fb40c56ec": {
+    "asset": 1780137816000,
+    "meta": 1787973477482,
+    "relativePath": "gameBundle\\config\\csv\\peopleArchery\\peopleArcheryTimeLineFile2.csv"
+  },
+  "439715b7-8cfb-410d-9bb9-6baf7b8857c6": {
+    "asset": 1780137816000,
+    "meta": 1787973477511,
+    "relativePath": "GameFrameBundle\\Img\\Game\\common\\diban.png"
+  },
+  "34ffaf56-cf3e-4185-aa07-5b8ad9cb979d": {
+    "asset": 1780137816000,
+    "meta": 1787973477516,
+    "relativePath": "GameFrameBundle\\Img\\Page\\Common\\Close.png"
+  },
+  "522cce78-53a7-41b7-9be7-bda3e17f6817": {
+    "asset": 1780137816000,
+    "meta": 1787973477519,
+    "relativePath": "GameFrameBundle\\Img\\Page\\Common\\btn_Blue.png"
+  },
+  "c2094122-f4ff-4eb2-8fc3-3aedafd66c26": {
+    "asset": 1780137816000,
+    "meta": 1787973477522,
+    "relativePath": "GameFrameBundle\\Img\\Game\\common\\zuomian_zhidi.png"
+  },
+  "e20afdaf-d7d3-4c0c-ac7e-03cf94348cbe": {
+    "asset": 1780137816000,
+    "meta": 1787973477525,
+    "relativePath": "GameFrameBundle\\Img\\Page\\Common\\CommonBG.png"
+  },
+  "a08c1828-3172-4e28-9388-83d9308ad834": {
+    "asset": 1780137816000,
+    "meta": 1787973477528,
+    "relativePath": "GameFrameBundle\\Img\\Page\\Common\\shan_2.png"
+  },
+  "8a6091e6-63c5-4eb8-903a-2f30503540f1": {
+    "asset": 1780137816000,
+    "meta": 1787973477529,
+    "relativePath": "GameFrameBundle\\Img\\Page\\Common\\diban.png"
+  },
+  "1ec80b5b-99c0-4982-992a-fd2f2277c72d": {
+    "asset": 1780137816000,
+    "meta": 1787973477532,
+    "relativePath": "GameFrameBundle\\Img\\Page\\Common\\shan_1.png"
+  },
+  "29ee84d8-6aef-49d7-a1a2-c39c53d05542": {
+    "asset": 1780137816000,
+    "meta": 1787973477533,
+    "relativePath": "GameFrameBundle\\Img\\Page\\Common\\SNui-18.png"
+  },
+  "dc7a5495-1b37-4a00-b6e1-150d2c0813e8": {
+    "asset": 1780137816000,
+    "meta": 1787973477535,
+    "relativePath": "GameFrameBundle\\Img\\Page\\Common\\SNui-54.png"
+  },
+  "95dbfd32-10c7-4976-9e83-55b1c7e6281e": {
+    "asset": 1780137816000,
+    "meta": 1787973477537,
+    "relativePath": "GameFrameBundle\\Img\\Page\\Common\\SNui-31.png"
+  },
+  "cc1350bf-ad85-45ca-b0f6-13f7ef5b130f": {
+    "asset": 1780137816000,
+    "meta": 1787973477539,
+    "relativePath": "GameFrameBundle\\Img\\Page\\Common\\SNui-57.png"
+  },
+  "ebaa6d99-59d9-45b8-b496-f11cb8d780fd": {
+    "asset": 1780137816000,
+    "meta": 1787973477558,
+    "relativePath": "GameFrameBundle\\Img\\Page\\Common\\tl_2.png"
+  },
+  "b128942a-9d6b-4b18-9862-83b97da6bdb5": {
+    "asset": 1780137816000,
+    "meta": 1787973477561,
+    "relativePath": "GameFrameBundle\\Img\\Page\\Common\\Xz_Cw.png"
+  },
+  "9a77652b-cbf1-4a1d-9ac5-6d48628acd3f": {
+    "asset": 1780137816000,
+    "meta": 1787973477564,
+    "relativePath": "GameFrameBundle\\Img\\Page\\Common\\Xz_Right.png"
+  },
+  "247e29e4-e2ab-4d3a-978f-9dd84a9596a1": {
+    "asset": 1780137816000,
+    "meta": 1787973477568,
+    "relativePath": "GameFrameBundle\\Img\\Page\\Dialog\\dialogBG.png"
+  },
+  "6be9216c-e68a-4146-bf91-c27058e1eaf3": {
+    "asset": 1780137816000,
+    "meta": 1787973477570,
+    "relativePath": "GameFrameBundle\\Img\\Page\\Dialog\\huodetili_2.png"
+  },
+  "32d42a15-bf62-4236-930e-ffadaadf216f": {
+    "asset": 1780137816000,
+    "meta": 1787973477573,
+    "relativePath": "GameFrameBundle\\Img\\Page\\Dialog\\huodetili_3.png"
+  },
+  "a1910137-3c44-4850-ad24-2024e7dd293f": {
+    "asset": 1780137816000,
+    "meta": 1787973477574,
+    "relativePath": "GameFrameBundle\\Img\\Page\\Dialog\\huodetili_5.png"
+  },
+  "6cdd7e4e-a429-4e9d-b408-207f4ac86c06": {
+    "asset": 1780137816000,
+    "meta": 1787973477577,
+    "relativePath": "GameFrameBundle\\Img\\Page\\Dialog\\huodetili_1.png"
+  },
+  "17b5b21f-20c1-4703-a66f-7be4cabaddbb": {
+    "asset": 1780137816000,
+    "meta": 1787973477578,
+    "relativePath": "GameFrameBundle\\Img\\Page\\Dialog\\huodetili_4.png"
+  },
+  "3f4dbe88-ef81-4837-87fd-76b6371f3547": {
+    "asset": 1780137816000,
+    "meta": 1787973477580,
+    "relativePath": "GameFrameBundle\\Img\\Page\\Dialog\\unlock.png"
+  },
+  "40372a25-cee9-49dc-83b5-67ec4f6cc7e9": {
+    "asset": 1780137816000,
+    "meta": 1787973477583,
+    "relativePath": "GameFrameBundle\\Img\\Page\\Dialog\\huodetili_6.png"
+  },
+  "6c55d5db-7dce-48da-95fe-cd9098a70805": {
+    "asset": 1780137816000,
+    "meta": 1787973477584,
+    "relativePath": "GameFrameBundle\\Img\\Page\\Dialog\\video.png"
+  },
+  "ade22113-9211-4dfd-b1e7-008ed6d25e1d": {
+    "asset": 1780137816000,
+    "meta": 1787973477602,
+    "relativePath": "GameFrameBundle\\Img\\Page\\Dialog\\xuanguan_1.png"
+  },
+  "9c4631a9-4ef6-48ba-963d-41bbf5f9fcc2": {
+    "asset": 1780137816000,
+    "meta": 1787973477606,
+    "relativePath": "GameFrameBundle\\Img\\Page\\hall\\weijiesuo_1.png"
+  },
+  "db1f3c03-07fc-4fc5-8165-33dc17c1da71": {
+    "asset": 1780137816000,
+    "meta": 1787973477610,
+    "relativePath": "GameFrameBundle\\Img\\Page\\hall\\yun_xg.png"
+  },
+  "12175630-3af0-4bf8-ac23-03dd8e4d06d3": {
+    "asset": 1780137816000,
+    "meta": 1787973477616,
+    "relativePath": "GameFrameBundle\\Img\\Page\\hall\\zhujiemianui__2.png"
+  },
+  "7cd7ffee-c367-4c28-9c20-c5a564ce5017": {
+    "asset": 1780137816000,
+    "meta": 1787973477618,
+    "relativePath": "GameFrameBundle\\Img\\Page\\hall\\zhujiemianui__3.png"
+  },
+  "73779672-598f-4aec-a3b3-5a1d25615bb2": {
+    "asset": 1780137816000,
+    "meta": 1787973477622,
+    "relativePath": "GameFrameBundle\\Img\\Page\\hall\\zhujiemianui__4.png"
+  },
+  "e2d68b6f-6db8-47a4-b050-b814ecff02c0": {
+    "asset": 1780137816000,
+    "meta": 1787973477631,
+    "relativePath": "GameFrameBundle\\Img\\Page\\hall\\zhujiemianui__8.png"
+  },
+  "1dd3825e-cf16-4d1d-9b65-090028890dd8": {
+    "asset": 1780137816000,
+    "meta": 1787973477633,
+    "relativePath": "GameFrameBundle\\Img\\Page\\hall\\zhujiemianui__7.png"
+  },
+  "0c0f3740-2401-4a3c-918a-d4555130bdbe": {
+    "asset": 1780137816000,
+    "meta": 1787973477636,
+    "relativePath": "GameFrameBundle\\Img\\Page\\hall\\zhujiemianui__6.png"
+  },
+  "58474d34-ffef-41b9-b495-a00a1d774558": {
+    "asset": 1780137816000,
+    "meta": 1787973477637,
+    "relativePath": "GameFrameBundle\\Img\\Page\\hall\\zhujiemianui__1.png"
+  },
+  "2664efba-a5ee-4ea1-8301-14574cff77ad": {
+    "asset": 1780137816000,
+    "meta": 1787973477639,
+    "relativePath": "GameFrameBundle\\Img\\Page\\hall\\zhujiemianui__5.png"
+  },
+  "ce2df2e4-ccee-4baf-9101-a093149dd64a": {
+    "asset": 1780137816000,
+    "meta": 1787973477666,
+    "relativePath": "GameFrameBundle\\Img\\Page\\hall\\zhujiemianui__9.png"
+  },
+  "f584094e-b8ec-46f8-98ee-f9957013208b": {
+    "asset": 1780137816000,
+    "meta": 1787973477670,
+    "relativePath": "GameFrameBundle\\Img\\Page\\hall\\zhujiemianbeijing.jpg"
+  },
+  "e4f77eeb-af3f-4154-a70f-5640f42d9d7e": {
+    "asset": 1780137816000,
+    "meta": 1787973477672,
+    "relativePath": "GameFrameBundle\\Img\\Page\\InGame\\tishi8.png"
+  },
+  "8baaf4c8-3ce9-40ba-9d5f-2e3fdf2f63ab": {
+    "asset": 1780137816000,
+    "meta": 1787973477676,
+    "relativePath": "GameFrameBundle\\Img\\Page\\InGame\\tishi.png"
+  },
+  "96cf3ed2-e9b8-475d-bdda-f084c4a29fa8": {
+    "asset": 1780137816000,
+    "meta": 1787973477680,
+    "relativePath": "GameFrameBundle\\Img\\Page\\InGame\\tishi_10.png"
+  },
+  "d2f0b5e5-5eec-41bf-8882-3bbfb91801d7": {
+    "asset": 1780137816000,
+    "meta": 1787973477684,
+    "relativePath": "GameFrameBundle\\Img\\Page\\InGame\\tishi_3.png"
+  },
+  "75676445-68ca-4057-9866-6a7534eb3546": {
+    "asset": 1780137816000,
+    "meta": 1787973477685,
+    "relativePath": "GameFrameBundle\\Img\\Page\\InGame\\tishi_6.png"
+  },
+  "9aa525f6-fbac-4d47-8b77-aa44eb930383": {
+    "asset": 1780137816000,
+    "meta": 1787973477688,
+    "relativePath": "GameFrameBundle\\Img\\Page\\InGame\\tishi_7.png"
+  },
+  "dc32cf9a-dee3-41bf-82ac-bb10ffafa467": {
+    "asset": 1780137816000,
+    "meta": 1787973477689,
+    "relativePath": "GameFrameBundle\\Img\\Page\\InGame\\tishi_5.png"
+  },
+  "77ee434b-e7f1-4c61-b659-83f878863420": {
+    "asset": 1780137816000,
+    "meta": 1787973477691,
+    "relativePath": "GameFrameBundle\\Img\\Page\\InGame\\tishi_9.png"
+  },
+  "ce293509-adab-4501-b4af-5944da518663": {
+    "asset": 1780137816000,
+    "meta": 1787973477693,
+    "relativePath": "GameFrameBundle\\Img\\Page\\InGame\\tishi_8.png"
+  },
+  "b74d48a5-9cc3-458c-a863-d24f994d5a83": {
+    "asset": 1780137816000,
+    "meta": 1787973477697,
+    "relativePath": "GameFrameBundle\\Img\\Page\\InGamePage\\back.png"
+  },
+  "42e1c8aa-b98c-44c7-8e1c-0ddf91344eb4": {
+    "asset": 1780137816000,
+    "meta": 1787973477715,
+    "relativePath": "GameFrameBundle\\Img\\Page\\InGamePage\\biaoti.png"
+  },
+  "397a918d-a00c-43ad-806b-77f1953faaec": {
+    "asset": 1780137816000,
+    "meta": 1787973477718,
+    "relativePath": "GameFrameBundle\\Img\\Page\\InGamePage\\fenxiang.png"
+  },
+  "743284b2-e397-4375-8329-5194bd49fe54": {
+    "asset": 1780137816000,
+    "meta": 1787973477721,
+    "relativePath": "GameFrameBundle\\Img\\Page\\InGamePage\\chongwan.png"
+  },
+  "b388b801-4929-4563-9f1c-dece312e8b05": {
+    "asset": 1780137816000,
+    "meta": 1787973477734,
+    "relativePath": "GameFrameBundle\\Img\\Page\\LevelMenu\\showImg"
+  },
+  "ea11cbbd-be38-46cc-8808-8ea441353b46": {
+    "asset": 1780137816000,
+    "meta": 1787973477724,
+    "relativePath": "GameFrameBundle\\Img\\Page\\InGamePage\\guoguan.png"
+  },
+  "eb8863ad-a894-48f1-a38f-86b1bad17693": {
+    "asset": 1780137816000,
+    "meta": 1787973477727,
+    "relativePath": "GameFrameBundle\\Img\\Page\\InGamePage\\fanhui.png"
+  },
+  "cac338b4-67e1-411e-885f-e7a2266bea99": {
+    "asset": 1780137816000,
+    "meta": 1787973477729,
+    "relativePath": "GameFrameBundle\\Img\\Page\\InGamePage\\Level.png"
+  },
+  "a16d2a2b-dc0f-4653-942e-a3c6a0331d5b": {
+    "asset": 1780137816000,
+    "meta": 1787973477732,
+    "relativePath": "GameFrameBundle\\Img\\Page\\InGamePage\\shengpinyin.png"
+  },
+  "3044fae3-29be-41a4-a2c3-c0c101a3f489": {
+    "asset": 1780137816000,
+    "meta": 1787973477733,
+    "relativePath": "GameFrameBundle\\Img\\Page\\InGamePage\\SNui-24.png"
+  },
+  "000f1506-822f-4536-8a62-162798802ae3": {
+    "asset": 1780137816000,
+    "meta": 1787973477736,
+    "relativePath": "GameFrameBundle\\Img\\Page\\InGamePage\\tishi.png"
+  },
+  "9371539d-e510-4b8d-8eae-17df4a91e1a2": {
+    "asset": 1780137816000,
+    "meta": 1787973477738,
+    "relativePath": "GameFrameBundle\\Img\\Page\\InGamePage\\shengwenzi.png"
+  },
+  "597d129c-dc61-4f13-8145-26d134e85999": {
+    "asset": 1780137816000,
+    "meta": 1787973477740,
+    "relativePath": "GameFrameBundle\\Img\\Page\\InGamePage\\ninespace.png"
+  },
+  "836fe4d0-3b47-4d69-afdb-88d5835194f7": {
+    "asset": 1780137816000,
+    "meta": 1787973477767,
+    "relativePath": "GameFrameBundle\\Img\\Page\\LevelMenu\\gongjijiacheng.png"
+  },
+  "e0fb7515-06e2-4c75-b0cf-c45b2583b0e0": {
+    "asset": 1780137816000,
+    "meta": 1787973477770,
+    "relativePath": "GameFrameBundle\\Img\\Page\\LevelMenu\\gongjijiacheng2.png"
+  },
+  "e98ae1fd-8e8a-4686-8b44-f4262c7cd1d9": {
+    "asset": 1780137816000,
+    "meta": 1787973477773,
+    "relativePath": "GameFrameBundle\\Img\\Page\\LevelMenu\\jiaobiao.png"
+  },
+  "3c85acbd-cdb4-4426-b7bc-941ec3fc6d62": {
+    "asset": 1780137816000,
+    "meta": 1787973477779,
+    "relativePath": "GameFrameBundle\\Img\\Page\\LevelMenu\\kuanggongxuangguan_4.png"
+  },
+  "61592e80-c75e-437e-8ff1-d5c5988722b0": {
+    "asset": 1780137816000,
+    "meta": 1787973477782,
+    "relativePath": "GameFrameBundle\\Img\\Page\\LevelMenu\\LevelBackground2_GuanQiaBeiJing2.png"
+  },
+  "f54a9071-736c-4e23-bf8c-82c17e4c514e": {
+    "asset": 1780137816000,
+    "meta": 1787973477785,
+    "relativePath": "GameFrameBundle\\Img\\Page\\InGamePage\\bg.png"
+  },
+  "e51589a6-60e6-4e78-adce-7f58d37cc71a": {
+    "asset": 1780137816000,
+    "meta": 1787973477788,
+    "relativePath": "GameFrameBundle\\Img\\Page\\LevelMenu\\LockShadow_WeiJieSuo.png"
+  },
+  "8881adcf-dcc3-469c-af15-f6c1ed6b8cd6": {
+    "asset": 1780137816000,
+    "meta": 1787973477790,
+    "relativePath": "GameFrameBundle\\Img\\Page\\LevelMenu\\xuanguan_1.png"
+  },
+  "d88af898-5200-4412-8b3e-dddf22fff431": {
+    "asset": 1780137816000,
+    "meta": 1787973477792,
+    "relativePath": "GameFrameBundle\\Img\\Page\\LevelMenu\\sp.png"
+  },
+  "cd678a64-4209-4434-a6ec-60b612f857a4": {
+    "asset": 1780137816000,
+    "meta": 1787973477795,
+    "relativePath": "GameFrameBundle\\Img\\Page\\LevelMenu\\LevelBackground_GuanQiaBeiJing.png"
+  },
+  "be38d6d9-739d-4b9f-a4da-9ac8df5b5f63": {
+    "asset": 1780137816000,
+    "meta": 1787973477797,
+    "relativePath": "GameFrameBundle\\Img\\Page\\LevelMenu\\xuanguan_2.png"
+  },
+  "5743a28f-d200-45d7-9cb1-502ed837461b": {
+    "asset": 1780137816000,
+    "meta": 1787973477798,
+    "relativePath": "GameFrameBundle\\Img\\Page\\LevelMenu\\Title_BiaoTi.png"
+  },
+  "280c956a-3241-48f1-be4f-7e80265f0437": {
+    "asset": 1780137816000,
+    "meta": 1787973477829,
+    "relativePath": "GameFrameBundle\\Img\\Page\\LevelSkinMenu\\levelMenubtnBg.png"
+  },
+  "b145b2c4-26df-4515-bbed-641f86fe50ab": {
+    "asset": 1780137816000,
+    "meta": 1787973477833,
+    "relativePath": "GameFrameBundle\\Img\\Page\\loading\\1.png"
+  },
+  "1a0ca513-099c-4ce8-9cda-82fdcffe96fd": {
+    "asset": 1780137816000,
+    "meta": 1787973477836,
+    "relativePath": "GameFrameBundle\\Img\\Page\\LevelSkinMenu\\levelMenuBg.png"
+  },
+  "2e76d2ed-4ce9-442d-9c96-bffb7686a602": {
+    "asset": 1780137816000,
+    "meta": 1787973477839,
+    "relativePath": "GameFrameBundle\\Img\\Page\\LevelSkinMenu\\levelMenuMb.png"
+  },
+  "f5fb2169-3634-481b-9b7a-58e1ccb657f0": {
+    "asset": 1780137816000,
+    "meta": 1787973477842,
+    "relativePath": "GameFrameBundle\\Img\\Page\\loading\\2.png"
+  },
+  "6cfc2231-7fd2-4abd-8374-38be7fb5628c": {
+    "asset": 1780137816000,
+    "meta": 1787973477844,
+    "relativePath": "GameFrameBundle\\Img\\Page\\LevelSkinMenu\\bhmb_1_1.png"
+  },
+  "c6a05632-76a5-4413-afe9-c66b7f51d40f": {
+    "asset": 1780137816000,
+    "meta": 1787973477848,
+    "relativePath": "GameFrameBundle\\Img\\Page\\loading\\3.png"
+  },
+  "b458d4e8-629a-4982-80d7-ab7728835b28": {
+    "asset": 1780137816000,
+    "meta": 1787973477852,
+    "relativePath": "GameFrameBundle\\Img\\Page\\loading\\4.png"
+  },
+  "2a89153b-f52e-43f6-9718-01c67a5714e1": {
+    "asset": 1780137816000,
+    "meta": 1787973477853,
+    "relativePath": "GameFrameBundle\\Img\\Page\\loading\\jia.png"
+  },
+  "da91368f-e8c1-454e-8e32-b6bbea010264": {
+    "asset": 1780137816000,
+    "meta": 1787973477856,
+    "relativePath": "GameFrameBundle\\Img\\Page\\loading\\sp.png"
+  },
+  "5cff2248-73c4-41ba-b07b-37c46f2662f5": {
+    "asset": 1780137816000,
+    "meta": 1787973477857,
+    "relativePath": "GameFrameBundle\\Img\\Page\\loading\\zai.png"
+  },
+  "893b3ac9-24ec-4409-8a9e-c5136be267c8": {
+    "asset": 1780137816000,
+    "meta": 1787973477859,
+    "relativePath": "GameFrameBundle\\Img\\Page\\loading\\zhong.png"
+  },
+  "533536ae-782e-425c-8bde-016be7ef6118": {
+    "asset": 1780137816000,
+    "meta": 1787973477880,
+    "relativePath": "GameFrameBundle\\Img\\Page\\ModeMenu\\gdgk_3.png"
+  },
+  "e15409b0-6b5e-4244-ac3b-7c61bb8cdc20": {
+    "asset": 1780137816000,
+    "meta": 1787973477883,
+    "relativePath": "GameFrameBundle\\Img\\Page\\LosePage\\shibai_1_1.png"
+  },
+  "4f17f6a1-7387-43d3-99fb-26e9513cbfb4": {
+    "asset": 1780137816000,
+    "meta": 1787973477887,
+    "relativePath": "GameFrameBundle\\Img\\Page\\LosePage\\shengli_1_2.png"
+  },
+  "64b1ea1a-de0d-4ff3-b59d-ab0d019f81a8": {
+    "asset": 1780137816000,
+    "meta": 1787973477889,
+    "relativePath": "GameFrameBundle\\Img\\Page\\ModeMenu\\gdgk_1.png"
+  },
+  "8a4a1b5a-583e-486f-8b6c-b12764a71493": {
+    "asset": 1780137816000,
+    "meta": 1787973477895,
+    "relativePath": "GameFrameBundle\\Img\\Page\\ModeMenu\\kuanggongxuangguan_1.png"
+  },
+  "d72f0b69-22e1-4bf7-be7e-8a3541200b5e": {
+    "asset": 1780137816000,
+    "meta": 1787973477898,
+    "relativePath": "GameFrameBundle\\Img\\Page\\LosePage\\shengli_1_1.png"
+  },
+  "ed31d9eb-84c0-42a3-bc70-4124939c10b8": {
+    "asset": 1780137816000,
+    "meta": 1787973477901,
+    "relativePath": "GameFrameBundle\\Img\\Page\\ModeMenu\\gdgk_8.png"
+  },
+  "3238e42d-35f7-47bd-85a2-6a45513996f4": {
+    "asset": 1780137816000,
+    "meta": 1787973477903,
+    "relativePath": "GameFrameBundle\\Img\\Page\\ModeMenu\\mode1.png"
+  },
+  "ece97c48-baee-4874-8ae2-fca997128874": {
+    "asset": 1780137816000,
+    "meta": 1787973477904,
+    "relativePath": "GameFrameBundle\\Img\\Page\\ModeMenu\\MenuBackground.png"
+  },
+  "93a4f989-9b0a-458b-af5c-0f8f28d8215f": {
+    "asset": 1780137816000,
+    "meta": 1787973477906,
+    "relativePath": "GameFrameBundle\\Img\\Page\\ModeMenu\\mode2.png"
+  },
+  "6d3beca7-9ca0-4010-8426-5f3c8efcd33e": {
+    "asset": 1780137816000,
+    "meta": 1787973477908,
+    "relativePath": "GameFrameBundle\\Img\\Page\\ModeMenu\\moshi_wenzi.png"
+  },
+  "7aedae27-3a5e-4845-9fde-6f38185d06c2": {
+    "asset": 1780137816000,
+    "meta": 1787973477911,
+    "relativePath": "GameFrameBundle\\Img\\Page\\ModeMenu\\moshi_xiaowangfa.png"
+  },
+  "76e47ae6-82db-4f3c-b136-c4f95a931793": {
+    "asset": 1780137816000,
+    "meta": 1787973477945,
+    "relativePath": "GameFrameBundle\\Img\\Page\\peopleArcheryInGame\\anniu_gongjifanbei.png"
+  },
+  "3c1cc8ca-6164-4b21-93de-502348620efb": {
+    "asset": 1780137816000,
+    "meta": 1787973477948,
+    "relativePath": "GameFrameBundle\\Img\\Page\\peopleArcheryInGame\\anniu_fenxiang.png"
+  },
+  "3f0c5afc-07f0-437a-8520-bd31db1d9e8f": {
+    "asset": 1780137816000,
+    "meta": 1787973477952,
+    "relativePath": "GameFrameBundle\\Img\\Page\\peopleArcheryInGame\\dangqianjingdu.png"
+  },
+  "390d17da-d333-4a1d-9a5a-a678c88e8695": {
+    "asset": 1780137816000,
+    "meta": 1787973477955,
+    "relativePath": "GameFrameBundle\\Img\\Page\\peopleArcheryInGame\\annniu_shengmingfanbei.png"
+  },
+  "429762d0-47db-4420-8bfb-c6709de701e4": {
+    "asset": 1780137816000,
+    "meta": 1787973477957,
+    "relativePath": "GameFrameBundle\\Img\\Page\\peopleArcheryInGame\\fenxiang.png"
+  },
+  "a5e2557b-3336-48dc-ba7b-fc00d03fb1e0": {
+    "asset": 1780137816000,
+    "meta": 1787973477958,
+    "relativePath": "GameFrameBundle\\Img\\Page\\peopleArcheryInGame\\dikuag.png"
+  },
+  "05657004-50fa-41e9-8cfc-22efb0f75caf": {
+    "asset": 1780137816000,
+    "meta": 1787973477961,
+    "relativePath": "GameFrameBundle\\Img\\Page\\peopleArcheryInGame\\gongjiqianghua.png"
+  },
+  "e6dde994-670e-453f-bb66-e715e6fca199": {
+    "asset": 1780137816000,
+    "meta": 1787973478042,
+    "relativePath": "GameFrameBundle\\Img\\Page\\peopleArcheryInGame\\luxiang.png"
+  },
+  "b05f5aed-f619-4b40-a0ed-81e8fb0b1507": {
+    "asset": 1780137816000,
+    "meta": 1787973478048,
+    "relativePath": "GameFrameBundle\\Img\\Page\\selectRole\\bajie_gray.png"
+  },
+  "7885258e-1c6d-4867-855e-b3d46f8ef4e0": {
+    "asset": 1780137816000,
+    "meta": 1787973478055,
+    "relativePath": "GameFrameBundle\\Img\\Page\\selectRole\\bajie.png"
+  },
+  "5e0fb32a-a654-4825-845e-f9683fe8736d": {
+    "asset": 1780137816000,
+    "meta": 1787973478057,
+    "relativePath": "GameFrameBundle\\Img\\Page\\peopleArcheryInGame\\meiluxiang.png"
+  },
+  "b4342205-dfc4-41de-86a8-416fa65c5618": {
+    "asset": 1780137816000,
+    "meta": 1787973478064,
+    "relativePath": "GameFrameBundle\\Img\\Page\\selectRole\\tangsheng.png"
+  },
+  "60ee42fa-5318-4e34-8512-f527fd024a4c": {
+    "asset": 1780137816000,
+    "meta": 1787973478101,
+    "relativePath": "GameFrameBundle\\Img\\Page\\Start\\jiazai_1.png"
+  },
+  "83d99355-6804-4e99-ba39-26f26c62bc22": {
+    "asset": 1780137816000,
+    "meta": 1787973478107,
+    "relativePath": "GameFrameBundle\\Img\\Page\\selectRole\\wukong.png"
+  },
+  "c9036fd4-0fda-41a5-9529-b242f175f901": {
+    "asset": 1780137816000,
+    "meta": 1787973478112,
+    "relativePath": "GameFrameBundle\\Img\\Page\\Start\\jiazai_1_1.png"
+  },
+  "b6dba98e-7453-4c95-a6ab-983cc673436b": {
+    "asset": 1780137816000,
+    "meta": 1787973478116,
+    "relativePath": "GameFrameBundle\\Img\\Page\\selectRole\\tangsheng_gray.png"
+  },
+  "a68ae856-34fe-48f1-89c3-02c8f9f16461": {
+    "asset": 1780137816000,
+    "meta": 1787973478137,
+    "relativePath": "GameFrameBundle\\Img\\Page\\selectRole\\wukong_gray.png"
+  },
+  "44748ce2-8c1c-4488-8739-386a35245c75": {
+    "asset": 1780137816000,
+    "meta": 1787973478147,
+    "relativePath": "GameFrameBundle\\Img\\Page\\Start\\beijing_4.png"
+  },
+  "ebec4ecb-1c60-43b8-93ee-f02cd874e460": {
+    "asset": 1780137816000,
+    "meta": 1787973478153,
+    "relativePath": "GameFrameBundle\\Img\\Page\\Start\\jindutiao_3.png"
+  },
+  "7c14104c-29f1-4610-9b57-88570eae718b": {
+    "asset": 1780137816000,
+    "meta": 1787973478247,
+    "relativePath": "o1ModuleRes\\public\\image\\buttom\\MoShui.atlas"
+  },
+  "935bd686-32fe-4adb-b757-6e9febf360f3": {
+    "asset": 1780137816000,
+    "meta": 1787973478155,
+    "relativePath": "GameFrameBundle\\Img\\Page\\Start\\ksan.png"
+  },
+  "c78c7d38-e510-4453-8fdd-24bb6961d684": {
+    "asset": 1780137816000,
+    "meta": 1787973478169,
+    "relativePath": "GameFrameBundle\\Img\\Page\\Start\\logo.png"
+  },
+  "a9962f4f-4431-4ead-b116-c16bd2837b9e": {
+    "asset": 1780137816000,
+    "meta": 1787973478182,
+    "relativePath": "GameFrameBundle\\Img\\Page\\Start\\new.png"
+  },
+  "c7824315-fcad-4686-9e73-2a7059d71406": {
+    "asset": 1780137816000,
+    "meta": 1787973478189,
+    "relativePath": "GameFrameBundle\\Img\\Page\\Start\\newBtn.png"
+  },
+  "2d56fdd0-309b-47f8-95bf-e0c293e99e04": {
+    "asset": 1780137816000,
+    "meta": 1787973478218,
+    "relativePath": "GameFrameBundle\\Img\\Page\\Start\\wenzi.png"
+  },
+  "749dfb35-9704-4c3b-bc7d-e90ef77d27bc": {
+    "asset": 1780137816000,
+    "meta": 1787973478258,
+    "relativePath": "GameFrameBundle\\Img\\Page\\Start\\xuxian.png"
+  },
+  "b9d1612f-fb5a-47fc-b673-3e27bfcb4e7d": {
+    "asset": 1780137816000,
+    "meta": 1787973478261,
+    "relativePath": "o1ModuleRes\\public\\image\\buttom\\An_Yanse.png"
+  },
+  "5e587288-1d32-4b90-83c7-9a5aa712d645": {
+    "asset": 1780137816000,
+    "meta": 1787973478263,
+    "relativePath": "o1ModuleRes\\public\\image\\buttom\\An_BaiseBian.png"
+  },
+  "db7e9f74-cdfd-4c9a-a4a0-55a3ef8d7208": {
+    "asset": 1780137816000,
+    "meta": 1787973478266,
+    "relativePath": "o1ModuleRes\\preload\\frame\\versionNotice\\pic_BackGround.png"
+  },
+  "b5f89f7b-332e-43de-9ced-ae2ca2e38703": {
+    "asset": 1780137816000,
+    "meta": 1787973478270,
+    "relativePath": "o1ModuleRes\\public\\image\\buttom\\kuang_1.png"
+  },
+  "274b338f-5f89-4e6d-b0e6-e6a76717ac2b": {
+    "asset": 1780137816000,
+    "meta": 1787973478275,
+    "relativePath": "o1ModuleRes\\public\\image\\buttom\\message.png"
+  },
+  "5d4925e2-3e8e-4589-a835-dbff97410bf4": {
+    "asset": 1780137816000,
+    "meta": 1787973478283,
+    "relativePath": "o1ModuleRes\\public\\image\\dialog\\Ty_Tanchuchuang.png"
+  },
+  "82b554f1-544b-4461-b499-7ddead567306": {
+    "asset": 1780137816000,
+    "meta": 1787973478319,
+    "relativePath": "scripts\\engines\\managers\\gameContent\\gameMode_json.ts"
+  },
+  "9849b7e1-8021-4086-919c-e682693c020f": {
+    "asset": 1780137816000,
+    "meta": 1787973478326,
+    "relativePath": "scripts\\engines\\modules\\gameWebSocketContent\\messageConfig.ts"
+  },
+  "e5c58262-431c-47ed-8f8a-af653fcf8e88": {
+    "asset": 1780137816000,
+    "meta": 1787973478287,
+    "relativePath": "o1ModuleRes\\public\\image\\buttom\\MoShui.png"
+  },
+  "f019a81b-6d9b-477f-800c-d9d39e18457b": {
+    "asset": 1780137816000,
+    "meta": 1787973478291,
+    "relativePath": "o1ModuleRes\\public\\prefab\\ef_Confetti\\confetti_outlined_01.png"
+  },
+  "2f141d4b-db88-4d82-b6af-08580a4557fd": {
+    "asset": 1780137816000,
+    "meta": 1787973478335,
+    "relativePath": "scripts\\engines\\modules\\httpContent\\gameHttpContent.ts"
+  },
+  "e7417d9b-13bc-4d21-aaf8-db384fab7e84": {
+    "asset": 1780137816000,
+    "meta": 1787973478359,
+    "relativePath": "scripts\\engines\\modules\\uiModule\\o1DialogBox.ts"
+  },
+  "917515db-c281-42f1-abf3-6e1abbe7c70d": {
+    "asset": 1780137816000,
+    "meta": 1787973478296,
+    "relativePath": "o1ModuleRes\\public\\prefab\\ef_Confetti\\confetti_outlined_03.png"
+  },
+  "8a0acce5-dc1d-4c55-ad3d-5fd6515dd9ff": {
+    "asset": 1780137816000,
+    "meta": 1787973478370,
+    "relativePath": "scripts\\engines\\modules\\uiModule\\o1Loading.ts"
+  },
+  "fc68db6c-46e9-4542-90d7-59d56314029c": {
+    "asset": 1780137816000,
+    "meta": 1787973478298,
+    "relativePath": "o1ModuleRes\\public\\prefab\\ef_Confetti\\confetti_outlined_02.png"
+  },
+  "8bfc27a9-94fc-4032-b903-023fdd65b035": {
+    "asset": 1780137816000,
+    "meta": 1787973478386,
+    "relativePath": "scripts\\engines\\modules\\uiModule\\o1MessageBox.ts"
+  },
+  "5fe0f6b7-bbc2-4dcf-845a-150e985ec59e": {
+    "asset": 1780137816000,
+    "meta": 1787973478330,
+    "relativePath": "o1ModuleRes\\public\\prefab\\ef_Confetti\\confetti_outlined_04.png"
+  },
+  "51c4c212-f0f9-496a-8710-19ef11ca4604": {
+    "asset": 1780137816000,
+    "meta": 1787973478394,
+    "relativePath": "scripts\\engines\\services\\miniGameContent\\dataField.ts"
+  },
+  "5c7b9bd5-541e-4b3a-9a7c-1d1d33b13a93": {
+    "asset": 1780137816000,
+    "meta": 1787973478397,
+    "relativePath": "scripts\\engines\\services\\miniGameContent\\h5"
+  },
+  "b467447e-b98a-4d4d-bba1-c88819351bb7": {
+    "asset": 1780137816000,
+    "meta": 1787973478371,
+    "relativePath": "o1ModuleRes\\public\\prefab\\ef_Confetti\\confetti_outlined_06.png"
+  },
+  "60ce2a09-bdcd-4492-b9fb-57d19e176ca7": {
+    "asset": 1780137816000,
+    "meta": 1787973478399,
+    "relativePath": "scripts\\engines\\services\\miniGameContent\\ks"
+  },
+  "04e7a742-ce29-4ae9-b80e-9bcf7a3ca730": {
+    "asset": 1780137816000,
+    "meta": 1787973478389,
+    "relativePath": "o1ModuleRes\\public\\prefab\\ef_Confetti\\confetti_outlined_07.png"
+  },
+  "daa80f67-9dce-4a80-aaa1-30ae11309902": {
+    "asset": 1780137816000,
+    "meta": 1787973478413,
+    "relativePath": "scripts\\engines\\services\\miniGameContent\\miniApp.ts"
+  },
+  "610cb3f6-215e-48a4-b086-59cb7c7d7486": {
+    "asset": 1780137816000,
+    "meta": 1787973478424,
+    "relativePath": "scripts\\engines\\services\\miniGameContent\\miniParam.ts"
+  },
+  "f553adee-e00a-4d99-8b4f-26aa3264a67b": {
+    "asset": 1780137816000,
+    "meta": 1787973478396,
+    "relativePath": "o1ModuleRes\\public\\prefab\\ef_Confetti\\confetti_outlined_05.png"
+  },
+  "7610ea71-01da-4e61-9103-a2d620ec67b2": {
+    "asset": 1780137816000,
+    "meta": 1787973478425,
+    "relativePath": "scripts\\engines\\services\\miniGameContent\\native"
+  },
+  "b9186ec2-6403-400c-8465-fbe7cc759a68": {
+    "asset": 1780137816000,
+    "meta": 1787973478427,
+    "relativePath": "scripts\\engines\\services\\miniGameContent\\oppo"
+  },
+  "f34f15b1-17d9-4692-b499-fefbe26bf8b2": {
+    "asset": 1780137816000,
+    "meta": 1787973478428,
+    "relativePath": "scripts\\engines\\services\\miniGameContent\\tt"
+  },
+  "7d27ea96-c6be-41ef-a201-f5ce589b5982": {
+    "asset": 1780137816000,
+    "meta": 1787973478398,
+    "relativePath": "o1ModuleRes\\public\\prefab\\ef_Confetti\\confetti_outlined_08.png"
+  },
+  "8c6c985f-e195-4afe-9a69-e802ab8323b8": {
+    "asset": 1780137816000,
+    "meta": 1787973478429,
+    "relativePath": "scripts\\engines\\services\\miniGameContent\\vivo"
+  },
+  "8c65307a-d4ad-4bc6-ab42-c54577bd6ee7": {
+    "asset": 1780137816000,
+    "meta": 1787973478430,
+    "relativePath": "scripts\\engines\\services\\miniGameContent\\wx"
+  },
+  "38f566b4-108c-4416-96f8-3a670d3d123d": {
+    "asset": 1780137816000,
+    "meta": 1787973478433,
+    "relativePath": "scripts\\engines\\services\\userContent\\userInterface.ts"
+  },
+  "3dffa659-19f0-4132-a6ad-2d7c9e56b871": {
+    "asset": 1780137816000,
+    "meta": 1787973478401,
+    "relativePath": "o1ModuleRes\\public\\prefab\\ef_Confetti\\confetti_outlined_09.png"
+  },
+  "69c7501a-d5f2-4ed9-81fb-487159b356d1": {
+    "asset": 1780137816000,
+    "meta": 1787973478461,
+    "relativePath": "scripts\\levelBundles\\level_PeopleArchery\\base\\level_PeopleArcheryUnitBase.ts"
+  },
+  "d61270fe-fcd0-45d3-869b-8323f4dd5e3d": {
+    "asset": 1780137816000,
+    "meta": 1787973478463,
+    "relativePath": "o1ModuleRes\\public\\prefab\\GuideFinger\\GuideFinger.atlas"
+  },
+  "45378304-0819-4ac1-a5e9-14bea987f51f": {
+    "asset": 1780137816000,
+    "meta": 1787973478467,
+    "relativePath": "scripts\\levelBundles\\level_PeopleArchery\\const\\peopleArcheryConst.ts"
+  },
+  "abee8a8e-00e0-4cdb-9f3e-47e9001c02d4": {
+    "asset": 1780137816000,
+    "meta": 1787973478474,
+    "relativePath": "scripts\\levelBundles\\level_PeopleArchery\\other\\level_peopleArcheryMapMove.ts"
+  },
+  "b50746d0-b8ff-499a-8e0a-698f738f1487": {
+    "asset": 1780137816000,
+    "meta": 1787973478482,
+    "relativePath": "scripts\\levelBundles\\level_PeopleArchery\\page\\level_peopleArchery_exitPage.ts"
+  },
+  "9b6d969a-5874-47bb-af3e-3ef89dfdff24": {
+    "asset": 1780137816000,
+    "meta": 1787973478498,
+    "relativePath": "scripts\\levelBundles\\level_PeopleArchery\\page\\level_peopleArchery_openBoxPage.ts"
+  },
+  "00d62f33-4554-4471-b716-fa19952e676b": {
+    "asset": 1780137816000,
+    "meta": 1787973478504,
+    "relativePath": "scripts\\levelBundles\\level_PeopleArchery\\page\\level_peopleArchery_resetInfinityPage.ts"
+  },
+  "19d5b790-99c9-4d8a-a100-c628226002af": {
+    "asset": 1780137816000,
+    "meta": 1787973478524,
+    "relativePath": "scripts\\levelBundles\\level_PeopleArchery\\page\\level_peopleArchery_ResultPage.ts"
+  },
+  "8294dd94-f518-407e-8823-1dad16226f8e": {
+    "asset": 1780137816000,
+    "meta": 1787973478436,
+    "relativePath": "o1ModuleRes\\public\\prefab\\ef_Star\\An_Gzdy_Sg.png"
+  },
+  "15a863e6-505d-4e02-aae2-087ba7a5e33e": {
+    "asset": 1780137816000,
+    "meta": 1787973478531,
+    "relativePath": "scripts\\levelBundles\\level_PeopleArchery\\pageItem\\level_peopleArchery_boxDialogItem.ts"
+  },
+  "5d9bdf67-92ef-43a5-ab59-6e928e26895f": {
+    "asset": 1780137816000,
+    "meta": 1787973478543,
+    "relativePath": "scripts\\levelBundles\\level_PeopleArchery\\unit\\level_peopleArcheryBox.ts"
+  },
+  "2aa1ad34-192b-439e-b40e-600a32b1c654": {
+    "asset": 1780137816000,
+    "meta": 1787973478555,
+    "relativePath": "scripts\\levelBundles\\level_PeopleArchery\\unit\\level_peopleArcheryBullet.ts"
+  },
+  "026457f0-24ad-4b7f-a3fd-1da252a135b7": {
+    "asset": 1780137816000,
+    "meta": 1787973478583,
+    "relativePath": "scripts\\levelBundles\\level_PeopleArchery\\unit\\level_peopleArcheryEnemy.ts"
+  },
+  "3e46e25b-25bb-49ef-9a45-82395ad37bad": {
+    "asset": 1780137816000,
+    "meta": 1787973478592,
+    "relativePath": "scripts\\levelBundles\\level_PeopleArchery\\unit\\level_peopleArcheryMap.ts"
+  },
+  "1aaabd2c-8c92-4aa2-aa23-0450502997c6": {
+    "asset": 1780137816000,
+    "meta": 1787973478619,
+    "relativePath": "scripts\\levelBundles\\level_PeopleArchery\\unit\\level_peopleArcheryOption.ts"
+  },
+  "0ec47a13-e80b-4072-8f5d-fc4d2cb3b076": {
+    "asset": 1780137816000,
+    "meta": 1787973478666,
+    "relativePath": "scripts\\levelBundles\\level_PeopleArchery\\unit\\level_peopleArcheryPeople.ts"
+  },
+  "702b455e-12e2-4ca2-90d4-8b75135c5f85": {
+    "asset": 1780137816000,
+    "meta": 1787973478678,
+    "relativePath": "scripts\\modes\\normalMode\\baseScript\\Drag.ts"
+  },
+  "0f6c5b3c-4290-4b54-b25d-a225d57b1c19": {
+    "asset": 1780137816000,
+    "meta": 1787973478679,
+    "relativePath": "scripts\\modes\\normalMode\\levelAvoid\\base"
+  },
+  "d7eb872e-4d99-443b-a7c5-1bf4ab44e02c": {
+    "asset": 1780137816000,
+    "meta": 1787973478680,
+    "relativePath": "scripts\\modes\\normalMode\\levelAvoid\\level29"
+  },
+  "15a3133a-8cdf-4c78-87bb-a304ad64dd5b": {
+    "asset": 1780137816000,
+    "meta": 1787973478680,
+    "relativePath": "scripts\\modes\\normalMode\\levelAvoid\\level32"
+  },
+  "3024deb0-c460-454c-9afd-40264708b99d": {
+    "asset": 1780137816000,
+    "meta": 1787973478699,
+    "relativePath": "scripts\\modes\\normalMode\\levelAvoid\\levelAvoidBase.ts"
+  },
+  "3ffb4185-44e1-422e-b42e-e4a7ee02246f": {
+    "asset": 1780137816000,
+    "meta": 1787973478700,
+    "relativePath": "scripts\\modes\\normalMode\\levelFindSprite\\base"
+  },
+  "768178eb-58aa-4252-8390-d2b9ca94c379": {
+    "asset": 1780137816000,
+    "meta": 1787973478703,
+    "relativePath": "scripts\\modes\\normalMode\\levelLianXian\\base"
+  },
+  "c100421f-5e49-4a4c-94eb-b533afb278ab": {
+    "asset": 1780137816000,
+    "meta": 1787973478703,
+    "relativePath": "scripts\\modes\\normalMode\\levelLianXian\\level1"
+  },
+  "c87459b1-3d3b-49da-bdcc-a79d0ac940c4": {
+    "asset": 1780137816000,
+    "meta": 1787973478704,
+    "relativePath": "scripts\\modes\\normalMode\\levelLianXian\\level20"
+  },
+  "6cab1688-c78c-435f-933e-804366ca49f0": {
+    "asset": 1780137816000,
+    "meta": 1787973478713,
+    "relativePath": "scripts\\modes\\normalMode\\level_InputReply\\level_InputReply.ts"
+  },
+  "e7b4cfc2-2e8b-49cb-9a34-f1ce67afbfc4": {
+    "asset": 1780137816000,
+    "meta": 1787973478720,
+    "relativePath": "scripts\\modes\\normalMode\\level_InputReply\\level_InputReply2.ts"
+  },
+  "1ca4307e-ed29-4199-afb7-4c2a0bf99b0d": {
+    "asset": 1780137816000,
+    "meta": 1787973478723,
+    "relativePath": "scripts\\sdk\\uma\\src\\umaConfig.ts"
+  },
+  "6421f3b4-2857-40e8-8ff0-258f62b51860": {
+    "asset": 1780137816000,
+    "meta": 1787973478734,
+    "relativePath": "o1ModuleRes\\public\\prefab\\GuideFinger\\GuideFinger.png"
+  },
+  "c4ffa4d8-5929-4b4c-b6c4-0f1f725ed352": {
+    "asset": 1780137816000,
+    "meta": 1787973478739,
+    "relativePath": "o1ModuleRes\\public\\prefab\\threeItem\\bg_SmallBG.png"
+  },
+  "e8f79fce-f253-4688-93b5-b0e043117b7a": {
+    "asset": 1780137816000,
+    "meta": 1787973478741,
+    "relativePath": "o1ModuleRes\\public\\prefab\\twoItem\\bg_SmallBG.png"
+  },
+  "29d74677-f953-4695-904c-748e52dc8939": {
+    "asset": 1780137816000,
+    "meta": 1787973478760,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\role\\enemy\\boss_1.png"
+  },
+  "13e37299-6eb0-4302-9d50-a03aae60de80": {
+    "asset": 1780137816000,
+    "meta": 1787973478764,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\role\\enemy\\boss_5.png"
+  },
+  "9c90c81d-efa7-4914-b911-a7bcba439d93": {
+    "asset": 1780137816000,
+    "meta": 1787973478767,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\role\\enemy\\boss_2.png"
+  },
+  "71f812c4-1286-42c0-8349-0ab4b1f77fbb": {
+    "asset": 1780137816000,
+    "meta": 1787973478769,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\role\\enemy\\xg_1.png"
+  },
+  "64b5d3fe-cc24-43b4-9c3c-d358acff6049": {
+    "asset": 1780137816000,
+    "meta": 1787973478773,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\role\\enemy\\xg_2.png"
+  },
+  "4b08ef27-f2f7-4db4-9703-aa2c6f97e27d": {
+    "asset": 1780137816000,
+    "meta": 1787973478777,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\role\\enemy\\xg_1_s.png"
+  },
+  "c517ae01-5da0-4f2f-be24-43d36cf618a1": {
+    "asset": 1780137816000,
+    "meta": 1787973478780,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\role\\enemy\\xg_2_s.png"
+  },
+  "e294dd4b-0fad-414e-a19d-0445546d0d13": {
+    "asset": 1780137816000,
+    "meta": 1787973478783,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\role\\enemy\\boss_3.png"
+  },
+  "d475b932-3780-43fd-96d3-37e1e7f64704": {
+    "asset": 1780137816000,
+    "meta": 1787973478785,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\role\\enemy\\liumopwang.png"
+  },
+  "c5055569-7195-4372-a805-77674261a42c": {
+    "asset": 1780137816000,
+    "meta": 1787973478786,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\role\\enemy\\boss_guashi.png"
+  },
+  "805d8de1-e07d-4484-8685-46bf4d33569f": {
+    "asset": 1780137816000,
+    "meta": 1787973478801,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\role\\enemy\\xg_3_s.png"
+  },
+  "a1389746-e741-4da4-833d-6e65c9a8c86c": {
+    "asset": 1780137816000,
+    "meta": 1787973478806,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\role\\enemy\\xg_3.png"
+  },
+  "4f31b20d-6178-4e6f-a4fb-b64d08fafdea": {
+    "asset": 1780137816000,
+    "meta": 1787973478809,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\role\\enemy\\xg_touying.png"
+  },
+  "069ac010-1a6e-45d5-8c28-d77c4d58e00a": {
+    "asset": 1780137816000,
+    "meta": 1787973478813,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\role\\enemy\\xuetiaodiban.png"
+  },
+  "03094501-035d-4855-b2af-7bf1242edba6": {
+    "asset": 1780137816000,
+    "meta": 1787973478817,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\role\\enemy\\xg_dizuo.png"
+  },
+  "e43ba408-94e6-4b1d-87ec-af03b8fdc31d": {
+    "asset": 1780137816000,
+    "meta": 1787973478819,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\role\\enemy\\yun_xg.png"
+  },
+  "e110507d-b24d-4cdc-af72-68cdfcfbf8fe": {
+    "asset": 1780137816000,
+    "meta": 1787973478821,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\role\\enemy\\yun_boss.png"
+  },
+  "f030d50d-5bc9-46ca-bc17-b00c108f4ab8": {
+    "asset": 1780137816000,
+    "meta": 1787973478825,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\role\\role\\moguajian_1.png"
+  },
+  "7507a18e-0802-46fe-99c1-656c0b3a0cfe": {
+    "asset": 1780137816000,
+    "meta": 1787973478828,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\role\\role\\moguajian_2.png"
+  },
+  "dbf0f63f-7c8a-45c6-a980-8b339030f31a": {
+    "asset": 1780137816000,
+    "meta": 1787973478831,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\role\\role\\moguajian_3.png"
+  },
+  "33b82772-cfbd-4571-a82b-beb8c66a22a6": {
+    "asset": 1780137816000,
+    "meta": 1787973478833,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\role\\role\\moguajian_4.png"
+  },
+  "a3fe4a7b-9a08-40f3-9780-c781393eba0f": {
+    "asset": 1780137816000,
+    "meta": 1787973478841,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\role\\role\\moguajian_5.png"
+  },
+  "e54d3ac1-4613-469b-9d58-a7b0b9eceb9d": {
+    "asset": 1780137816000,
+    "meta": 1787973478854,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\role\\role\\mojuese_1.png"
+  },
+  "6c97fb31-1632-4e94-af5a-7bfbe9515744": {
+    "asset": 1780137816000,
+    "meta": 1787973478858,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\role\\role\\mojuese_2.png"
+  },
+  "a284c233-5e70-4ccb-917e-69e68e176158": {
+    "asset": 1780137816000,
+    "meta": 1787973478860,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\role\\role\\wk_dapao.png"
+  },
+  "35d2d1bf-c272-4b53-94d5-422c307f4859": {
+    "asset": 1780137816000,
+    "meta": 1787973478871,
+    "relativePath": "gameBundle\\config\\csv\\peopleArchery\\role\\peopleArcheryRole_bajie.csv"
+  },
+  "adadd416-6cbb-4cc4-b707-d7b0e86d5fca": {
+    "asset": 1780137816000,
+    "meta": 1787973478879,
+    "relativePath": "gameBundle\\config\\csv\\peopleArchery\\role\\peopleArcheryRole_tangseng.csv"
+  },
+  "220d7a29-21cf-49a0-bd02-0734e78746bc": {
+    "asset": 1780137816000,
+    "meta": 1787973478864,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\role\\role\\wk_dj.png"
+  },
+  "1d9ef9cd-dbc5-481b-a8f1-0260f1f11ded": {
+    "asset": 1780137816000,
+    "meta": 1787973478883,
+    "relativePath": "gameBundle\\config\\csv\\peopleArchery\\role\\peopleArcheryRole_wukong.csv"
+  },
+  "4473a371-2473-4345-bbca-59742b877d65": {
+    "asset": 1780137816000,
+    "meta": 1787973478866,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\role\\role\\wk_lk.png"
+  },
+  "5dc86ac2-032a-4bae-9461-065d1fb00eb5": {
+    "asset": 1780137816000,
+    "meta": 1787973478886,
+    "relativePath": "gameBundle\\config\\csv\\peopleArchery\\talent\\peopleArcheryTalentFile1.csv"
+  },
+  "c25ec761-2ebc-4fd3-bb51-5162674b1ecd": {
+    "asset": 1780137816000,
+    "meta": 1787973478867,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\role\\role\\xianguajian_1.png"
+  },
+  "4eb31d2b-3ed4-4100-88cb-36b5e26d18df": {
+    "asset": 1780137816000,
+    "meta": 1787973478888,
+    "relativePath": "gameBundle\\config\\csv\\peopleArchery\\talent\\peopleArcheryTalentFile2.csv"
+  },
+  "bda45cec-9bf3-430a-82ec-299a807e773d": {
+    "asset": 1780137816000,
+    "meta": 1787973478889,
+    "relativePath": "gameBundle\\config\\csv\\peopleArchery\\talent\\peopleArcheryTalentFile3.csv"
+  },
+  "ce54a56e-9faf-4dbd-b28d-709707c86e61": {
+    "asset": 1780137816000,
+    "meta": 1787973478868,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\role\\role\\xianguajian_2.png"
+  },
+  "98f0705a-ebd1-4206-8b38-50fe5125a9fb": {
+    "asset": 1780137816000,
+    "meta": 1787973478892,
+    "relativePath": "gameBundle\\config\\csv\\peopleArchery\\talent\\peopleArcheryTalentFile4.csv"
+  },
+  "a97aca30-6aa5-416c-b161-3bd90c696772": {
+    "asset": 1780137816000,
+    "meta": 1787973478894,
+    "relativePath": "gameBundle\\config\\csv\\peopleArchery\\talent\\peopleArcheryTalentFile5.csv"
+  },
+  "bb721e4e-1189-4be6-be2e-ab1b45a85800": {
+    "asset": 1780137816000,
+    "meta": 1787973478896,
+    "relativePath": "gameBundle\\config\\csv\\peopleArchery\\talent\\peopleArcheryTalentFile6.csv"
+  },
+  "ae5ccab1-00ff-4944-8307-4352406c3f07": {
+    "asset": 1780137816000,
+    "meta": 1787973478885,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\role\\role\\xianguajian_3.png"
+  },
+  "3c614a5d-fa0c-4943-b438-a9618463b60c": {
+    "asset": 1780137816000,
+    "meta": 1787973480291,
+    "relativePath": "o1ModuleRes\\public\\image\\buttom\\MoShui.json"
+  },
+  "9c2724e2-a152-462b-9d66-43a5a5aa112a": {
+    "asset": 1780137816000,
+    "meta": 1787973478897,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\role\\role\\xianjuese_2.png"
+  },
+  "2fb7f352-13df-4af2-a069-91f8d473db84": {
+    "asset": 1780137816000,
+    "meta": 1787973478899,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\role\\role\\xianjuese_1.png"
+  },
+  "11569a4a-2fed-4665-9117-d610c4e3f783": {
+    "asset": 1780137816000,
+    "meta": 1787973478901,
+    "relativePath": "commonGameAssets\\peopleArchery\\Game\\role\\role\\xianguajian_4.png"
+  },
+  "4b0080db-1548-4554-9635-0c99c0e278e9": {
+    "asset": 1780137816000,
+    "meta": 1787973478925,
+    "relativePath": "GameFrameBundle\\Img\\Game\\common\\peopleArcheryRole\\tangsheng.png"
+  },
+  "a95695af-c6d6-4763-929d-809ea17c1600": {
+    "asset": 1780137816000,
+    "meta": 1787973478928,
+    "relativePath": "GameFrameBundle\\Img\\Page\\LevelMenu\\showImg\\jjj_xuanguan_1.png"
+  },
+  "cc885c42-a330-4dca-a9f0-7d5993ec4da0": {
+    "asset": 1780137816000,
+    "meta": 1787973478930,
+    "relativePath": "GameFrameBundle\\Img\\Game\\common\\peopleArcheryRole\\wukong.png"
+  },
+  "c9eba31d-a72b-4c11-aebd-82548746a9c7": {
+    "asset": 1780137816000,
+    "meta": 1787973478932,
+    "relativePath": "GameFrameBundle\\Img\\Game\\common\\peopleArcheryRole\\bajie.png"
+  },
+  "f27f0b6d-f52b-4b4b-8314-1ec4f4bc4685": {
+    "asset": 1780137816000,
+    "meta": 1787973478935,
+    "relativePath": "GameFrameBundle\\Img\\Page\\LevelMenu\\showImg\\jjj_xuanguan_3.png"
+  },
+  "7880a08f-3a43-479b-94a9-7e0903d2e80b": {
+    "asset": 1780137816000,
+    "meta": 1787973478939,
+    "relativePath": "GameFrameBundle\\Img\\Page\\LevelMenu\\showImg\\pai_xuanguan_pai_xuanguan_1.png"
+  },
+  "2cb09944-3eae-4cc0-abcd-21a1891c8499": {
+    "asset": 1780137816000,
+    "meta": 1787973478940,
+    "relativePath": "GameFrameBundle\\Img\\Page\\LevelMenu\\showImg\\jjj_xuanguan_2.png"
+  },
+  "3e2ad467-6e59-4c3c-973f-4def8120c98b": {
+    "asset": 1780137816000,
+    "meta": 1787973480298,
+    "relativePath": "o1ModuleRes\\public\\prefab\\GuideFinger\\GuideFinger.json"
+  },
+  "618b680a-0066-4e97-b061-fc59ac99e2ad": {
+    "asset": 1780137816000,
+    "meta": 1787973478941,
+    "relativePath": "GameFrameBundle\\Img\\Page\\LevelMenu\\showImg\\jjj_xuanguan_5.png"
+  },
+  "73145fd4-4692-4a78-80db-f07653bba55a": {
+    "asset": 1780137816000,
+    "meta": 1787973478944,
+    "relativePath": "GameFrameBundle\\Img\\Page\\LevelMenu\\showImg\\pai_xuanguan_pai_xuanguan_2.png"
+  },
+  "beec83b0-bdf2-4956-9c13-f85be9e6ba27": {
+    "asset": 1780137816000,
+    "meta": 1787973478946,
+    "relativePath": "GameFrameBundle\\Img\\Page\\LevelMenu\\showImg\\kuanggongxuangguan_2.png"
+  },
+  "8c5b67e9-0130-4c5d-b22a-ee31db70eb06": {
+    "asset": 1780137816000,
+    "meta": 1787973478993,
+    "relativePath": "scripts\\engines\\services\\miniGameContent\\h5\\h5Api.ts"
+  },
+  "55e9577d-e64a-483c-b2b7-5402321fd3db": {
+    "asset": 1780137816000,
+    "meta": 1787973479014,
+    "relativePath": "scripts\\engines\\services\\miniGameContent\\ks\\KSAPI.ts"
+  },
+  "6c0f259a-79e5-4212-acc1-f3a4b7408810": {
+    "asset": 1780137816000,
+    "meta": 1787973478947,
+    "relativePath": "GameFrameBundle\\Img\\Page\\LevelMenu\\showImg\\jjj_xuanguan_4.png"
+  },
+  "5924008a-ab88-4019-b1c4-864e69f2d2ab": {
+    "asset": 1780137816000,
+    "meta": 1787973478949,
+    "relativePath": "GameFrameBundle\\Img\\Page\\LevelMenu\\showImg\\kuanggongxuangguan_3.png"
+  },
+  "8bc0eace-1daa-4134-be39-410cd7dfdb7d": {
+    "asset": 1780137816000,
+    "meta": 1787973479036,
+    "relativePath": "scripts\\engines\\services\\miniGameContent\\native\\native.ts"
+  },
+  "c4f5219b-7295-4c44-b1d7-b4dd953f8676": {
+    "asset": 1780137816000,
+    "meta": 1787973478967,
+    "relativePath": "GameFrameBundle\\Img\\Page\\LevelMenu\\showImg\\pai_xuanguan_pai_xuanguan_3.png"
+  },
+  "2a550e1f-301f-4ec7-b465-c16ec16f9df4": {
+    "asset": 1780137816000,
+    "meta": 1787973479071,
+    "relativePath": "scripts\\engines\\services\\miniGameContent\\oppo\\oppoApi.ts"
+  },
+  "4709e801-5423-4c52-96f3-873259bf12e5": {
+    "asset": 1780137816000,
+    "meta": 1787973478971,
+    "relativePath": "GameFrameBundle\\Img\\Page\\LevelMenu\\showImg\\pai_xuanguan_pai_xuanguan_4.png"
+  },
+  "27ac3866-f515-4e72-a00b-f7b265fab284": {
+    "asset": 1780137816000,
+    "meta": 1787973478974,
+    "relativePath": "GameFrameBundle\\Img\\Page\\LevelMenu\\showImg\\xuanguan_1_10.png"
+  },
+  "a07bf9d1-651d-4f8a-8abc-516d8f134d95": {
+    "asset": 1780137816000,
+    "meta": 1787973479144,
+    "relativePath": "scripts\\engines\\services\\miniGameContent\\tt\\ttApi.ts"
+  },
+  "d94ecc71-b140-4149-a18f-e0619ca856c6": {
+    "asset": 1780137816000,
+    "meta": 1787973479173,
+    "relativePath": "scripts\\engines\\services\\miniGameContent\\vivo\\vivoApi.ts"
+  },
+  "02839f4b-5d76-4d68-8b9c-4583dbdf3980": {
+    "asset": 1780137816000,
+    "meta": 1787973479015,
+    "relativePath": "GameFrameBundle\\Img\\Page\\LevelMenu\\showImg\\xuanguan_1_3.png"
+  },
+  "108d3369-6dc9-4b49-9b97-00196c1c7f42": {
+    "asset": 1780137816000,
+    "meta": 1787973479216,
+    "relativePath": "scripts\\engines\\services\\miniGameContent\\wx\\wxApi.ts"
+  },
+  "d2eea5b0-26bf-4ac0-bba6-c459331d59b4": {
+    "asset": 1780137816000,
+    "meta": 1787973479037,
+    "relativePath": "GameFrameBundle\\Img\\Page\\LevelMenu\\showImg\\xuanguan_1_2.png"
+  },
+  "648d942b-5e0a-4092-857a-947f2b856c42": {
+    "asset": 1780137816000,
+    "meta": 1787973479266,
+    "relativePath": "scripts\\modes\\normalMode\\levelAvoid\\base\\levelAvoidEnemy.ts"
+  },
+  "cab5bed8-246b-4ca6-8e8f-481ecef09458": {
+    "asset": 1780137816000,
+    "meta": 1787973479073,
+    "relativePath": "GameFrameBundle\\Img\\Page\\LevelMenu\\showImg\\xuanguan_1_1.png"
+  },
+  "3bfc421d-7121-407c-969a-b5ae536b396e": {
+    "asset": 1780137816000,
+    "meta": 1787973479286,
+    "relativePath": "scripts\\modes\\normalMode\\levelAvoid\\base\\levelAvoidPlayer.ts"
+  },
+  "43b81d96-fd8e-4698-a7c2-93c53ded255b": {
+    "asset": 1780137816000,
+    "meta": 1787973479146,
+    "relativePath": "GameFrameBundle\\Img\\Page\\LevelMenu\\showImg\\xuanguan_1_4.png"
+  },
+  "dd9bf373-f542-41dd-b081-bb5bd6a1ded7": {
+    "asset": 1780137816000,
+    "meta": 1787973479296,
+    "relativePath": "scripts\\modes\\normalMode\\levelAvoid\\base\\ScheduleCom.ts"
+  },
+  "0d4b47a8-9e6b-4145-8a9b-e7915160e060": {
+    "asset": 1780137816000,
+    "meta": 1787973479174,
+    "relativePath": "GameFrameBundle\\Img\\Page\\LevelMenu\\showImg\\xuanguan_1_5.png"
+  },
+  "78191b66-60cd-4f7d-9c8f-985e76658e7d": {
+    "asset": 1780137816000,
+    "meta": 1787973479335,
+    "relativePath": "scripts\\modes\\normalMode\\levelAvoid\\level29\\level29.ts"
+  },
+  "003ef77a-4b40-47eb-9b1c-08415064556a": {
+    "asset": 1780137816000,
+    "meta": 1787973479237,
+    "relativePath": "GameFrameBundle\\Img\\Page\\LevelMenu\\showImg\\xuanguan_1_6.png"
+  },
+  "408d7174-5813-4afe-a5ee-e083a04b7690": {
+    "asset": 1780137816000,
+    "meta": 1787973479369,
+    "relativePath": "scripts\\modes\\normalMode\\levelAvoid\\level32\\level32.ts"
+  },
+  "f2874924-98da-43fa-8fe9-190529909bad": {
+    "asset": 1780137816000,
+    "meta": 1787973479393,
+    "relativePath": "scripts\\modes\\normalMode\\levelAvoid\\level32\\levelAviodGA.ts"
+  },
+  "975e219e-5139-4f4f-8161-a21f67496fd7": {
+    "asset": 1780137816000,
+    "meta": 1787973479420,
+    "relativePath": "scripts\\modes\\normalMode\\levelFindSprite\\base\\levelFindSpriteAnswerNode.ts"
+  },
+  "e0fa8f88-459e-442e-b7e6-7a8b7ed2c8ab": {
+    "asset": 1780137816000,
+    "meta": 1787973479267,
+    "relativePath": "GameFrameBundle\\Img\\Page\\LevelMenu\\showImg\\xuanguan_1_8.png"
+  },
+  "9c6fe599-7eb7-4eb3-82bc-8acbb8a57ed9": {
+    "asset": 1780137816000,
+    "meta": 1787973479443,
+    "relativePath": "scripts\\modes\\normalMode\\levelFindSprite\\base\\levelFindSpriteBase.ts"
+  },
+  "3e5d481a-8b2c-4549-8c36-33b0fe74c470": {
+    "asset": 1780137816000,
+    "meta": 1787973479470,
+    "relativePath": "scripts\\modes\\normalMode\\levelFindSprite\\base\\levelFindSpriteClickObj.ts"
+  },
+  "8b6c53f6-e881-4306-b129-ae9741bed666": {
+    "asset": 1780137816000,
+    "meta": 1787973479520,
+    "relativePath": "scripts\\modes\\normalMode\\levelFindSprite\\base\\levelFindSpriteItemBase.ts"
+  },
+  "a6d8a697-65c0-415c-8cfb-3e672dc1738e": {
+    "asset": 1780137816000,
+    "meta": 1787973479287,
+    "relativePath": "GameFrameBundle\\Img\\Page\\LevelMenu\\showImg\\xuanguan_1_7.png"
+  },
+  "1b2540b5-68f5-46c1-a6f6-70501f1871a4": {
+    "asset": 1780137816000,
+    "meta": 1787973479544,
+    "relativePath": "scripts\\modes\\normalMode\\levelLianXian\\base\\LevelLianXian_1.ts"
+  },
+  "589e177c-9438-42de-b0cd-e6dbc89da9ef": {
+    "asset": 1780137816000,
+    "meta": 1787973479605,
+    "relativePath": "scripts\\modes\\normalMode\\levelLianXian\\base\\LevelLianXian_1Item.ts"
+  },
+  "c57f9524-2330-4b3a-9fd6-44de1703c44e": {
+    "asset": 1780137816000,
+    "meta": 1787973479615,
+    "relativePath": "scripts\\modes\\normalMode\\levelLianXian\\level1\\LevelLianXian1.ts"
+  },
+  "60bb7345-0803-4e99-a8e9-23c3ecdfef7f": {
+    "asset": 1780137816000,
+    "meta": 1787973479297,
+    "relativePath": "GameFrameBundle\\Img\\Page\\LevelMenu\\showImg\\xuanguan_1_9.png"
+  },
+  "2e563ae3-26bc-43fa-91f4-a91c79e0ae34": {
+    "asset": 1780137816000,
+    "meta": 1787973479622,
+    "relativePath": "scripts\\modes\\normalMode\\levelLianXian\\level1\\levelLianXian1Item.ts"
+  },
+  "6c2a6745-a515-462a-847d-ab5e2cb47eca": {
+    "asset": 1780137816000,
+    "meta": 1787973479638,
+    "relativePath": "scripts\\modes\\normalMode\\levelLianXian\\level20\\LevelLianXian20.ts"
+  },
+  "725a494e-2dab-4046-a47a-af77fa12a1c9": {
+    "asset": 1780137816000,
+    "meta": 1787973479654,
+    "relativePath": "scripts\\modes\\normalMode\\levelLianXian\\level20\\LevelLianXian20Item.ts"
+  },
+  "e7f866b2-e40f-4c5a-8136-ff7dbca5b2e8": {
+    "asset": 1780137816000,
+    "meta": 1787973479666,
+    "relativePath": "GameFrameBundle\\Img\\Page\\LevelMenu\\showImg\\xuanguan_xianmo_1.png"
+  },
+  "5d42f1c4-1633-4726-a66c-fc4680f74753": {
+    "asset": 1780137816000,
+    "meta": 1787973479667,
+    "relativePath": "GameFrameBundle\\Img\\Page\\LevelMenu\\showImg\\xuanguan_xianmo_2.png"
+  }
+}

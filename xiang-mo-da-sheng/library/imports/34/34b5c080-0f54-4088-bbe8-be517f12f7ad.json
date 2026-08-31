@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "shan_1",
+    "texture": "1ec80b5b-99c0-4982-992a-fd2f2277c72d",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      257,
+      113
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      257,
+      113
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

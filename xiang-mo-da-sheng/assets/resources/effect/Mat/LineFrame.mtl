@@ -1,0 +1,18 @@
+{
+  "__type__": "cc.Material",
+  "_name": "LineFrame",
+  "_objFlags": 0,
+  "_native": "",
+  "_effectAsset": {
+    "__uuid__": "ae10b52a-5484-43b5-9848-499dffe6c803"
+  },
+  "_techniqueIndex": 0,
+  "_techniqueData": {
+    "0": {
+      "defines": {
+        "USE_TEXTURE": true,
+        "USE_LINE": true
+      }
+    }
+  }
+}

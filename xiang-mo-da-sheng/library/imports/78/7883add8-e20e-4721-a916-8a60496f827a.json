@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "dikuag",
+    "texture": "a5e2557b-3336-48dc-ba7b-fc00d03fb1e0",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      250,
+      54
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      250,
+      54
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

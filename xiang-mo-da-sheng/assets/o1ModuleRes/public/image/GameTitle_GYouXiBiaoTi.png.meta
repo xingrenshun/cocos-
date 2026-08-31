@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "045c7b98-d611-4547-8b4d-4b585165a0b4",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 258,
+  "height": 116,
+  "platformSettings": {},
+  "subMetas": {
+    "GameTitle_GYouXiBiaoTi": {
+      "ver": "1.0.6",
+      "uuid": "55672ce4-9b2e-4f23-a958-12a6905eec76",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "045c7b98-d611-4547-8b4d-4b585165a0b4",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 258,
+      "height": 116,
+      "rawWidth": 258,
+      "rawHeight": 116,
+      "borderTop": 71,
+      "borderBottom": 45,
+      "borderLeft": 128,
+      "borderRight": 129,
+      "subMetas": {}
+    }
+  }
+}

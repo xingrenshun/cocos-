@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "menjiantou_3",
+    "texture": "5a84e81c-8ecf-43bf-b7fd-daa1c1417cd9",
+    "atlas": "",
+    "rect": [
+      154,
+      97,
+      93,
+      119
+    ],
+    "offset": [
+      -7.5,
+      13
+    ],
+    "originalSize": [
+      416,
+      339
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

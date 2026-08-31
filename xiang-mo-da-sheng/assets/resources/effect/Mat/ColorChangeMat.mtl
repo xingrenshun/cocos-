@@ -1,0 +1,39 @@
+{
+  "__type__": "cc.Material",
+  "_name": "ColorChangeMat",
+  "_objFlags": 0,
+  "_native": "",
+  "_effectAsset": {
+    "__uuid__": "474392ff-4c34-4d0a-86ce-b6a9a75a15c0"
+  },
+  "_techniqueIndex": 0,
+  "_techniqueData": {
+    "0": {
+      "defines": {
+        "USE_TEXTURE": true,
+        "USE_CHANGE": true
+      },
+      "props": {
+        "sourceColor": {
+          "__type__": "cc.Color",
+          "r": 96,
+          "g": 109,
+          "b": 146,
+          "a": 255
+        },
+        "targetColor": {
+          "__type__": "cc.Color",
+          "r": 207,
+          "g": 207,
+          "b": 207,
+          "a": 233
+        },
+        "offset": {
+          "__type__": "cc.Vec2",
+          "x": 40,
+          "y": 18
+        }
+      }
+    }
+  }
+}

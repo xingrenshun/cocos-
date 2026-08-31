@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "leijie_4",
+    "texture": "920ca80a-0fd7-4a0d-a8ea-7e8919de904c",
+    "atlas": "",
+    "rect": [
+      160,
+      106,
+      223,
+      427
+    ],
+    "offset": [
+      1.5,
+      -8.5
+    ],
+    "originalSize": [
+      540,
+      622
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

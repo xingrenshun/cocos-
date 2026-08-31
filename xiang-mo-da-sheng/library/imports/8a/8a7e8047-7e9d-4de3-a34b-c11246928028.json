@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "fabaoxuanzhe",
+    "texture": "c2ebe346-0c58-4bf8-8e14-548911abac0d",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      750,
+      99
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      750,
+      99
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

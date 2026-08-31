@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "tangsheng",
+    "texture": "b4342205-dfc4-41de-86a8-416fa65c5618",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      147,
+      180
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      147,
+      180
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

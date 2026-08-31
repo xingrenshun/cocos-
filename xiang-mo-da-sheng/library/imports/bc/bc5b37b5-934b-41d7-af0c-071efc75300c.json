@@ -1,0 +1,43 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "cloudRun",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 0.4166666666666667,
+  "sample": 60,
+  "speed": 1,
+  "wrapMode": 2,
+  "curveData": {
+    "comps": {
+      "cc.Sprite": {
+        "spriteFrame": [
+          {
+            "frame": 0,
+            "value": {
+              "__uuid__": "bf16f84e-8763-415a-8924-362922d6eec3"
+            }
+          },
+          {
+            "frame": 0.13333333333333333,
+            "value": {
+              "__uuid__": "ba6fde46-c034-48b9-850f-fa7c9e743bf0"
+            }
+          },
+          {
+            "frame": 0.26666666666666666,
+            "value": {
+              "__uuid__": "ceb8dc3c-e709-4d58-aefb-5fdaa3d60087"
+            }
+          },
+          {
+            "frame": 0.4,
+            "value": {
+              "__uuid__": "59acd6cb-4a88-4afb-aaec-a47758d7931a"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "events": []
+}

@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "tishi_10",
+    "texture": "96cf3ed2-e9b8-475d-bdda-f084c4a29fa8",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      78,
+      215
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      78,
+      215
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

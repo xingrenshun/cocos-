@@ -1,0 +1,153 @@
+// Copyright (c) 2017-2018 Xiamen Yaji Software Co., Ltd.  
+
+CCEffect %{
+  techniques:
+    #name: base
+  - passes:
+    - vert: vs
+      frag: fs
+      blendState:
+        targets:
+        - blend: true
+      rasterizerState:
+        cullMode: none
+      properties:
+        texture: { value: white }
+        alphaThreshold: { value: 0.5 }
+        
+        colorHeight: {
+          value: 256,
+          editor: {
+            displayName: "色深",
+            tooltip: "1到256",
+            range: [1.0,256.0]
+          }
+        }
+        powerX: { 
+          value: 1.0,
+          editor: {
+            displayName: "马赛克强度X",
+            tooltip: "'powerX',0到100",
+            range: [0.0,100]
+          }
+        }
+        powerY: { 
+          value: 1.0,
+          editor: {
+            displayName: "马赛克强度Y",
+            tooltip: "'powerY',0到100",
+            range: [0.0,100]
+          }
+        }
+        upPos: {
+          value: [100.0,100.0],
+          editor: {
+            displayName: "马赛克区域右止点"
+          }
+        }
+        downPos: {
+          value: [0.0,0.0],
+          editor: {
+            displayName: "马赛克区域左止点"
+          }
+        }
+}%
+
+
+CCProgram vs %{
+  precision highp float;
+
+  #include <cc-global>
+  #include <cc-local>
+
+  in vec3 a_position;
+  in vec4 a_color;
+  out vec4 v_color;
+
+  #if USE_TEXTURE
+  in vec2 a_uv0;
+  out vec2 v_uv0;
+  #endif
+
+  void main () {
+    vec4 pos = vec4(a_position, 1);
+    //pos.x*=2.0;
+
+    #if CC_USE_MODEL
+    pos = cc_matViewProj * cc_matWorld * pos;
+    #else
+    pos = cc_matViewProj * pos;
+    #endif
+
+    #if USE_TEXTURE
+    v_uv0 = a_uv0;
+    #endif
+
+    v_color = a_color;
+
+    gl_Position = pos;
+  }
+}%
+
+CCProgram fs %{
+  precision highp float;
+  
+  #include <alpha-test>
+  #include <texture>
+  #include <cc-global.chunk>
+
+  in vec4 v_color;
+
+  #if USE_TEXTURE
+  in vec2 v_uv0;
+  uniform sampler2D texture;
+  #endif
+
+  #if USE_BLUR
+    uniform outLineWidth{
+      vec2 upPos;
+      vec2 downPos;
+      float powerX;//模糊强度,0-100
+      float powerY;
+      float colorHeight;
+    };
+    float ratioX = 1000.0-((60.0+powerX*.4)*9.9);
+    float ratioY = 1000.0-((60.0+powerY*.4)*9.9);
+    float icolorHeight = 1.0/colorHeight;
+    float halfColorHeight = 0.5*icolorHeight;
+  #endif
+    
+
+  void main () {
+    vec4 o = vec4(1.0,1.0,1.0,1.0);
+    vec4 o2 = vec4(1.0,1.0,1.0,1.0);
+
+    #if USE_TEXTURE
+      CCTexture(texture, v_uv0, o);
+    #endif
+    
+    #if USE_BLUR
+      if(v_uv0.x>downPos.x*.01&&v_uv0.y>downPos.y*.01&&v_uv0.x<upPos.x*.01&&v_uv0.y<upPos.y*.01){
+        vec2 uv = vec2(1.0/ratioX*(floor(ratioX*v_uv0.x)+.5),1.0/ratioY*(floor(ratioY*v_uv0.y)+.5));
+        
+        o2 = texture(texture,uv);
+        
+        o.x=icolorHeight*(floor(colorHeight*o2.x)+halfColorHeight);
+        o.y=icolorHeight*(floor(colorHeight*o2.y)+halfColorHeight);
+        o.z=icolorHeight*(floor(colorHeight*o2.z)+halfColorHeight);
+        o.w=o2.w>0.5?1.0:0.0;
+      }
+
+      #if USE_NOWHITE
+        if(o.x*o.y*o.z>0.94){
+          o.w = 0.0;
+        }
+      #endif
+    #endif
+      o *= v_color;
+
+    ALPHA_TEST(o);
+
+    gl_FragColor = o;
+  }
+}%

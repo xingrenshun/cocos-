@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "An_BaiseBian",
+    "texture": "5e587288-1d32-4b90-83c7-9a5aa712d645",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      101,
+      110
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      101,
+      110
+    ],
+    "capInsets": [
+      19,
+      16,
+      19,
+      20
+    ]
+  }
+}

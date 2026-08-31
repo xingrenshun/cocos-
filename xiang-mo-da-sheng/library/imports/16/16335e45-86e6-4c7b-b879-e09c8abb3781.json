@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "splash",
+    "texture": "2caf8ea8-0d81-46d0-91f9-47498487f4b6",
+    "atlas": "",
+    "rect": [
+      14,
+      0,
+      903,
+      721
+    ],
+    "offset": [
+      0,
+      5
+    ],
+    "originalSize": [
+      931,
+      731
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

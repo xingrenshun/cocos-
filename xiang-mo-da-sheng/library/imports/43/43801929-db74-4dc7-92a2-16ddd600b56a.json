@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "HintButton_TiShiAnNiu",
+    "texture": "a824aebb-428d-42e0-9c5e-d24326ffc4cd",
+    "atlas": "",
+    "rect": [
+      1,
+      0,
+      121,
+      136
+    ],
+    "offset": [
+      0,
+      0.5
+    ],
+    "originalSize": [
+      123,
+      137
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "tili_3",
+    "texture": "2c2b844b-a235-44ee-8edb-6224c0088e80",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      563,
+      475
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      563,
+      475
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

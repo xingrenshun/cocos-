@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "men_3",
+    "texture": "fb0ec15e-69cb-4427-86d5-c785c787be0d",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      249,
+      201
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      249,
+      201
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

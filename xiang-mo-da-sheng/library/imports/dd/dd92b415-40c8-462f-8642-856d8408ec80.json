@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "annniu_shengmingfanbei",
+    "texture": "390d17da-d333-4a1d-9a5a-a678c88e8695",
+    "atlas": "",
+    "rect": [
+      1,
+      0,
+      119,
+      135
+    ],
+    "offset": [
+      0,
+      0.5
+    ],
+    "originalSize": [
+      121,
+      136
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

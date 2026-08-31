@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "huodetili_6",
+    "texture": "40372a25-cee9-49dc-83b5-67ec4f6cc7e9",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      150,
+      151
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      150,
+      151
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

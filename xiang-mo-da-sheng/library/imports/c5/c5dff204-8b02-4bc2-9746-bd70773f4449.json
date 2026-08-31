@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "Ty_Gongxi",
+    "texture": "884f968b-8c46-467c-bea5-bf7ca104d304",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      589,
+      202
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      589,
+      202
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

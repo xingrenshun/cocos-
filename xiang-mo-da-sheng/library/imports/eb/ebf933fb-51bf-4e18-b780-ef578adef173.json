@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "moguajian_3",
+    "texture": "dbf0f63f-7c8a-45c6-a980-8b339030f31a",
+    "atlas": "",
+    "rect": [
+      46,
+      17,
+      184,
+      167
+    ],
+    "offset": [
+      3,
+      18.5
+    ],
+    "originalSize": [
+      270,
+      238
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

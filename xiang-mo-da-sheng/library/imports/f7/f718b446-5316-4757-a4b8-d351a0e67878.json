@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "btn_Blue",
+    "texture": "522cce78-53a7-41b7-9be7-bda3e17f6817",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      189,
+      82
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      189,
+      82
+    ],
+    "capInsets": [
+      16,
+      14,
+      14,
+      14
+    ]
+  }
+}

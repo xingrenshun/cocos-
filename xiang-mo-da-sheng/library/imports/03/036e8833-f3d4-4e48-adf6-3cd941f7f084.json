@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "selet",
+    "texture": "4cbce773-f12a-4239-a2de-cb919e3ae1fa",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      187,
+      252
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      187,
+      252
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

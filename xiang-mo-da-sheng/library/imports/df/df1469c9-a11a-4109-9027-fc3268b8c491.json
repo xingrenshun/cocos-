@@ -1,0 +1,7 @@
+{
+  "__type__": "cc.TextAsset",
+  "_name": "peopleArcheryOptionDoor",
+  "_objFlags": 0,
+  "_native": "",
+  "text": "选项门id,选项门出现的选项类型\noption_door_id,option_door_arise_type\n0,1\n1,1|2&3\n2,2&3\n100,101\n101,101|102&103\n102,102&103\n110,110\n111,111\n112,112\n120,120\n121,121\n122,122\n131,131\n132,132\n133,133\n134,134\n135,135\n136,136\n137,137\n138,138\n"
+}

@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "xianyun_1",
+    "texture": "1e90a560-1a14-43e5-9b0e-662c4f86f0d3",
+    "atlas": "",
+    "rect": [
+      53,
+      26,
+      167,
+      289
+    ],
+    "offset": [
+      7,
+      2.5
+    ],
+    "originalSize": [
+      259,
+      346
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

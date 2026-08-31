@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "shengwenzi",
+    "texture": "9371539d-e510-4b8d-8eae-17df4a91e1a2",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      369,
+      370
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      369,
+      370
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

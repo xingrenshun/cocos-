@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "SNui-54",
+    "texture": "dc7a5495-1b37-4a00-b6e1-150d2c0813e8",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      289,
+      68
+    ],
+    "offset": [
+      -4,
+      0
+    ],
+    "originalSize": [
+      297,
+      68
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

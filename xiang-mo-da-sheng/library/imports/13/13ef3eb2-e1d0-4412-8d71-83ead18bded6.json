@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "xianmb",
+    "texture": "084f8678-9779-460e-bae0-c24a1f2097ac",
+    "atlas": "",
+    "rect": [
+      1,
+      2,
+      105,
+      153
+    ],
+    "offset": [
+      -0.5,
+      -1
+    ],
+    "originalSize": [
+      108,
+      155
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

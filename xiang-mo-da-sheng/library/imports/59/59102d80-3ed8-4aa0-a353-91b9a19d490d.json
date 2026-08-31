@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "wonBoxShaw",
+    "texture": "6e4aa67e-90c4-435b-a1a8-1755043c91c0",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      690,
+      286
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      690,
+      286
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

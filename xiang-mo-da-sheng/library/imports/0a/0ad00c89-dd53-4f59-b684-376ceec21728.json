@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "Cartoon2_QuanBuJieSuo",
+    "texture": "194d4597-758d-4bc3-99f2-a7da52203e58",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      562,
+      475
+    ],
+    "offset": [
+      -0.5,
+      0
+    ],
+    "originalSize": [
+      563,
+      475
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

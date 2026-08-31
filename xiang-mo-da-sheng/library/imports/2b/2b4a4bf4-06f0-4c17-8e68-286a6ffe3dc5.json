@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "mojianqi_2",
+    "texture": "99ba3066-4c76-467d-ba26-380abd075d6c",
+    "atlas": "",
+    "rect": [
+      72,
+      154,
+      319,
+      186
+    ],
+    "offset": [
+      1.5,
+      -7.5
+    ],
+    "originalSize": [
+      460,
+      479
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

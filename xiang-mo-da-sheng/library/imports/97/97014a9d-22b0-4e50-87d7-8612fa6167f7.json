@@ -1,0 +1,7 @@
+{
+  "__type__": "cc.TextAsset",
+  "_name": "peopleArcheryBox",
+  "_objFlags": 0,
+  "_native": "",
+  "text": "箱子id,箱子掉落类型,必定会出现的id\nbox_Id,drop_type,certainly_id\n0,4,\n1,4|5,\n11,11,\n12,12,\n13,13,\n14,14,\n21,21&31,12\n22,22&32,12\n23,23&33,12\n100,104,\n101,104|105,\n"
+}

@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "meiluxiang",
+    "texture": "5e0fb32a-a654-4825-845e-f9683fe8736d",
+    "atlas": "",
+    "rect": [
+      0,
+      1,
+      43,
+      32
+    ],
+    "offset": [
+      0,
+      -0.5
+    ],
+    "originalSize": [
+      43,
+      33
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

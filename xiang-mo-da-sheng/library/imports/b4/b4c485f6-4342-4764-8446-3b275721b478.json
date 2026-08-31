@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "caoda_bi",
+    "texture": "79c62d17-593e-4e88-8775-86b344e0f08c",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      318,
+      324
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      318,
+      324
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

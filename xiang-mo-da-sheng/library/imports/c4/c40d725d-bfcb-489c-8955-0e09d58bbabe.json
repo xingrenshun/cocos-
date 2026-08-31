@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "CollectionButton_ShouCangAnNiu",
+    "texture": "71403a9b-a252-4e94-ae20-be9420f7c796",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      123,
+      106
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      123,
+      106
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

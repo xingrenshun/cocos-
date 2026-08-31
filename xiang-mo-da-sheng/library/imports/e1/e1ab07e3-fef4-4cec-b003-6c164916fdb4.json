@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "Cartoon4_MeiRiJiangLi1",
+    "texture": "5c9e0bcc-e9e2-4af3-bdc3-5d904566f78e",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      563,
+      475
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      563,
+      475
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "xianzidan_6",
+    "texture": "b7b5c05a-f600-43a7-b26a-11d1ad53a2bd",
+    "atlas": "",
+    "rect": [
+      4,
+      4,
+      81,
+      82
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      89,
+      90
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

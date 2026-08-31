@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "wukongjiaxue_2",
+    "texture": "e4a862a7-0ee0-4938-893e-19b5e9ace238",
+    "atlas": "",
+    "rect": [
+      76,
+      159,
+      267,
+      239
+    ],
+    "offset": [
+      -3.5,
+      -56
+    ],
+    "originalSize": [
+      426,
+      445
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

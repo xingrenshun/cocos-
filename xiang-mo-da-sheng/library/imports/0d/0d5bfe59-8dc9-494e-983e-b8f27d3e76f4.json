@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "caoda_tili",
+    "texture": "3fddc7e5-5636-43e5-99e0-86aae4182061",
+    "atlas": "",
+    "rect": [
+      1,
+      0,
+      268,
+      337
+    ],
+    "offset": [
+      0.5,
+      0
+    ],
+    "originalSize": [
+      269,
+      337
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

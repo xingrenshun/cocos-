@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "GameTitle_GYouXiBiaoTi",
+    "texture": "045c7b98-d611-4547-8b4d-4b585165a0b4",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      258,
+      116
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      258,
+      116
+    ],
+    "capInsets": [
+      128,
+      71,
+      129,
+      45
+    ]
+  }
+}

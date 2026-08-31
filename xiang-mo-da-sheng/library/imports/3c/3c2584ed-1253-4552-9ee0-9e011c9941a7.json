@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "jjj_ditu2",
+    "texture": "7ed51fbc-38b1-44a9-bb56-e16364c850d8",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      750,
+      1961
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      750,
+      1961
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "Gksp",
+    "texture": "9c1ff724-60af-499b-ac65-a51dac0d951f",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      158,
+      116
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      158,
+      116
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

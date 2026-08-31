@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "SSS",
+    "texture": "19f80370-7718-42f6-874e-98ef8d42e851",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      308,
+      280
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      308,
+      280
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

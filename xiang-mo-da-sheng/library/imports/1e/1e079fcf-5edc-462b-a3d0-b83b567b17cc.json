@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "moshi_wenzi",
+    "texture": "6d3beca7-9ca0-4010-8426-5f3c8efcd33e",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      511,
+      125
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      511,
+      125
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

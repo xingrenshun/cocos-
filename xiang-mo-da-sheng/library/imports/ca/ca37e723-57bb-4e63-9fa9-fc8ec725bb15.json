@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "cijian",
+    "texture": "aa263306-dc3e-4a81-b008-7cb520d343fa",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      750,
+      574
+    ],
+    "offset": [
+      0,
+      0.5
+    ],
+    "originalSize": [
+      750,
+      575
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

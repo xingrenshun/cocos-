@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "huodexiuwei_3",
+    "texture": "9b960d1c-5756-438c-991b-31896a146107",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      434,
+      453
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      434,
+      453
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

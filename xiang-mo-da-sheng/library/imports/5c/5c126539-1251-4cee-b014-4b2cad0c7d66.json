@@ -1,0 +1,7 @@
+{
+  "__type__": "cc.TextAsset",
+  "_name": "peopleArcheryRole",
+  "_objFlags": 0,
+  "_native": "",
+  "text": "角色id,角色名字,角色解锁类型 0 初始解锁 1金币解锁 2 视频解锁,角色解锁需要的数值,角色数值文件,角色图片路径,角色介绍\nrole_id,role_name,role_unlock_type,role_unlock_param,role_file,role_path,role_desc\n1,孙悟空,0,0,peopleArcheryRole_wukong,wukong,孙悟空\n2,猪八戒,1,2000,peopleArcheryRole_bajie,bajie,猪八戒\n3,唐僧,2,1,peopleArcheryRole_tangseng,tangsheng,唐僧\n"
+}

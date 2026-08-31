@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "cxian_1",
+    "texture": "f37d0fe2-d66c-4339-b5c6-cdc86b05a568",
+    "atlas": "",
+    "rect": [
+      1,
+      2,
+      246,
+      201
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      248,
+      205
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

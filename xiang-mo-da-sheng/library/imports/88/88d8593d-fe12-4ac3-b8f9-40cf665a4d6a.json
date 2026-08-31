@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "MenuBackground",
+    "texture": "ece97c48-baee-4874-8ae2-fca997128874",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      703,
+      201
+    ],
+    "offset": [
+      -0.5,
+      0
+    ],
+    "originalSize": [
+      704,
+      201
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

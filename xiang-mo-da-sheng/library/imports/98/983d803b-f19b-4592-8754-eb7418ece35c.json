@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "chenggonghechen_1",
+    "texture": "bc27e75f-d0f5-4aa0-a9cf-27faac1b2ed4",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      299,
+      279
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      299,
+      279
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "shengli_2",
+    "texture": "9d0d922a-0f23-4204-a2a3-43f4d02eff61",
+    "atlas": "",
+    "rect": [
+      2,
+      7,
+      480,
+      489
+    ],
+    "offset": [
+      0.5,
+      0.5
+    ],
+    "originalSize": [
+      483,
+      504
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

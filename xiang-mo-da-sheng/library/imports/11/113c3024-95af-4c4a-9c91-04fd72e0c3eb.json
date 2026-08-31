@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "xuetiaodiban",
+    "texture": "069ac010-1a6e-45d5-8c28-d77c4d58e00a",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      140,
+      40
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      140,
+      40
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

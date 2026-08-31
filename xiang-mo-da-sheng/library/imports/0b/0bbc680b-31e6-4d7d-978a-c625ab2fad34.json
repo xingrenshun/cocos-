@@ -1,0 +1,49 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "moGua",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 0.6833333333333333,
+  "sample": 60,
+  "speed": 1,
+  "wrapMode": 2,
+  "curveData": {
+    "comps": {
+      "cc.Sprite": {
+        "spriteFrame": [
+          {
+            "frame": 0,
+            "value": {
+              "__uuid__": "c258a071-9edd-40e1-b7a1-619af56f0edc"
+            }
+          },
+          {
+            "frame": 0.16666666666666666,
+            "value": {
+              "__uuid__": "3eda0533-3d24-4c08-8e05-5193bc13a41d"
+            }
+          },
+          {
+            "frame": 0.3333333333333333,
+            "value": {
+              "__uuid__": "ebf933fb-51bf-4e18-b780-ef578adef173"
+            }
+          },
+          {
+            "frame": 0.5,
+            "value": {
+              "__uuid__": "52274f30-95cf-4dad-98e4-5632ffe14f4a"
+            }
+          },
+          {
+            "frame": 0.6666666666666666,
+            "value": {
+              "__uuid__": "c258a071-9edd-40e1-b7a1-619af56f0edc"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "events": []
+}

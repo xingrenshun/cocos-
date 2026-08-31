@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "jiaobiao",
+    "texture": "e98ae1fd-8e8a-4686-8b44-f4262c7cd1d9",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      78,
+      51
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      78,
+      51
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

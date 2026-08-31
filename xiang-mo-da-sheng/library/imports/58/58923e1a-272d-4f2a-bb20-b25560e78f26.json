@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "levelMenuBg",
+    "texture": "1a0ca513-099c-4ce8-9cda-82fdcffe96fd",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      647,
+      966
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      647,
+      966
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

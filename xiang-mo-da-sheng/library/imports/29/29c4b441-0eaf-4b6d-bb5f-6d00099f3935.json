@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "zhuangbeikuang_1",
+    "texture": "4a9116ea-becf-4eb6-b1dc-af5d1a1c4b93",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      193,
+      263
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      193,
+      263
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

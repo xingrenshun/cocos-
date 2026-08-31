@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "LockShadow_WeiJieSuo",
+    "texture": "e51589a6-60e6-4e78-adce-7f58d37cc71a",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      266,
+      288
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      266,
+      288
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

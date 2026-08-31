@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "jiemen_4",
+    "texture": "70b8ee5b-960f-43d2-98e3-3639d435f103",
+    "atlas": "",
+    "rect": [
+      26,
+      54,
+      342,
+      265
+    ],
+    "offset": [
+      -11,
+      -17
+    ],
+    "originalSize": [
+      416,
+      339
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

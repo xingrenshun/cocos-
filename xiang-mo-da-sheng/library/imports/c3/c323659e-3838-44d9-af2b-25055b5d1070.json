@@ -1,0 +1,24 @@
+{
+  "__type__": "cc.Material",
+  "_name": "RoundRectMat",
+  "_objFlags": 0,
+  "_native": "",
+  "_effectAsset": {
+    "__uuid__": "5b079aa8-acd9-41fe-9b83-7623abb91f0d"
+  },
+  "_techniqueIndex": 0,
+  "_techniqueData": {
+    "0": {
+      "defines": {
+        "USE_TEXTURE": true,
+        "USE_ROUND": true
+      },
+      "props": {
+        "roundRadiusRD": 50,
+        "roundRadius": 50,
+        "roundRadiusLU": 50,
+        "roundRadiusLD": 50
+      }
+    }
+  }
+}

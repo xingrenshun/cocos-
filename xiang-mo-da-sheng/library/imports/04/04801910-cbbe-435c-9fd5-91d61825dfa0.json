@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "beijing_4",
+    "texture": "44748ce2-8c1c-4488-8739-386a35245c75",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      750,
+      1750
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      750,
+      1750
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

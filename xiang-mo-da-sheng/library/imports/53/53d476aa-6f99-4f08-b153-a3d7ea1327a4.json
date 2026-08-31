@@ -1,0 +1,7 @@
+{
+  "__type__": "cc.TextAsset",
+  "_name": "peopleArcheryMagicWeapon",
+  "_objFlags": 0,
+  "_native": "",
+  "text": "法宝id,法宝名字,法宝icon路径,法宝介绍,法宝属性,是否会出现（1是出现 0是不出现）,可以进行合成的法宝id,合成的法宝id\nid,name,icon_path,desc,param,arise_flag,can_synthesis_id,synthesis_id\n1,神铁,zhuangbei_2,神铁,13|0.15,1,2,7\n2,补天石,zhuangbei_1,补天石,13|0.05&14|0.2,1,1,7\n3,天外魔晶,zhuangbei_4,天外魔晶,19|0.1,1,,\n4,蟠桃,zhuangbei_6,蟠桃,15|0.2,1,5,8\n5,甘露水,zhuangbei_5,甘露水,16|0.2,1,4,8\n6,龙鳞,zhuangbei_3,龙鳞,12|0.06,1,,\n7,金箍棒,zhuangbei_8,金箍棒,4|1&22|-0.4,0,,\n8,玉净瓶,zhuangbei_7,玉净瓶,18|0.01,0,,\n"
+}

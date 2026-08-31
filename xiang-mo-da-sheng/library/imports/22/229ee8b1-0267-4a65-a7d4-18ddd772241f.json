@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "gongjiqianghua",
+    "texture": "05657004-50fa-41e9-8cfc-22efb0f75caf",
+    "atlas": "",
+    "rect": [
+      0,
+      1,
+      123,
+      137
+    ],
+    "offset": [
+      0,
+      -0.5
+    ],
+    "originalSize": [
+      123,
+      138
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

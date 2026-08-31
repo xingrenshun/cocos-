@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "aixing",
+    "texture": "9fd2da63-23ed-47fb-8108-0721ba75d3ef",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      38,
+      32
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      38,
+      32
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

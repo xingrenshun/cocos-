@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "Title_BiaoTi",
+    "texture": "5743a28f-d200-45d7-9cb1-502ed837461b",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      258,
+      90
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      258,
+      90
+    ],
+    "capInsets": [
+      127,
+      63,
+      131,
+      27
+    ]
+  }
+}

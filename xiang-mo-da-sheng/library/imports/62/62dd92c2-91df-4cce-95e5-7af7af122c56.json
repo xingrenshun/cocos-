@@ -1,0 +1,7 @@
+{
+  "__type__": "cc.TextAsset",
+  "_name": "uma.d",
+  "_objFlags": 0,
+  "_native": "",
+  "text": "//友盟\ndeclare namespace uma {\n    //初始化\n    export function init(options: {\n        appKey: string,\n        useOpenid: boolean,// default true\n        autoGetOpenid: boolean,\n        debug: boolean,\n        uploadUserInfo: boolean// 上传用户信息，上传后可以看到有用户头像和昵称的分享信息\n    });\n    //提交埋点\n    export function trackEvent(eventId: string, data: object | string);\n}\n\n\n"
+}

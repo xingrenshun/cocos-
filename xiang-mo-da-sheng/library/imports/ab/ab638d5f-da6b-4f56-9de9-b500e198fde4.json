@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "zhujiemianui__6",
+    "texture": "0c0f3740-2401-4a3c-918a-d4555130bdbe",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      205,
+      221
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      205,
+      221
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

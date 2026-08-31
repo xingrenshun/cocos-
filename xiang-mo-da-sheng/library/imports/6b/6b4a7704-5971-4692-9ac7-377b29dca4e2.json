@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "winBoxShaw",
+    "texture": "a8c02a80-c8c6-415a-b118-fef542ee917e",
+    "atlas": "",
+    "rect": [
+      2,
+      0,
+      676,
+      282
+    ],
+    "offset": [
+      -5,
+      0
+    ],
+    "originalSize": [
+      690,
+      282
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

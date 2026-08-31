@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "Ty_Dhk",
+    "texture": "bab2cb8e-ee72-40f7-a410-293091c6368b",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      219,
+      162
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      219,
+      162
+    ],
+    "capInsets": [
+      43,
+      56,
+      29,
+      42
+    ]
+  }
+}

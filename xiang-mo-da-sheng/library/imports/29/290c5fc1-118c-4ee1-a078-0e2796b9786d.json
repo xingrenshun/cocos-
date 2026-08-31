@@ -1,0 +1,37 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "powerBtn",
+  "_objFlags": 0,
+  "_native": "",
+  "_duration": 0.5166666666666667,
+  "sample": 60,
+  "speed": 1,
+  "wrapMode": 2,
+  "curveData": {
+    "comps": {
+      "cc.Sprite": {
+        "spriteFrame": [
+          {
+            "frame": 0,
+            "value": {
+              "__uuid__": "34b5c080-0f54-4088-bbe8-be517f12f7ad"
+            }
+          },
+          {
+            "frame": 0.25,
+            "value": {
+              "__uuid__": "74c29539-d9b3-4239-9d80-b991c2a46b08"
+            }
+          },
+          {
+            "frame": 0.5,
+            "value": {
+              "__uuid__": "34b5c080-0f54-4088-bbe8-be517f12f7ad"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "events": []
+}

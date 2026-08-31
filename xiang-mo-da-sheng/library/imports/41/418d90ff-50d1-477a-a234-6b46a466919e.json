@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "LevelBackground2_GuanQiaBeiJing2",
+    "texture": "61592e80-c75e-437e-8ff1-d5c5988722b0",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      266,
+      293
+    ],
+    "offset": [
+      -8.5,
+      4.5
+    ],
+    "originalSize": [
+      283,
+      302
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

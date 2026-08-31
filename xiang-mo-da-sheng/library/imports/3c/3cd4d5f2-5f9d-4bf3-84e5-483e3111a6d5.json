@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "chongwan",
+    "texture": "743284b2-e397-4375-8329-5194bd49fe54",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      119,
+      103
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      119,
+      103
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

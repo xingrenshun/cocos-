@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "yun_boss",
+    "texture": "e110507d-b24d-4cdc-af72-68cdfcfbf8fe",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      127,
+      54
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      127,
+      54
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

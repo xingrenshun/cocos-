@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "gdgk_3",
+    "texture": "533536ae-782e-425c-8bde-016be7ef6118",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      81,
+      61
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      81,
+      61
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

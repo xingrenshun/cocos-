@@ -1,0 +1,23 @@
+{
+  "__type__": "cc.Material",
+  "_name": "MosaicMatText",
+  "_objFlags": 0,
+  "_native": "",
+  "_effectAsset": {
+    "__uuid__": "261ac693-801c-44b1-ab12-b825155c2fa8"
+  },
+  "_techniqueIndex": 0,
+  "_techniqueData": {
+    "0": {
+      "props": {
+        "powerX": 96,
+        "powerY": 96,
+        "colorHeight": 4
+      },
+      "defines": {
+        "USE_TEXTURE": true,
+        "USE_BLUR": true
+      }
+    }
+  }
+}

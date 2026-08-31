@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "guaiwudiaoluo",
+    "texture": "c874af19-7fde-4469-9714-10010b89bb9d",
+    "atlas": "",
+    "rect": [
+      0,
+      44,
+      343,
+      219
+    ],
+    "offset": [
+      -7,
+      -22
+    ],
+    "originalSize": [
+      357,
+      263
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

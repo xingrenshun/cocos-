@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "cmo_1",
+    "texture": "b4bb99dd-3d98-40a0-b13e-216ef42c1e80",
+    "atlas": "",
+    "rect": [
+      2,
+      3,
+      248,
+      200
+    ],
+    "offset": [
+      0,
+      -0.5
+    ],
+    "originalSize": [
+      252,
+      205
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

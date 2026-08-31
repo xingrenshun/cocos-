@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "shengpinyin",
+    "texture": "a16d2a2b-dc0f-4653-942e-a3c6a0331d5b",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      420,
+      123
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      420,
+      123
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

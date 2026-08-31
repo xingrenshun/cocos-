@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "electricIcon",
+    "texture": "1fbbc7b9-6ca9-44b2-8c35-081b5133a716",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      176,
+      96
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      176,
+      96
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

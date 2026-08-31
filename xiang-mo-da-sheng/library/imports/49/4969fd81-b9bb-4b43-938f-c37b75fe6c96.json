@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "pop-box",
+    "texture": "a9dfa97d-50a0-4e5d-be01-35a3490625c8",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      699,
+      633
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      699,
+      633
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "组 80",
+    "texture": "08ce9e63-8da7-4c79-94ff-8faf5a2673ef",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      454,
+      485
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      454,
+      485
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

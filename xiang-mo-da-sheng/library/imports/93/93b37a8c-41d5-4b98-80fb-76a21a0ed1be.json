@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "tlBg",
+    "texture": "1dfa220e-687f-4864-8a45-a7b7afdf1000",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      213,
+      80
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      213,
+      80
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

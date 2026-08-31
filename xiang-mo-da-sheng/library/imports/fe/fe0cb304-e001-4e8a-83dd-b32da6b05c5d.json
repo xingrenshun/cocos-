@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "CoinBar2_JinBiZengJia",
+    "texture": "ca8d0120-8a1c-4c4e-ac86-909d2bb56359",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      60,
+      65
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      60,
+      65
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

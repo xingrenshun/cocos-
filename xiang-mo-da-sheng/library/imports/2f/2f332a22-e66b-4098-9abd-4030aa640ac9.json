@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "bajie",
+    "texture": "7885258e-1c6d-4867-855e-b3d46f8ef4e0",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      118,
+      180
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      118,
+      180
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

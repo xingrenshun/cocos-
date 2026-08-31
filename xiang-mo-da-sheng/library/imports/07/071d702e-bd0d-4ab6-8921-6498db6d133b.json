@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "xianmen_2",
+    "texture": "897b1eab-92fe-46dc-ab29-8c761c517789",
+    "atlas": "",
+    "rect": [
+      1,
+      1,
+      246,
+      202
+    ],
+    "offset": [
+      0,
+      0.5
+    ],
+    "originalSize": [
+      248,
+      205
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

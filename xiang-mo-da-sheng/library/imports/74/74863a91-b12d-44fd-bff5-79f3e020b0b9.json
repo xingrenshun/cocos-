@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "boss_2",
+    "texture": "9c90c81d-efa7-4914-b911-a7bcba439d93",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      243,
+      250
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      243,
+      250
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

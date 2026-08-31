@@ -1,0 +1,30 @@
+{
+  "__type__": "cc.Material",
+  "_name": "Efkili",
+  "_objFlags": 0,
+  "_native": "",
+  "_effectAsset": {
+    "__uuid__": "c46dc98b-1d82-47b7-8268-9b0581819179"
+  },
+  "_techniqueIndex": 0,
+  "_techniqueData": {
+    "0": {
+      "defines": {
+        "USE_TEXTURE": true,
+        "USE_NOISE_ANIM": true
+      },
+      "props": {
+        "noiseTexture": {
+          "__uuid__": "05e863a7-bf19-4db5-9dcf-ad37bba4c5a6"
+        },
+        "tmpNoiseTexture": {
+          "__uuid__": "05e863a7-bf19-4db5-9dcf-ad37bba4c5a6"
+        },
+        "secTmpNoiseTexture": {
+          "__uuid__": "05e863a7-bf19-4db5-9dcf-ad37bba4c5a6"
+        },
+        "speed": 10
+      }
+    }
+  }
+}

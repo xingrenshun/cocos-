@@ -1,0 +1,37 @@
+{
+  "__type__": "cc.Material",
+  "_name": "gaussianBlur",
+  "_objFlags": 0,
+  "_native": "",
+  "_effectAsset": {
+    "__uuid__": "ba45bc75-f45a-4c36-a6fe-192e51c25a7f"
+  },
+  "_techniqueIndex": 0,
+  "_techniqueData": {
+    "0": {
+      "props": {
+        "bluramount": 0.005,
+        "color": {
+          "__type__": "cc.Color",
+          "r": 255,
+          "g": 255,
+          "b": 255,
+          "a": 255
+        },
+        "tilingOffset": {
+          "__type__": "cc.Vec4",
+          "x": 1,
+          "y": 1,
+          "z": 0,
+          "w": 0
+        }
+      },
+      "defines": {
+        "USE_TEXTURE": true,
+        "FLIP_UV": false,
+        "USE_COLOR": false,
+        "USE_BGRA": false
+      }
+    }
+  }
+}

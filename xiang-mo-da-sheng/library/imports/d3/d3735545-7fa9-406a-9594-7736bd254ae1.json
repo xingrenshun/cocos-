@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "chenghao_2",
+    "texture": "968bf35d-a5df-4fb9-bdcf-033d5caec6dc",
+    "atlas": "",
+    "rect": [
+      0,
+      0,
+      471,
+      276
+    ],
+    "offset": [
+      0,
+      0
+    ],
+    "originalSize": [
+      471,
+      276
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

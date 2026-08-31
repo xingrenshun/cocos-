@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "moyun_1",
+    "texture": "364c97e6-9c76-4f23-bc99-b8136a6da22d",
+    "atlas": "",
+    "rect": [
+      54,
+      26,
+      166,
+      289
+    ],
+    "offset": [
+      7.5,
+      2.5
+    ],
+    "originalSize": [
+      259,
+      346
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

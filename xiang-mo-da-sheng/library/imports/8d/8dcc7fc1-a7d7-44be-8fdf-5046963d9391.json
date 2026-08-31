@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "RankButton_PaiHangAnNiu",
+    "texture": "6c66f47c-03fc-4a3f-88b0-7143ccac237c",
+    "atlas": "",
+    "rect": [
+      0,
+      1,
+      90,
+      105
+    ],
+    "offset": [
+      -0.5,
+      -0.5
+    ],
+    "originalSize": [
+      91,
+      106
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}
